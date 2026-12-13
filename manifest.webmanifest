@@ -1,0 +1,16 @@
+{
+  "name": "Mini Tools · 29 合 1 纯前端实用工具箱",
+  "short_name": "MiniTools",
+  "description": "29 个纯原生 HTML/CSS/JS 零依赖实用工具箱，离线即用",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # Mini Tools — 轻量级 HTML 实用工具箱
 
+[![CI](https://github.com/solcat1007/mini-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/mini-tools/actions/workflows/ci.yml)
+![Tools](https://img.shields.io/badge/tools-29-black)
+![PWA](https://img.shields.io/badge/PWA-offline%20ready-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 > 纯原生 HTML/CSS/JS 浏览器端工具集，零外部依赖，打开即用。
 > 29 个工具覆盖日常开发高频需求：编解码 / 颜色 / 正则 / 哈希 / 二维码 / 密码生成 / Emoji / 进制转换等。
 
