@@ -1,1 +1,20 @@
-ewogICJ2ZXJzaW9uIjogIjIuMC4wIiwKICAibmFtZSI6ICLlvoXlip7muIXljZUgwrcg5bCP5bel5YW3IiwKICAic2hvcnRfbmFtZSI6ICLlvoXlip7muIXljZUiLAogICJkZXNjcmlwdGlvbiI6ICLkvJjlhYjnuqfjgIHmoIfnrb7jgIHmi5bmi73mjpLluo/kuI7lrozmiJDnu5/orqHnmoTlvoXlip7muIXljZUgdjIuMCIsCiAgInN0YXJ0X3VybCI6ICIuL2luZGV4Lmh0bWwiLAogICJzY29wZSI6ICIuLyIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZjZmN2Y5IiwKICAidGhlbWVfY29sb3IiOiAiIzI5YjZmNiIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogIi4vaWNvbi5zdmciLAogICAgICAic2l6ZXMiOiAiYW55IiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0KICBdCn0K
+{
+  "version": "2.0.0",
+  "name": "待办清单 · 小工具",
+  "short_name": "待办清单",
+  "description": "优先级、标签、拖拽排序与完成统计的待办清单 v2.0",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f9",
+  "theme_color": "#29b6f6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

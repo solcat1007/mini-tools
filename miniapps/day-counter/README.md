@@ -1,1 +1,44 @@
-IyDml6XmnJ/orqHmlbDlmaggKERheSBDb3VudGVyKSB2Mi4wCgrnrqHnkIblkozov73ouKrph43opoHml6XlrZDnmoTljZXmlofku7YgUFdBIOW3peWFt+OAggoKIyMg8J+GlSB2Mi4wIOabtOaWsAoKLSDmlrDlop4gKirlpJrkuKrlgJLorqHml7bnrqHnkIYqKu+8mua3u+WKoCAvIOWIoOmZpOS7u+aEj+aVsOmHj+eahOS6i+S7tu+8jOaMieS4tOi/keeoi+W6puiHquWKqOaOkuW6jwotIOaWsOWiniAqKuato+aVsCAvIOWAkuaVsOWIh+aNoioq77ya5q+P5byg5Y2h54mH5Y+v54us56uL5YiH5o2i44CM6L+Y5pyJIE4g5aSp44CN5LiO44CM5bey6L+H5Y67IE4g5aSp44CNCi0g5paw5aKeICoq5YiG5Lqr5Y2h54mHKirvvJpDYW52YXMg55Sf5oiQ57K+576O5Zu+54mH77yM5Y+v5L+d5a2YIFBORyDmiJblpI3liLbmlofmoYgKLSDmlrDlop4gKirpu5jorqTmqKHlvI/pgInmi6kqKu+8mua3u+WKoOS6i+S7tuaXtuWPr+mAiem7mOiupOWAkuaVsOaIluato+aVsAotIOS/neeVmeWOn+OAjOS4pOaXpeacn+mXtOmalOiuoeeul+OAjeWKn+iDve+8jOaUvuWFpeaKmOWPoOmdouadvwotIOazqOWFpSBTT0xDQVQg5b2p6JuL5byV5pOO77yMVUkg5YWo6Z2i576O5YyWCgojIyDlip/og70KCi0gKirkuovku7bnrqHnkIYqKu+8muWQjeensCArIOaXpeacnyArIGVtb2pp77yM5pys5Zyw5oyB5LmF5YyWCi0gKirmmbrog73mjpLluo8qKu+8muaMieS4juebruagh+aXpeacn+eahOi3neemu+eUsei/keWIsOi/nOaOkuWIl++8jOW3sui/h+S6i+S7tueBsOaYvgotICoq5YeG56Gu5aSp5pWwKirvvJrnlKggYERhdGUuVVRDKClgIOW9kuS4gOWMlu+8jOmBv+WFjeWkj+S7pOaXtuWvvOiHtOeahOWwj+aVsOWkqQotICoq5YiG5Lqr5Y2h54mHKirvvJrmuJDlj5jog4zmma8gKyDlpKfmlbDlrZcgKyDml6XmnJ/vvIzkuIDplK7kv53lrZjmiJblpI3liLYKLSAqKumXtOmalOiuoeeulyoq77ya5oqY5ZCI5ZGoIC8g5pyIIC8g5bm077yM5pSv5oyB5Lqk5o2i5pel5pyf44CB6K6+5Li65LuK5aSpCi0gKirkuK3oi7HmlofliIfmjaIqKu+8mueVjOmdouaWh+ahiOWQjOatpeWIh+aNogoKIyMg5L2/55So5pa55rOVCgoxLiDmiZPlvIAgYGluZGV4Lmh0bWxgCjIuIOWhq+WGmeS6i+S7tuWQjeensOOAgeaXpeacn+S4jiBlbW9qae+8jOeCuSBgK2Ag5re75YqgCjMuIOeCueWHu+WNoeeJh+S4iueahOOAjOWAkuaVsCAvIOato+aVsOOAjeWIh+aNouaYvuekuuaWueWQkQo0LiDngrnjgIzliIbkuqvjgI3nlJ/miJDljaHniYflm77niYfvvIzkv53lrZjmiJblpI3liLbmlofmoYgKNS4g5bGV5byA5bqV6YOo6Z2i5p2/5Y+v5L2/55So5Y6f5Lik5pel5pyf6Ze06ZqU6K6h566XCgojIyDwn6WaIOW9qeibi+enmOexjQoKfCDmk43kvZwgfCDmlYjmnpwgfAp8LS0tLS0tfC0tLS0tLXwKfCDihpEg4oaRIOKGkyDihpMg4oaQIOKGkiDihpAg4oaSIEIgQSB8IOWFqOWxj+W9qeW4pueDn+iKsSB8Cnwg6L+e54K55qCH6aKYIDUg5qyhIHwg5byA5Y+R6ICF5qih5byP6Z2i5p2/IHwKfCDovpPlhaUgYHNvbGNhdGAg5ZCO5Zue6L2mIHwg6LWb5Y2a5pyL5YWL6ZqQ6JeP5Li76aKYIHwKfCBDdHJsICsgU2hpZnQgKyBUIHwg5YiH5o2i6LWb5Y2a5pyL5YWL5Li76aKYIHwKCioq5pys5L2c5LiT5bGeKirvvJrop6PplIHku7vmhI/lvanom4vlkI7vvIzoh6rliqjmlrDlop7kuIDkuKrjgIzimKAg5b2p6JuL5pel44CN5YCS6K6h5pe277yINDIg5aSp5ZCO77yJ44CCCgojIyDmioDmnK/moIgKCue6ryBIVE1MIC8gQ1NTIC8gSmF2YVNjcmlwdO+8jENhbnZhcyDnu5jlm77vvIxsb2NhbFN0b3JhZ2UgKyBTZXJ2aWNlIFdvcmtlcuOAggo=
+# 日期计数器 (Day Counter) v2.0
+
+管理和追踪重要日子的单文件 PWA 工具。
+
+## 🆕 v2.0 更新
+
+- 新增 **多个倒计时管理**：添加 / 删除任意数量的事件，按临近程度自动排序
+- 新增 **正数 / 倒数切换**：每张卡片可独立切换「还有 N 天」与「已过去 N 天」
+- 新增 **分享卡片**：Canvas 生成精美图片，可保存 PNG 或复制文案
+- 新增 **默认模式选择**：添加事件时可选默认倒数或正数
+- 保留原「两日期间隔计算」功能，放入折叠面板
+- 注入 SOLCAT 彩蛋引擎，UI 全面美化
+
+## 功能
+
+- **事件管理**：名称 + 日期 + emoji，本地持久化
+- **智能排序**：按与目标日期的距离由近到远排列，已过事件灰显
+- **准确天数**：用 `Date.UTC()` 归一化，避免夏令时导致的小数天
+- **分享卡片**：渐变背景 + 大数字 + 日期，一键保存或复制
+- **间隔计算**：折合周 / 月 / 年，支持交换日期、设为今天
+- **中英文切换**：界面文案同步切换
+
+## 使用方法
+
+1. 打开 `index.html`
+2. 填写事件名称、日期与 emoji，点 `+` 添加
+3. 点击卡片上的「倒数 / 正数」切换显示方向
+4. 点「分享」生成卡片图片，保存或复制文案
+5. 展开底部面板可使用原两日期间隔计算
+
+## 🥚 彩蛋秘籍
+
+| 操作 | 效果 |
+|------|------|
+| ↑ ↑ ↓ ↓ ← → ← → B A | 全屏彩带烟花 |
+| 连点标题 5 次 | 开发者模式面板 |
+| 输入 `solcat` 后回车 | 赛博朋克隐藏主题 |
+| Ctrl + Shift + T | 切换赛博朋克主题 |
+
+**本作专属**：解锁任意彩蛋后，自动新增一个「☠ 彩蛋日」倒计时（42 天后）。
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript，Canvas 绘图，localStorage + Service Worker。

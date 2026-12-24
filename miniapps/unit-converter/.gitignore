@@ -1,1 +1,5 @@
-77u/X19weWNhY2hlX18vCioucHljCioucHlvCi5EU19TdG9yZQpUaHVtYnMuZGIK
+﻿__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

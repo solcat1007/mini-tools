@@ -1,1 +1,52 @@
-IyDorrDlv4bnv7vniYwgKE1lbW9yeSBHYW1lKQoKIyMgdjIuMCDmm7TmlrDvvIgyMDI277yJCgotICoq5Zub5qGj6Zq+5bqmKirvvJrlhaXpl6ggNiDlr7kgLyDmma7pgJogOCDlr7kgLyDlm7Dpmr4gMTAg5a+5IC8g5aSn5biIIDEyIOWvuQotICoq6L+e5Ye75aWW5YqxKirvvJrov57nu63phY3lr7nntK/orqHov57lh7vvvIzlpLHphY3muIXpm7bvvJvmraXmlbDjgIHnlKjml7bjgIHov57lh7vliIbliKvnu5/orqEKLSAqKuacgOS9s+iusOW9lSoq77ya5oyJ6Zq+5bqm5YiG5Yir5oyB5LmF5YyW5pyA5bCR5q2l5pWw44CB5pyA5b+r55So5pe25LiO5pyA6auY6L+e5Ye7Ci0gKirnv7vovazliqjnlLvkvJjljJYqKu+8muWNoeiDjOaJq+WFieOAgemFjeWvueW8uei3s+OAgeWksemFjee6ouiJsuWPjemmiAotICoq5a6M576O6YCa5YWzKirvvJrmraXmlbDnrYnkuo7lr7nmlbDml7bop6blj5HkuJPlsZ7lvanom4sKCioq5LiT5bGe5b2p6JuLKirvvJrlroznvo7pgJrlhbPop6PplIHjgIzov4fnm67kuI3lv5jjgI3vvJtLT05BTUkg56eY57GN5Y+v5YG355yL5omA5pyJ5Y2h54mMIDEuNiDnp5LjgIIKCgrnu4/lhbjnmoTorrDlv4bnv7vniYzphY3lr7nmuLjmiI/nvZHpobXniYjvvIzkvb/nlKjlj6/niLHnmoTliqjnianooajmg4XnrKblj7fkvZzkuLrljaHniYflm77moYjjgIIKCiMjIOWKn+iDvQoKLSAqKjgg5a+55Y2h54mHKirvvJoxNiDlvKDljaHniYfvvIw4IOenjeWKqOeJqeihqOaDheespuWPtwotICoq57+754mM6YWN5a+5KirvvJrngrnlh7vnv7vlvIDkuKTlvKDljaHniYfvvIznm7jlkIzliJnphY3lr7nmiJDlip8KLSAqKuatpeaVsOe7n+iuoSoq77ya6K6w5b2V54K55Ye75qyh5pWwCi0gKirphY3lr7nov5vluqYqKu+8muaYvuekuuW3sumFjeWvueaVsCAvIOaAu+WvueaVsAotICoq6IOc5Yip5o+Q56S6KirvvJrlhajpg6jphY3lr7nmiJDlip/mmL7npLrmga3llpzkv6Hmga8KLSAqKuaWsOa4uOaIjyoq77ya6ZqP5pe25rSX54mM6YeN5paw5byA5aeLCi0gKirkuK3oi7HmlofliIfmjaIqKu+8mueVjOmdouaUr+aMgeS4reaWhy/oi7HmlocKLSAqKuWFqOWxj+aooeW8jyoq77ya5rKJ5rW45byP5ri45oiP5L2T6aqMCi0gKirlk43lupTlvI/orr7orqEqKu+8mumAgumFjeahjOmdouWSjOenu+WKqOerrwoKIyMg5L2/55So5pa55rOVCgoxLiDnlKjmtY/op4jlmajmiZPlvIAgYGluZGV4Lmh0bWxgCjIuIOeCueWHu+WNoeeJh+e/u+W8gO+8jOiusOS9j+S9jee9rgozLiDov57nu63nv7vlvIDkuKTlvKDnm7jlkIzlm77moYjnmoTljaHniYfljbPphY3lr7nmiJDlip8KNC4g5Zyo5pyA5bCR5q2l5pWw5YaF5a6M5oiQ5YWo6YOoIDgg5a+56YWN5a+5CjUuIOeCueWHuyLmlrDmuLjmiI8i6YeN5paw5byA5aeLCgojIyDmioDmnK/moIgKCue6ryBIVE1ML0NTUy9KYXZhU2NyaXB044CCCgojIyDlvanom4vnp5jnsY0KCuaJgOacieWwj+W3peWFt+WFseeUqOWQjOS4gOWll+W9qeibi+WNj+iuru+8iEVHRyBQUk9UT0NPTCB2Mi4w77yJ77yaCgp8IOenmOexjSB8IOaViOaenCB8CnwtLS0tLS18LS0tLS0tfAp8IGDihpEg4oaRIOKGkyDihpMg4oaQIOKGkiDihpAg4oaSIEIgQWAgfCDlhajlsY/lvanluKbng5/oirEgKyDop6blj5HmnKzlupTnlKjkuJPlsZ7lvanom4sgfAp8IOi/nueCuemhtemdouagh+mimCA1IOasoSB8IOaJk+W8gOW8gOWPkeiAheaooeW8j+mdouadvyB8Cnwg6L6T5YWlIGBzb2xjYXRgIOWQjuaMieWbnui9piB8IOWQr+eUqOi1m+WNmuaci+WFi+makOiXj+S4u+mimCB8CnwgYEN0cmwgKyBTaGlmdCArIFRgIHwg5YiH5o2i6LWb5Y2a5pyL5YWL6ZqQ6JeP5Li76aKYIHwKfCDmiZPlvIDmtY/op4jlmajmjqfliLblj7AgfCDmn6XnnIsgU09MQ0FUIEFTQ0lJIOe9suWQjeS4juino+mUgeaPkOekuiB8Cgo+IOaPkOekuu+8muavj+S4quW6lOeUqOi/mOiXj+acieS4gOS4quS4k+WxnuW9qeibi++8jOingeS4iuaWuSB2Mi4wIOabtOaWsOivtOaYjuOAggo=
+# 记忆翻牌 (Memory Game)
+
+## v2.0 更新（2026）
+
+- **四档难度**：入门 6 对 / 普通 8 对 / 困难 10 对 / 大师 12 对
+- **连击奖励**：连续配对累计连击，失配清零；步数、用时、连击分别统计
+- **最佳记录**：按难度分别持久化最少步数、最快用时与最高连击
+- **翻转动画优化**：卡背扫光、配对弹跳、失配红色反馈
+- **完美通关**：步数等于对数时触发专属彩蛋
+
+**专属彩蛋**：完美通关解锁「过目不忘」；KONAMI 秘籍可偷看所有卡牌 1.6 秒。
+
+
+经典的记忆翻牌配对游戏网页版，使用可爱的动物表情符号作为卡片图案。
+
+## 功能
+
+- **8 对卡片**：16 张卡片，8 种动物表情符号
+- **翻牌配对**：点击翻开两张卡片，相同则配对成功
+- **步数统计**：记录点击次数
+- **配对进度**：显示已配对数 / 总对数
+- **胜利提示**：全部配对成功显示恭喜信息
+- **新游戏**：随时洗牌重新开始
+- **中英文切换**：界面支持中文/英文
+- **全屏模式**：沉浸式游戏体验
+- **响应式设计**：适配桌面和移动端
+
+## 使用方法
+
+1. 用浏览器打开 `index.html`
+2. 点击卡片翻开，记住位置
+3. 连续翻开两张相同图案的卡片即配对成功
+4. 在最少步数内完成全部 8 对配对
+5. 点击"新游戏"重新开始
+
+## 技术栈
+
+纯 HTML/CSS/JavaScript。
+
+## 彩蛋秘籍
+
+所有小工具共用同一套彩蛋协议（EGG PROTOCOL v2.0）：
+
+| 秘籍 | 效果 |
+|------|------|
+| `↑ ↑ ↓ ↓ ← → ← → B A` | 全屏彩带烟花 + 触发本应用专属彩蛋 |
+| 连点页面标题 5 次 | 打开开发者模式面板 |
+| 输入 `solcat` 后按回车 | 启用赛博朋克隐藏主题 |
+| `Ctrl + Shift + T` | 切换赛博朋克隐藏主题 |
+| 打开浏览器控制台 | 查看 SOLCAT ASCII 署名与解锁提示 |
+
+> 提示：每个应用还藏有一个专属彩蛋，见上方 v2.0 更新说明。

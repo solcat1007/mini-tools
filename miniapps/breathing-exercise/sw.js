@@ -1,1 +1,72 @@
-LyogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAqIOWRvOWQuOiuree7gyDCtyBTZXJ2aWNlIFdvcmtlcgogKiAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICog5L2c55So77ya5oqK5pys6aG16Ieq6Lqr55qE6LWE5rqQ57yT5a2Y5LiL5p2l77yM5LmL5ZCO5pat572R5Lmf6IO95omT5byA44CCCiAqCiAqIOetlueVpeivtOaYju+8iGNhY2hlLWZpcnN0IC8g57yT5a2Y5LyY5YWI77yJ77yaCiAqICAgMS4g5pS25Yiw6K+35rGC5YWI5p+l57yT5a2Y77yM5ZG95Lit5bCx55u05o6l6L+U5ZueIOKAlOKAlCDmiYDku6Xnprvnur/lj6/nlKjjgIHnp5LlvIAKICogICAyLiDmsqHlkb3kuK3miY3ljrvnvZHnu5zor7fmsYLvvIzmiJDlip/lkI7lm57lhpnnvJPlrZjvvIzkuIvmrKHlsLHlv6vkuoYKICoKICog5rOo5oSP77yaCiAqICAgLSBDQUNIRSDlkI3luKYgdjLvvIzku6XlkI7mlLnku6PnoIHopoHmiYvliqjmlLnniYjmnKzlj7fvvIzlkKbliJnnlKjmiLfnq6/kuIDnm7TnlKjml6fnvJPlrZgKICogICAtIOWPque8k+WtmOWQjOa6kOi1hOa6kO+8jOi3qOWfn+eahCBDRE4g6LWE5rqQ5LiN57yT5a2Y77yI5pys6aG555uu5piv57qv56a757q/55qE77yM5rKh5pyJIENETiDkvp3otZbvvIkKICogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAqLwoKY29uc3QgQ0FDSEUgPSAnYnJlYXRoaW5nLWV4ZXJjaXNlLXYyJzsKCi8vIOmcgOimgemihOe8k+WtmOeahOaWh+S7tua4heWNle+8iOebuOWvuei3r+W+hO+8iQpjb25zdCBBU1NFVFMgPSBbCiAgJy4vJywKICAnLi9pbmRleC5odG1sJywKICAnLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCcsCiAgJy4vaWNvbi5zdmcnCl07CgovLyDlronoo4XpmLbmrrXvvJrmiormuIXljZXph4znmoTotYTmupDkuIDmrKHmgKfloZ7ov5vnvJPlrZgKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdpbnN0YWxsJywgKGV2ZW50KSA9PiB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oKGNhY2hlKSA9PiBjYWNoZS5hZGRBbGwoQVNTRVRTKSkKICApOwogIC8vIOeri+WNs+aOpeeuoemhtemdou+8jOS4jeeUqOetieaXpyBTVyDph4rmlL4KICBzZWxmLnNraXBXYWl0aW5nKCk7Cn0pOwoKLy8g5r+A5rS76Zi25q6177ya5riF55CG5o6J5pen54mI5pys55qE57yT5a2Y77yM6YG/5YWN6LaK5pSS6LaK5aSaCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignYWN0aXZhdGUnLCAoZXZlbnQpID0+IHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oKGtleXMpID0+CiAgICAgIFByb21pc2UuYWxsKAogICAgICAgIGtleXMuZmlsdGVyKChrKSA9PiBrICE9PSBDQUNIRSkubWFwKChrKSA9PiBjYWNoZXMuZGVsZXRlKGspKQogICAgICApCiAgICApCiAgKTsKICBzZWxmLmNsaWVudHMuY2xhaW0oKTsKfSk7CgovLyDmi6bmiKror7fmsYLvvJrnvJPlrZjkvJjlhYjvvIzmnKrlkb3kuK3lho3otbDnvZHnu5wKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdmZXRjaCcsIChldmVudCkgPT4gewogIC8vIOWPquWkhOeQhiBHRVQg6K+35rGC77yMUE9TVCDkuYvnsbvkuI3nvJPlrZgKICBpZiAoZXZlbnQucmVxdWVzdC5tZXRob2QgIT09ICdHRVQnKSByZXR1cm47CgogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgY2FjaGVzLm1hdGNoKGV2ZW50LnJlcXVlc3QpLnRoZW4oKGNhY2hlZCkgPT4gewogICAgICBpZiAoY2FjaGVkKSByZXR1cm4gY2FjaGVkOwoKICAgICAgcmV0dXJuIGZldGNoKGV2ZW50LnJlcXVlc3QpCiAgICAgICAgLnRoZW4oKHJlc3BvbnNlKSA9PiB7CiAgICAgICAgICAvLyDlj6rnvJPlrZjlkIzmupDnmoTmiJDlip/lk43lupTvvIzpgb/lhY3miorplJnor6/pobXpnaLkuZ/lrZjov5vljrsKICAgICAgICAgIGlmICghcmVzcG9uc2UgfHwgcmVzcG9uc2Uuc3RhdHVzICE9PSAyMDApIHJldHVybiByZXNwb25zZTsKCiAgICAgICAgICBjb25zdCBjb3B5ID0gcmVzcG9uc2UuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKChjYWNoZSkgPT4gY2FjaGUucHV0KGV2ZW50LnJlcXVlc3QsIGNvcHkpKTsKICAgICAgICAgIHJldHVybiByZXNwb25zZTsKICAgICAgICB9KQogICAgICAgIC5jYXRjaCgoKSA9PiB7CiAgICAgICAgICAvLyDnprvnur/kuJTml6DnvJPlrZjvvJrlr7zoiKror7fmsYLlhZzlupXov5Tlm57pppbpobUKICAgICAgICAgIGlmIChldmVudC5yZXF1ZXN0Lm1vZGUgPT09ICduYXZpZ2F0ZScpIHsKICAgICAgICAgICAgcmV0dXJuIGNhY2hlcy5tYXRjaCgnLi9pbmRleC5odG1sJyk7CiAgICAgICAgICB9CiAgICAgICAgfSk7CiAgICB9KQogICk7Cn0pOwo=
+/* ============================================================
+ * 呼吸训练 · Service Worker
+ * ------------------------------------------------------------
+ * 作用：把本页自身的资源缓存下来，之后断网也能打开。
+ *
+ * 策略说明（cache-first / 缓存优先）：
+ *   1. 收到请求先查缓存，命中就直接返回 —— 所以离线可用、秒开
+ *   2. 没命中才去网络请求，成功后回写缓存，下次就快了
+ *
+ * 注意：
+ *   - CACHE 名带 v2，以后改代码要手动改版本号，否则用户端一直用旧缓存
+ *   - 只缓存同源资源，跨域的 CDN 资源不缓存（本项目是纯离线的，没有 CDN 依赖）
+ * ========================================================== */
+
+const CACHE = 'breathing-exercise-v2';
+
+// 需要预缓存的文件清单（相对路径）
+const ASSETS = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './icon.svg'
+];
+
+// 安装阶段：把清单里的资源一次性塞进缓存
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE).then((cache) => cache.addAll(ASSETS))
+  );
+  // 立即接管页面，不用等旧 SW 释放
+  self.skipWaiting();
+});
+
+// 激活阶段：清理掉旧版本的缓存，避免越攒越多
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(
+        keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))
+      )
+    )
+  );
+  self.clients.claim();
+});
+
+// 拦截请求：缓存优先，未命中再走网络
+self.addEventListener('fetch', (event) => {
+  // 只处理 GET 请求，POST 之类不缓存
+  if (event.request.method !== 'GET') return;
+
+  event.respondWith(
+    caches.match(event.request).then((cached) => {
+      if (cached) return cached;
+
+      return fetch(event.request)
+        .then((response) => {
+          // 只缓存同源的成功响应，避免把错误页面也存进去
+          if (!response || response.status !== 200) return response;
+
+          const copy = response.clone();
+          caches.open(CACHE).then((cache) => cache.put(event.request, copy));
+          return response;
+        })
+        .catch(() => {
+          // 离线且无缓存：导航请求兜底返回首页
+          if (event.request.mode === 'navigate') {
+            return caches.match('./index.html');
+          }
+        });
+    })
+  );
+});

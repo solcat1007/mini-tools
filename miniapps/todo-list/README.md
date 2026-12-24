@@ -1,1 +1,42 @@
-IyDlvoXlip7muIXljZUgKFRvZG8gTGlzdCkgdjIuMAoK5pSv5oyB5LyY5YWI57qn44CB5qCH562+44CB5ouW5ou95o6S5bqP5LiO5a6M5oiQ57uf6K6h55qE5pys5Zyw5b6F5Yqe5bel5YW344CCCgojIyDwn4aVIHYyLjAg5pu05pawCgotIOaWsOWiniAqKuWIhuexu+agh+etvioq77ya55Sf5rS7IC8g5bel5L2cIC8g5a2m5LmgIC8g5YW25LuW77yM5Y+v562b6YCJCi0g5paw5aKeICoq5LiJ57u0562b6YCJKirvvJrlrozmiJDnirbmgIEgKyDmoIfnrb4gKyDkvJjlhYjnuqfnu4TlkIjov4fmu6QKLSDmlrDlop4gKirmi5bmi73mjpLluo8qKu+8muaLluWKqCDimLAg5omL5p+E6LCD5pW06aG65bqP77yM5Lmf5pSv5oyBIOKGkeKGkyDmjInpkq7vvIjop6blsY/lj4vlpb3vvIkKLSDmlrDlop4gKirlrozmiJDnu5/orqEqKu+8mui/m+W6puadoSArIOWFqOmDqCAvIOW3suWujOaIkCAvIOWJqeS9meS4iemhueiuoeaVsAotIOazqOWFpSBTT0xDQVQg5b2p6JuL5byV5pOO77yMVUkg5YWo6Z2i576O5YyWCgojIyDlip/og70KCi0gKirmt7vliqDku7vliqEqKu+8mui+k+WFpeWGheWuue+8jOmAieS8mOWFiOe6p+S4juagh+etvu+8jOWbnui9puaIlueCuSBgK2Ag5re75YqgCi0gKirkuInmoaPkvJjlhYjnuqcqKu+8mumrmCAvIOS4rSAvIOS9ju+8jOm7mOiupOaMieacquWujOaIkCDihpIg5LyY5YWI57qnIOKGkiDml7bpl7TmjpLluo8KLSAqKuagh+iusOWujOaIkCAvIOWIoOmZpCoq77ya54K55Ye75aSN6YCJ5qGG5YiH5o2i54q25oCB77yMYMOXYCDliKDpmaTljZXmnaEKLSAqKua4hemZpOW3suWujOaIkCoq77ya5LiA6ZSu5riF55CG5bey5a6M5oiQ5Lu75YqhCi0gKirmnKzlnLDmjIHkuYXljJYqKu+8muaVsOaNruS/neWtmOWcqCBsb2NhbFN0b3JhZ2XvvIzlhbPpl63mtY/op4jlmajkuI3kuKLlpLEKLSAqKuS4reiLseaWh+WIh+aNoioq77ya55WM6Z2i5LiO5qCH562+5paH5qGI5ZCM5q2l5YiH5o2iCgojIyDkvb/nlKjmlrnms5UKCjEuIOaJk+W8gCBgaW5kZXguaHRtbGAKMi4g6L6T5YWl5b6F5Yqe5YaF5a6577yM6YCJ5oup5LyY5YWI57qn5LiO5qCH562+77yM5Zue6L2m5re75YqgCjMuIOeUqOetm+mAieaMiemSruWIh+aNouinhuWbvu+8jOaLluWKqCDimLAg6LCD5pW06aG65bqPCjQuIOmhtumDqOi/m+W6puadoeWunuaXtuaYvuekuuWujOaIkOeOhwoKIyMg8J+lmiDlvanom4vnp5jnsY0KCnwg5pON5L2cIHwg5pWI5p6cIHwKfC0tLS0tLXwtLS0tLS18Cnwg4oaRIOKGkSDihpMg4oaTIOKGkCDihpIg4oaQIOKGkiBCIEEgfCDlhajlsY/lvanluKbng5/oirEgfAp8IOi/nueCueagh+mimCA1IOasoSB8IOW8gOWPkeiAheaooeW8j+mdouadvyB8Cnwg6L6T5YWlIGBzb2xjYXRgIOWQjuWbnui9piB8IOi1m+WNmuaci+WFi+makOiXj+S4u+mimCB8CnwgQ3RybCArIFNoaWZ0ICsgVCB8IOWIh+aNoui1m+WNmuaci+WFi+S4u+mimCB8CgoqKuacrOS9nOS4k+Wxnioq77ya6Kej6ZSB5Lu75oSP5b2p6JuL5ZCO77yM5riF5Y2V6YeM5Lya6Ieq5Yqo5Ye6546w6ZqQ6JeP5Lu75Yqh44CM4pigIOaJvuWIsOW9qeibi+S6hu+8geOAjeOAggoKIyMg5oqA5pyv5qCICgrnuq8gSFRNTCAvIENTUyAvIEphdmFTY3JpcHTvvIxsb2NhbFN0b3JhZ2UgKyBTZXJ2aWNlIFdvcmtlcuOAgueUqOaIt+aWh+acrOe7n+S4gOeUqCBgdGV4dENvbnRlbnRgIOa4suafk++8jOmYsuatoiBYU1PjgIIK
+# 待办清单 (Todo List) v2.0
+
+支持优先级、标签、拖拽排序与完成统计的本地待办工具。
+
+## 🆕 v2.0 更新
+
+- 新增 **分类标签**：生活 / 工作 / 学习 / 其他，可筛选
+- 新增 **三维筛选**：完成状态 + 标签 + 优先级组合过滤
+- 新增 **拖拽排序**：拖动 ☰ 手柄调整顺序，也支持 ↑↓ 按钮（触屏友好）
+- 新增 **完成统计**：进度条 + 全部 / 已完成 / 剩余三项计数
+- 注入 SOLCAT 彩蛋引擎，UI 全面美化
+
+## 功能
+
+- **添加任务**：输入内容，选优先级与标签，回车或点 `+` 添加
+- **三档优先级**：高 / 中 / 低，默认按未完成 → 优先级 → 时间排序
+- **标记完成 / 删除**：点击复选框切换状态，`×` 删除单条
+- **清除已完成**：一键清理已完成任务
+- **本地持久化**：数据保存在 localStorage，关闭浏览器不丢失
+- **中英文切换**：界面与标签文案同步切换
+
+## 使用方法
+
+1. 打开 `index.html`
+2. 输入待办内容，选择优先级与标签，回车添加
+3. 用筛选按钮切换视图，拖动 ☰ 调整顺序
+4. 顶部进度条实时显示完成率
+
+## 🥚 彩蛋秘籍
+
+| 操作 | 效果 |
+|------|------|
+| ↑ ↑ ↓ ↓ ← → ← → B A | 全屏彩带烟花 |
+| 连点标题 5 次 | 开发者模式面板 |
+| 输入 `solcat` 后回车 | 赛博朋克隐藏主题 |
+| Ctrl + Shift + T | 切换赛博朋克主题 |
+
+**本作专属**：解锁任意彩蛋后，清单里会自动出现隐藏任务「☠ 找到彩蛋了！」。
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript，localStorage + Service Worker。用户文本统一用 `textContent` 渲染，防止 XSS。

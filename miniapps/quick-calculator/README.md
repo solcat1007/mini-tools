@@ -1,1 +1,44 @@
-IyDmnoHnroDorqHnrpflmaggKFF1aWNrIENhbGN1bGF0b3IpIHYyLjAKCueugOa0gee+juingueahOWNleaWh+S7tiBQV0Eg6K6h566X5Zmo77yM5pSv5oyB6byg5qCH5LiO6ZSu55uY5Y+M6L6T5YWl44CCCgojIyDwn4aVIHYyLjAg5pu05pawCgotIOaWsOWiniAqKuW5gui/kOeulyoq77yIYF5gIOaMiemSruS4jumUruebmCBgXmDvvIzlpoIgYDJeMTBg77yJCi0g5paw5aKeICoq6K6h566X5Y6G5Y+yKirvvIhsb2NhbFN0b3JhZ2Ug5L+d5a2Y5pyA6L+RIDMwIOadoe+8jOeCueWHu+i/mOWOn+ihqOi+vuW8j++8iQotICoq6ZSu55uY5a6M5pW05pSv5oyBKirvvJrmlbDlrZfjgIHlm5vliJnov5DnrpfjgIHmi6zlj7fjgIHnmb7liIbmr5TjgIHluYLov5DnrpfjgIHpgIDmoLzjgIHmuIXnqbrlhajopobnm5YKLSDmlrDlop4gKirkuIDplK7lpI3liLbnu5PmnpwqKiDkuI4gwrEg5q2j6LSf5Y+35YiH5o2iCi0g5rOo5YWlIFNPTENBVCDlvanom4vlvJXmk47vvIxVSSDlhajpnaLnvo7ljJYKCiMjIOWKn+iDvQoKLSAqKuWbm+WImei/kOeulyoq77ya5Yqg5YeP5LmY6Zmk77yM5pSv5oyB5ous5Y+35LiO6L+e57ut6K6h566XCi0gKirnmb7liIbmr5QgLyDluYLov5DnrpcqKu+8mmA1MCVgIOiHquWKqOaMiSAwLjUg5aSE55CG77yMYF5gIOiuoeeul+W5guasoQotICoq6ZSu55uY5pON5L2cKirvvJpgRW50ZXJgL2A9YCDorqHnrpfvvIxgRXNjYC9gQ2Ag5riF56m677yMYEJhY2tzcGFjZWAg6YCA5qC877yMYF5gIOW5gui/kOeulwotICoq5Y6G5Y+y6K6w5b2VKirvvJrmnKzlnLDmjIHkuYXljJbvvIzngrnlh7vljoblj7LooYzlm57loavooajovr7lvI8KLSAqKuWkjeWItue7k+aenCoq77ya54K55Ye75aSN5Yi25oyJ6ZKu5Y2z5Y+v5aSN5Yi25b2T5YmN57uT5p6cCi0gKirkuK3oi7HmlofliIfmjaIqKu+8mueVjOmdouaWh+ahiOWQjOatpeWIh+aNogoKIyMg5L2/55So5pa55rOVCgoxLiDmiZPlvIAgYGluZGV4Lmh0bWxgCjIuIOeCueWHu+aMiemSruaIluebtOaOpeaVsumUruebmOi+k+WFpeihqOi+vuW8jwozLiDmjIkgYEVudGVyYCDmiJbngrkgYD1gIOW+l+WIsOe7k+aenO+8jOe7k+aenOiHquWKqOi/m+WFpeWOhuWPsgo0LiDngrnlh7vjgIzlpI3liLbjgI3miornu5PmnpzmlL7lhaXliarotLTmnb8KCj4g5a6J5YWo6K+05piO77ya5LiN5L2/55SoIGBldmFsKClg44CC5YWI5YGa5a2X56ym55m95ZCN5Y2V5qCh6aqM77yM5YaN5bCGIGDDlyDDtyBeICVgIOi9rOaIkOWQiOazlSBKUyDov5DnrpfnrKblkI7msYLlgLzjgIIKCiMjIPCfpZog5b2p6JuL56eY57GNCgp8IOaTjeS9nCB8IOaViOaenCB8CnwtLS0tLS18LS0tLS0tfAp8IOKGkSDihpEg4oaTIOKGkyDihpAg4oaSIOKGkCDihpIgQiBBIHwg5YWo5bGP5b2p5bim54Of6IqxIHwKfCDov57ngrnmoIfpopggNSDmrKEgfCDlvIDlj5HogIXmqKHlvI/pnaLmnb8gfAp8IOi+k+WFpSBgc29sY2F0YCDlkI7lm57ovaYgfCDotZvljZrmnIvlhYvpmpDol4/kuLvpopggfAp8IEN0cmwgKyBTaGlmdCArIFQgfCDliIfmjaLotZvljZrmnIvlhYvkuLvpopggfAoKKirmnKzkvZzkuJPlsZ4qKu+8muino+mUgeS7u+aEj+W9qeibi+WQju+8jOiuoeeul+WZqOS8muiHquWKqOeul+WHuiBgNsOXNyA9IDQyYOOAggoKIyMg5oqA5pyv5qCICgrnuq8gSFRNTCAvIENTUyAvIEphdmFTY3JpcHTvvIxsb2NhbFN0b3JhZ2UgKyBTZXJ2aWNlIFdvcmtlcuOAggo=
+# 极简计算器 (Quick Calculator) v2.0
+
+简洁美观的单文件 PWA 计算器，支持鼠标与键盘双输入。
+
+## 🆕 v2.0 更新
+
+- 新增 **幂运算**（`^` 按钮与键盘 `^`，如 `2^10`）
+- 新增 **计算历史**（localStorage 保存最近 30 条，点击还原表达式）
+- **键盘完整支持**：数字、四则运算、括号、百分比、幂运算、退格、清空全覆盖
+- 新增 **一键复制结果** 与 ± 正负号切换
+- 注入 SOLCAT 彩蛋引擎，UI 全面美化
+
+## 功能
+
+- **四则运算**：加减乘除，支持括号与连续计算
+- **百分比 / 幂运算**：`50%` 自动按 0.5 处理，`^` 计算幂次
+- **键盘操作**：`Enter`/`=` 计算，`Esc`/`C` 清空，`Backspace` 退格，`^` 幂运算
+- **历史记录**：本地持久化，点击历史行回填表达式
+- **复制结果**：点击复制按钮即可复制当前结果
+- **中英文切换**：界面文案同步切换
+
+## 使用方法
+
+1. 打开 `index.html`
+2. 点击按钮或直接敲键盘输入表达式
+3. 按 `Enter` 或点 `=` 得到结果，结果自动进入历史
+4. 点击「复制」把结果放入剪贴板
+
+> 安全说明：不使用 `eval()`。先做字符白名单校验，再将 `× ÷ ^ %` 转成合法 JS 运算符后求值。
+
+## 🥚 彩蛋秘籍
+
+| 操作 | 效果 |
+|------|------|
+| ↑ ↑ ↓ ↓ ← → ← → B A | 全屏彩带烟花 |
+| 连点标题 5 次 | 开发者模式面板 |
+| 输入 `solcat` 后回车 | 赛博朋克隐藏主题 |
+| Ctrl + Shift + T | 切换赛博朋克主题 |
+
+**本作专属**：解锁任意彩蛋后，计算器会自动算出 `6×7 = 42`。
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript，localStorage + Service Worker。

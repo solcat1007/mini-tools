@@ -1,1 +1,4 @@
-X19weWNhY2hlX18vCioucHlbY29kXQouRFNfU3RvcmUKVGh1bWJzLmRiCg==
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

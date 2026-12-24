@@ -1,1 +1,57 @@
-IyDotKrlkIPom4cgKFNuYWtlIEdhbWUpCgojIyB2Mi4wIOabtOaWsO+8iDIwMjbvvIkKCi0gKirpmr7luqbpgInmi6kqKu+8mui9u+adviAvIOagh+WHhiAvIOaegemZkOS4ieaho++8jOa4uOaIj+S4reWNs+aXtueUn+aViAotICoq5LiJ56eN6YGT5YW3KirvvJrliqDpgJ8gYMK7YOOAgeWHj+mAnyBgwqtg44CB56m/5aKZIGDih4Rg77yM5q+P5ZCDIDQg5Liq6aOf54mp6ZqP5py65Yi35paw77yM6ZmQ5pe255Sf5pWI77yI5Yqg6YCf5LiO5YeP6YCf5LqS5pal77yJCi0gKirmmoLlgZzkuI7mlrnlkJHnm5gqKu+8muepuuagvOmUruaaguWBnO+8jOWxj+W5leaWueWQkeebmOaUr+aMgeaJi+acuuinpuaOp++8m+acgOmrmOWIhi/plb/luqbmnKzlnLDmjIHkuYXljJYKLSAqKuS4u+mimOearuiCpCoq77ya6Z2S6I2JIC8g5rW35rSLIC8g6JC95pelIC8g6ZyT6Jm55Zub5aWX6YWN6ImyCi0gKirpu4Tph5Hpo5/niakqKu+8mjUlIOamgueOh+WHuueOsO+8jOWQg+WIsCArNTAg5YiG5bm26Kem5Y+RIDkg56eS5b2p6Jm56JuH6LqrCgoqKuS4k+WxnuW9qeibiyoq77ya5ZCD5Yiw6buE6YeR6aOf54mp77yI5oiW55SoIEtPTkFNSSDnp5jnsY3vvInorqnom4fouqvlj5jlvanombnjgIIKCgrnu4/lhbjotKrlkIPom4fmuLjmiI/nmoTnvZHpobXniYjlrp7njrDvvIznlYzpnaLnroDmtIHvvIzmk43kvZzmtYHnlYXjgIIKCiMjIOWKn+iDvQoKLSAqKue7j+WFuOeOqeazlSoq77ya5o6n5Yi26JuH5ZCD6aOf54mp77yM6Lqr5L2T5LiN5pat5aKe6ZW/Ci0gKirnorDmkp7mo4DmtYsqKu+8muaSnuWimeaIluaSnuWIsOiHquW3seWImea4uOaIj+e7k+adnwotICoq5a6e5pe25YiG5pWwKirvvJrpobbpg6jmmL7npLrlvZPliY3lvpfliIYKLSAqKua4uOaIj+e7k+adn+W8ueeqlyoq77ya5pi+56S65pyA57uI5b6X5YiG77yM5LiA6ZSu6YeN5paw5byA5aeLCi0gKirplK7nm5jmjqfliLYqKu+8muaWueWQkemUruaIliBXQVNEIOaOp+WItuibh+eahOenu+WKqAotICoq6Ieq6YCC5bqU55S75biDKirvvJrnlLvluIPlpKflsI/oh6rliqjpgILphY3nqpflj6MKLSAqKuS4reiLseaWh+WIh+aNoioq77ya55WM6Z2i5pSv5oyB5Lit5paHL+iLseaWhwotICoq6Ieq5Yqo5YWo5bGPKirvvJrmiZPlvIDlkI7oh6rliqjov5vlhaXlhajlsY/mqKHlvI8KCiMjIOa4uOaIj+inhOWImQoKLSDkvb/nlKggKirihpEg4oaTIOKGkCDihpIqKiDmiJYgKipXIEEgUyBEKiog5o6n5Yi26JuH55qE56e75Yqo5pa55ZCRCi0g5ZCD5Yiw6aOf54mp77yI5rex6Imy5pa55Z2X77yJ5b6X5YiGICsx77yM6JuH6Lqr5aKe6ZW/Ci0g5pKe5Yiw5aKZ5aOB5oiW6Ieq5bex55qE6Lqr5L2T5YiZ5ri45oiP57uT5p2fCi0g6JuH5LiN6IO955u05o6l5o6J5aS077yI5aaC5ZCR5Y+z5pe25LiN6IO956uL5Yi75ZCR5bem77yJCgojIyDkvb/nlKjmlrnms5UKCjEuIOeUqOa1j+iniOWZqOaJk+W8gCBgaW5kZXguaHRtbGAKMi4g5ri45oiP6Ieq5Yqo5byA5aeL77yM5L2/55So5pa55ZCR6ZSu5o6n5Yi26JuH55qE56e75YqoCjMuIOWQg+WIsOmjn+eJqeW+l+WIhu+8jOWwvemHj+mBv+WFjeaSnuWimeWSjOaSnuWIsOiHquW3sQo0LiDmuLjmiI/nu5PmnZ/lkI7ngrnlh7si6YeN5paw5byA5aeLIgoKIyMg5oqA5pyv5qCICgrnuq8gSFRNTC9DU1MvSmF2YVNjcmlwdO+8jENhbnZhcyDnu5jlm77jgIIKCiMjIOW9qeibi+enmOexjQoK5omA5pyJ5bCP5bel5YW35YWx55So5ZCM5LiA5aWX5b2p6JuL5Y2P6K6u77yIRUdHIFBST1RPQ09MIHYyLjDvvInvvJoKCnwg56eY57GNIHwg5pWI5p6cIHwKfC0tLS0tLXwtLS0tLS18CnwgYOKGkSDihpEg4oaTIOKGkyDihpAg4oaSIOKGkCDihpIgQiBBYCB8IOWFqOWxj+W9qeW4pueDn+iKsSArIOinpuWPkeacrOW6lOeUqOS4k+WxnuW9qeibiyB8Cnwg6L+e54K56aG16Z2i5qCH6aKYIDUg5qyhIHwg5omT5byA5byA5Y+R6ICF5qih5byP6Z2i5p2/IHwKfCDovpPlhaUgYHNvbGNhdGAg5ZCO5oyJ5Zue6L2mIHwg5ZCv55So6LWb5Y2a5pyL5YWL6ZqQ6JeP5Li76aKYIHwKfCBgQ3RybCArIFNoaWZ0ICsgVGAgfCDliIfmjaLotZvljZrmnIvlhYvpmpDol4/kuLvpopggfAp8IOaJk+W8gOa1j+iniOWZqOaOp+WItuWPsCB8IOafpeeciyBTT0xDQVQgQVNDSUkg572y5ZCN5LiO6Kej6ZSB5o+Q56S6IHwKCj4g5o+Q56S677ya5q+P5Liq5bqU55So6L+Y6JeP5pyJ5LiA5Liq5LiT5bGe5b2p6JuL77yM6KeB5LiK5pa5IHYyLjAg5pu05paw6K+05piO44CCCg==
+# 贪吃蛇 (Snake Game)
+
+## v2.0 更新（2026）
+
+- **难度选择**：轻松 / 标准 / 极限三档，游戏中即时生效
+- **三种道具**：加速 `»`、减速 `«`、穿墙 `⇄`，每吃 4 个食物随机刷新，限时生效（加速与减速互斥）
+- **暂停与方向盘**：空格键暂停，屏幕方向盘支持手机触控；最高分/长度本地持久化
+- **主题皮肤**：青草 / 海洋 / 落日 / 霓虹四套配色
+- **黄金食物**：5% 概率出现，吃到 +50 分并触发 9 秒彩虹蛇身
+
+**专属彩蛋**：吃到黄金食物（或用 KONAMI 秘籍）让蛇身变彩虹。
+
+
+经典贪吃蛇游戏的网页版实现，界面简洁，操作流畅。
+
+## 功能
+
+- **经典玩法**：控制蛇吃食物，身体不断增长
+- **碰撞检测**：撞墙或撞到自己则游戏结束
+- **实时分数**：顶部显示当前得分
+- **游戏结束弹窗**：显示最终得分，一键重新开始
+- **键盘控制**：方向键或 WASD 控制蛇的移动
+- **自适应画布**：画布大小自动适配窗口
+- **中英文切换**：界面支持中文/英文
+- **自动全屏**：打开后自动进入全屏模式
+
+## 游戏规则
+
+- 使用 **↑ ↓ ← →** 或 **W A S D** 控制蛇的移动方向
+- 吃到食物（深色方块）得分 +1，蛇身增长
+- 撞到墙壁或自己的身体则游戏结束
+- 蛇不能直接掉头（如向右时不能立刻向左）
+
+## 使用方法
+
+1. 用浏览器打开 `index.html`
+2. 游戏自动开始，使用方向键控制蛇的移动
+3. 吃到食物得分，尽量避免撞墙和撞到自己
+4. 游戏结束后点击"重新开始"
+
+## 技术栈
+
+纯 HTML/CSS/JavaScript，Canvas 绘图。
+
+## 彩蛋秘籍
+
+所有小工具共用同一套彩蛋协议（EGG PROTOCOL v2.0）：
+
+| 秘籍 | 效果 |
+|------|------|
+| `↑ ↑ ↓ ↓ ← → ← → B A` | 全屏彩带烟花 + 触发本应用专属彩蛋 |
+| 连点页面标题 5 次 | 打开开发者模式面板 |
+| 输入 `solcat` 后按回车 | 启用赛博朋克隐藏主题 |
+| `Ctrl + Shift + T` | 切换赛博朋克隐藏主题 |
+| 打开浏览器控制台 | 查看 SOLCAT ASCII 署名与解锁提示 |
+
+> 提示：每个应用还藏有一个专属彩蛋，见上方 v2.0 更新说明。

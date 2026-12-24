@@ -1,1 +1,20 @@
-ewogICJ2ZXJzaW9uIjogIjIuMC4wIiwKICAibmFtZSI6ICLnrJTorrDliqnmiYsgwrcg5bCP5bel5YW3IiwKICAic2hvcnRfbmFtZSI6ICLnrJTorrDliqnmiYsiLAogICJkZXNjcmlwdGlvbiI6ICLnrJTorrAv5b6F5Yqe5Y+M5qih5byP44CB5pCc57Si5LiO5b+r5o2355+t6K+tIHYyLjAiLAogICJzdGFydF91cmwiOiAiLi9pbmRleC5odG1sIiwKICAic2NvcGUiOiAiLi8iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiI2Y2ZjdmOSIsCiAgInRoZW1lX2NvbG9yIjogIiM2NmJiNmEiLAogICJpY29ucyI6IFsKICAgIHsKICAgICAgInNyYyI6ICIuL2ljb24uc3ZnIiwKICAgICAgInNpemVzIjogImFueSIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiLAogICAgICAicHVycG9zZSI6ICJhbnkgbWFza2FibGUiCiAgICB9CiAgXQp9Cg==
+{
+  "version": "2.0.0",
+  "name": "笔记助手 · 小工具",
+  "short_name": "笔记助手",
+  "description": "笔记/待办双模式、搜索与快捷短语 v2.0",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f9",
+  "theme_color": "#66bb6a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

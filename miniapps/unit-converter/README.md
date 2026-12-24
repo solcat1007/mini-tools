@@ -1,1 +1,44 @@
-IyDljZXkvY3mjaLnrpflmaggKFVuaXQgQ29udmVydGVyKSB2Mi4wCgrljZXmlofku7YgUFdBIOWNleS9jeaNoueul+W3peWFt++8jOe6r+WJjeerr+OAgeemu+e6v+WPr+eUqOOAggoKIyMg8J+GlSB2Mi4wIOabtOaWsAoKLSDmlrDlop4gKirop5LluqYgLyDljovlipsgLyDog73ph48qKiDkuInlpKfnsbvliKvvvIzml7bpl7TnsbvliKvmianlhYXliLDmnIjjgIHlubQKLSDmlrDlop4gKirmjaLnrpfljoblj7IqKu+8iGxvY2FsU3RvcmFnZSDkv53lrZjmnIDov5EgMzAg5p2h77yM54K55Ye75Y2z5Y+v6L+Y5Y6f77yJCi0g5paw5aKeICoq6ZW/5oyJ57uT5p6c5aSN5Yi2KirvvIjkuZ/mlK/mjIHlj4zlh7vlpI3liLbvvInvvIzlubbluKblpI3liLbmj5DnpLoKLSBVSSDlhajpnaLnvo7ljJbvvJrljaHniYflvI/luIPlsYDjgIHlvLrosIPoibLnu5PmnpzljLrjgIHlk43lupTlvI/nvZHmoLwKLSDms6jlhaUgU09MQ0FUIOW9qeibi+W8leaTju+8jOavj+S4qumhueebrumDveacieS4k+WxnuW9qeibiwoKIyMg5Yqf6IO9CgotICoq5Y2B5aSn57G75YirKirvvJrplb/luqbjgIHph43ph4/jgIHmuKnluqbjgIHpnaLnp6/jgIHkvZPnp6/jgIHml7bpl7TjgIHpgJ/luqbjgIHmlbDmja7lrZjlgqjjgIHop5LluqbjgIHljovlipvjgIHog73ph48KLSAqKuWPjOWQkeaNoueulyoq77ya5Lu75oSP6YCJ5oup5rqQ5LiO55uu5qCH5Y2V5L2N77yM5LiA6ZSu5Lqk5o2iCi0gKirlrp7ml7borqHnrpcqKu+8mui+k+WFpeaVsOWAvOWNs+aXtuaNoueul++8jOiHquWKqOWkhOeQhuaegeWwjy/mnoHlpKfmlbDlgLznmoTnp5HlraborqHmlbDms5UKLSAqKua4qeW6puS4k+eUqOWFrOW8jyoq77ya5pGE5rCPIC8g5Y2O5rCPIC8g5byA5bCU5paH6Z2e57q/5oCn5o2i566XCi0gKirkuK3oi7HmlofliIfmjaIqKu+8muexu+WIq+WQjeensOS4jueVjOmdouaWh+ahiOWQjOatpeWIh+aNogotICoq5pys5Zyw5Y6G5Y+yKirvvJrmjaLnrpforrDlvZXmjIHkuYXljJbvvIzmuIXnqbov6L+Y5Y6f5LiA5q2l5Yiw5L2NCgojIyDkvb/nlKjmlrnms5UKCjEuIOeUqOa1j+iniOWZqOaJk+W8gCBgaW5kZXguaHRtbGDvvIjmiJblronoo4XkuLogUFdBIOemu+e6v+S9v+eUqO+8iQoyLiDpgInmi6nnsbvliKvvvIzovpPlhaXmlbDlgLzvvIzpgInmi6njgIzku47jgI3jgIzliLDjgI3ljZXkvY0KMy4g57uT5p6c5a6e5pe25pi+56S677yb6ZW/5oyJ77yI5oiW5Y+M5Ye777yJ57uT5p6c5Yy65Y2z5Y+v5aSN5Yi2CjQuIOeCueWHu+S4i+aWueWOhuWPsuiusOW9leWPr+S4gOmUrui/mOWOn+W9k+aXtueahOaNoueulwoKIyMg8J+lmiDlvanom4vnp5jnsY0KCumAmueUqOenmOexje+8iOaJgOaciSBTT0xDQVQg5bqU55So6YCa55So77yJ77yaCgp8IOaTjeS9nCB8IOaViOaenCB8CnwtLS0tLS18LS0tLS0tfAp8IOKGkSDihpEg4oaTIOKGkyDihpAg4oaSIOKGkCDihpIgQiBBIHwg5YWo5bGP5b2p5bim54Of6IqxIHwKfCDov57ngrnmoIfpopggNSDmrKEgfCDlvIDlj5HogIXmqKHlvI/pnaLmnb8gfAp8IOi+k+WFpSBgc29sY2F0YCDlkI7lm57ovaYgfCDotZvljZrmnIvlhYvpmpDol4/kuLvpopggfAp8IEN0cmwgKyBTaGlmdCArIFQgfCDliIfmjaLotZvljZrmnIvlhYvkuLvpopggfAoKKirmnKzkvZzkuJPlsZ4qKu+8muino+mUgeS7u+aEj+W9qeibi+WQju+8jOaNoueul+e7k+aenOS8muS4tOaXtuWPmOaIkOOAjDQyIOKAlOKAlCDkuIfniannu4jmnoHnrZTmoYjjgI3jgIIKCiMjIOaKgOacr+agiAoK57qvIEhUTUwgLyBDU1MgLyBKYXZhU2NyaXB077yMbG9jYWxTdG9yYWdlIOaMgeS5heWMlu+8jFNlcnZpY2UgV29ya2VyIOemu+e6v+e8k+WtmOOAggo=
+# 单位换算器 (Unit Converter) v2.0
+
+单文件 PWA 单位换算工具，纯前端、离线可用。
+
+## 🆕 v2.0 更新
+
+- 新增 **角度 / 压力 / 能量** 三大类别，时间类别扩充到月、年
+- 新增 **换算历史**（localStorage 保存最近 30 条，点击即可还原）
+- 新增 **长按结果复制**（也支持双击复制），并带复制提示
+- UI 全面美化：卡片式布局、强调色结果区、响应式网格
+- 注入 SOLCAT 彩蛋引擎，每个项目都有专属彩蛋
+
+## 功能
+
+- **十大类别**：长度、重量、温度、面积、体积、时间、速度、数据存储、角度、压力、能量
+- **双向换算**：任意选择源与目标单位，一键交换
+- **实时计算**：输入数值即时换算，自动处理极小/极大数值的科学计数法
+- **温度专用公式**：摄氏 / 华氏 / 开尔文非线性换算
+- **中英文切换**：类别名称与界面文案同步切换
+- **本地历史**：换算记录持久化，清空/还原一步到位
+
+## 使用方法
+
+1. 用浏览器打开 `index.html`（或安装为 PWA 离线使用）
+2. 选择类别，输入数值，选择「从」「到」单位
+3. 结果实时显示；长按（或双击）结果区即可复制
+4. 点击下方历史记录可一键还原当时的换算
+
+## 🥚 彩蛋秘籍
+
+通用秘籍（所有 SOLCAT 应用通用）：
+
+| 操作 | 效果 |
+|------|------|
+| ↑ ↑ ↓ ↓ ← → ← → B A | 全屏彩带烟花 |
+| 连点标题 5 次 | 开发者模式面板 |
+| 输入 `solcat` 后回车 | 赛博朋克隐藏主题 |
+| Ctrl + Shift + T | 切换赛博朋克主题 |
+
+**本作专属**：解锁任意彩蛋后，换算结果会临时变成「42 —— 万物终极答案」。
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript，localStorage 持久化，Service Worker 离线缓存。

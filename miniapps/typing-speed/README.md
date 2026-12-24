@@ -1,1 +1,52 @@
-IyDmiZPlrZfmtYvpgJ8gKFR5cGluZyBTcGVlZCBUZXN0KQoKIyMgdjIuMCDmm7TmlrDvvIgyMDI277yJCgotICoq5aSa6K+t6KiA6K+N5bqTKirvvJroi7HmlocgLyDkuK3mlocgLyDku6PnoIHkuInlpZfmlofmnKzvvIzlpJbliqDoh6rlrprkuYnmlofmnKznspjotLQKLSAqKuWHhuehruW6pue7n+iuoSoq77ya6ZSZ6K+v5a2X56ym5pWw44CB5YeG56Gu546H5a6e5pe26K6h566X77yM6ZSZ6K+v5a2X5rOi5rWq57q/6auY5Lqu77yM5b2T5YmN5a2X56ym5YWJ5qCHCi0gKirljoblj7LmiJDnu6nlm77ooagqKu+8mkNhbnZhcyDmn7Hnirblm77vvIhXUE3vvIkrIOaKmOe6v++8iOWHhuehrueOh++8ie+8jOS/neeVmeacgOi/kSAxMCDmrKHmiJDnu6kKLSAqKuWujOaIkC/mjaLkuIDmrrUv6YeN5p2lKirvvJrlrozmlbTmtYvor5XmtYHnqIvvvIzlrozmiJDml7boh6rliqjorrDlvZXmiJDnu6kKLSAqKumUmeivr+mrmOS6ruS4jumFjeiJsioq77ya5q2j56Gu57u/6Imy44CB6ZSZ6K+v57qi6Imy5rOi5rWq57q/44CB5b2T5YmN5a2X56ym5o+P6L65CgoqKuS4k+WxnuW9qeibiyoq77yaMTAwJSDlh4bnoa7njoflrozmiJDop6PplIHjgIzlroznvo7ml6Dor6/jgI3vvJs4MCsgV1BNIOino+mUgeOAjOmUruebmOmXqueUteOAjeOAggoKCuWcqOe6v+aJk+Wtl+mAn+W6pua1i+ivleW3peWFt++8jOWunuaXtuaYvuekuiBXUE3jgIHlh4bnoa7njoflkoznlKjml7bjgIIKCiMjIOWKn+iDvQoKLSAqKumaj+acuuaWh+acrCoq77ya5YaF572u5Lit6Iux5paH5paH5pys5bqT77yM5q+P5qyh6ZqP5py66YCJ5Y+WCi0gKirlrp7ml7bpq5jkuq4qKu+8muato+ehruWtl+e7v+iJsuOAgemUmeivr+Wtl+e6ouiJsuS4i+WIkue6v+OAgeW9k+WJjeWtl+W6lemDqOWFieaghwotICoqV1BNIOe7n+iuoSoq77ya5oyJ5qCH5YeGIDUg5a2X56ymL+ivjeiuoeeul+avj+WIhumSn+aJk+Wtl+mAn+W6pgotICoq5YeG56Gu546HKirvvJrlrp7ml7borqHnrpfovpPlhaXlh4bnoa7njofnmb7liIbmr5QKLSAqKuiuoeaXtioq77ya5LuO56ys5LiA5qyh5oyJ6ZSu5byA5aeL6K6h5pe2Ci0gKirmjaLkuIDmrrUqKu+8mumaj+acuuWIh+aNouaWsOeahOa1i+ivleaWh+acrAotICoq5Lit6Iux5paH5YiH5o2iKirvvJrnlYzpnaLlkozmtYvor5XmlofmnKzlkIzmraXliIfmjaLor63oqIAKLSAqKuWFqOWxj+aooeW8jyoq77ya5LiT5rOo5rWL6K+V5L2T6aqMCgojIyDkvb/nlKjmlrnms5UKCjEuIOeUqOa1j+iniOWZqOaJk+W8gCBgaW5kZXguaHRtbGAKMi4g54K55Ye75paH5pys5Yy65Z+f5oiW55u05o6l5byA5aeL5omT5a2XCjMuIOaMieeFp+aYvuekuueahOaWh+Wtl+mAkOS4qui+k+WFpQo0LiDlrp7ml7bmn6XnnIvlj7PkvqfnmoQgV1BN44CB5YeG56Gu546H5ZKM55So5pe2CjUuIOi+k+WFpeWujOaJgOacieaWh+Wtl+WQjuiHquWKqOWBnOatouiuoeaXtgo2LiDngrnlh7si5o2i5LiA5q61IuW8gOWni+aWsOeahOa1i+ivlQoKIyMg5oqA5pyv5qCICgrnuq8gSFRNTC9DU1MvSmF2YVNjcmlwdOOAggoKIyMg5b2p6JuL56eY57GNCgrmiYDmnInlsI/lt6XlhbflhbHnlKjlkIzkuIDlpZflvanom4vljY/orq7vvIhFR0cgUFJPVE9DT0wgdjIuMO+8ie+8mgoKfCDnp5jnsY0gfCDmlYjmnpwgfAp8LS0tLS0tfC0tLS0tLXwKfCBg4oaRIOKGkSDihpMg4oaTIOKGkCDihpIg4oaQIOKGkiBCIEFgIHwg5YWo5bGP5b2p5bim54Of6IqxICsg6Kem5Y+R5pys5bqU55So5LiT5bGe5b2p6JuLIHwKfCDov57ngrnpobXpnaLmoIfpopggNSDmrKEgfCDmiZPlvIDlvIDlj5HogIXmqKHlvI/pnaLmnb8gfAp8IOi+k+WFpSBgc29sY2F0YCDlkI7mjInlm57ovaYgfCDlkK/nlKjotZvljZrmnIvlhYvpmpDol4/kuLvpopggfAp8IGBDdHJsICsgU2hpZnQgKyBUYCB8IOWIh+aNoui1m+WNmuaci+WFi+makOiXj+S4u+mimCB8Cnwg5omT5byA5rWP6KeI5Zmo5o6n5Yi25Y+wIHwg5p+l55yLIFNPTENBVCBBU0NJSSDnvbLlkI3kuI7op6PplIHmj5DnpLogfAoKPiDmj5DnpLrvvJrmr4/kuKrlupTnlKjov5jol4/mnInkuIDkuKrkuJPlsZ7lvanom4vvvIzop4HkuIrmlrkgdjIuMCDmm7TmlrDor7TmmI7jgIIK
+# 打字测速 (Typing Speed Test)
+
+## v2.0 更新（2026）
+
+- **多语言词库**：英文 / 中文 / 代码三套文本，外加自定义文本粘贴
+- **准确度统计**：错误字符数、准确率实时计算，错误字波浪线高亮，当前字符光标
+- **历史成绩图表**：Canvas 柱状图（WPM）+ 折线（准确率），保留最近 10 次成绩
+- **完成/换一段/重来**：完整测试流程，完成时自动记录成绩
+- **错误高亮与配色**：正确绿色、错误红色波浪线、当前字符描边
+
+**专属彩蛋**：100% 准确率完成解锁「完美无误」；80+ WPM 解锁「键盘闪电」。
+
+
+在线打字速度测试工具，实时显示 WPM、准确率和用时。
+
+## 功能
+
+- **随机文本**：内置中英文文本库，每次随机选取
+- **实时高亮**：正确字绿色、错误字红色下划线、当前字底部光标
+- **WPM 统计**：按标准 5 字符/词计算每分钟打字速度
+- **准确率**：实时计算输入准确率百分比
+- **计时**：从第一次按键开始计时
+- **换一段**：随机切换新的测试文本
+- **中英文切换**：界面和测试文本同步切换语言
+- **全屏模式**：专注测试体验
+
+## 使用方法
+
+1. 用浏览器打开 `index.html`
+2. 点击文本区域或直接开始打字
+3. 按照显示的文字逐个输入
+4. 实时查看右侧的 WPM、准确率和用时
+5. 输入完所有文字后自动停止计时
+6. 点击"换一段"开始新的测试
+
+## 技术栈
+
+纯 HTML/CSS/JavaScript。
+
+## 彩蛋秘籍
+
+所有小工具共用同一套彩蛋协议（EGG PROTOCOL v2.0）：
+
+| 秘籍 | 效果 |
+|------|------|
+| `↑ ↑ ↓ ↓ ← → ← → B A` | 全屏彩带烟花 + 触发本应用专属彩蛋 |
+| 连点页面标题 5 次 | 打开开发者模式面板 |
+| 输入 `solcat` 后按回车 | 启用赛博朋克隐藏主题 |
+| `Ctrl + Shift + T` | 切换赛博朋克隐藏主题 |
+| 打开浏览器控制台 | 查看 SOLCAT ASCII 署名与解锁提示 |
+
+> 提示：每个应用还藏有一个专属彩蛋，见上方 v2.0 更新说明。

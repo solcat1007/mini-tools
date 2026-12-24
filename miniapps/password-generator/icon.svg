@@ -1,1 +1,6 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9IiNlZjUzNTAiLz4KICA8dGV4dCB4PSIyNTYiIHk9IjI1NiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgJ1BpbmdGYW5nIFNDJywgJ01pY3Jvc29mdCBZYUhlaScsIHNhbnMtc2VyaWYiCiAgICAgICAgZm9udC1zaXplPSIyNjAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNmZmZmZmYiCiAgICAgICAgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiPuWvhjwvdGV4dD4KPC9zdmc+Cg==
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#ef5350"/>
+  <text x="256" y="256" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="260" font-weight="600" fill="#ffffff"
+        text-anchor="middle" dominant-baseline="central">密</text>
+</svg>

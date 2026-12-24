@@ -1,1 +1,43 @@
-IyDkvr/nrb7mnKwgKE5vdGUgUGFkKSB2Mi4wCgrljZXmlofku7YgUFdBIOS+v+etvuW3peWFt++8jOaUr+aMgeWkmueslOiusOOAgeiHquWKqOS/neWtmOS4jiBNYXJrZG93biDpooTop4jjgIIKCiMjIPCfhpUgdjIuMCDmm7TmlrAKCi0g5paw5aKeICoq5aSa56yU6K6w5YiH5o2iKirvvJrpobbpg6jmoIfnrb7moI/mlrDlu7ogLyDliIfmjaIgLyDliKDpmaTnrJTorrDvvIzlkIToh6rni6znq4vkv53lrZgKLSDmlrDlop4gKiroh6rliqjkv53lrZjnirbmgIHmj5DnpLoqKu+8muWwj+WchueCuSArIOOAjOS/neWtmOS4reKApiAvIOW3suS/neWtmCBISDpNTTpTU+OAjQotIOaWsOWiniAqKk1hcmtkb3duIOmihOiniCoq77ya5qCH6aKY44CB57KX5L2T44CB5pac5L2T44CB5Yig6Zmk57q/44CB5YiX6KGo44CB5byV55So44CB5Luj56CB5Z2X44CB6ZO+5o6lCi0g5a2X5pWw57uf6K6h5Y2H57qn5Li6ICoq5a2X56ymIC8g6K+N5pWwIC8g6KGM5pWwKiog5LiJ6aG5Ci0g5rOo5YWlIFNPTENBVCDlvanom4vlvJXmk47vvIxVSSDlhajpnaLnvo7ljJYKCiMjIOWKn+iDvQoKLSAqKuWNs+aXtue8lui+kSoq77ya5omT5byA5Y2z5Y+v5YaZ77yM5peg6ZyA55m75b2VCi0gKirpmLLmipboh6rliqjkv53lrZgqKu+8muWBnOatoui+k+WFpSA1MDBtcyDlkI7okL3nm5jvvIzlh4/lsJHplb/mlofmnKzlhpnlhaXlvIDplIAKLSAqKueslOiusOagh+mimCoq77ya5Y+v6Ieq5a6a5LmJ5qCH6aKY77yM5qCH562+5qCP5ZCM5q2l5pi+56S6Ci0gKirlr7zlh7ogVFhUKirvvJrku6XlvZPliY3nrJTorrDmoIfpopjlkb3lkI3kuIvovb0KLSAqKuS4reiLseaWh+WIh+aNoioq77ya55WM6Z2i5paH5qGI5ZCM5q2l5YiH5o2iCgojIyDkvb/nlKjmlrnms5UKCjEuIOaJk+W8gCBgaW5kZXguaHRtbGAKMi4g6L6T5YWl5q2j5paH77yM5qCH6aKY5Y+v55WZ56m677yI6buY6K6k44CM5pyq5ZG95ZCN56yU6K6w44CN77yJCjMuIOeCueOAjOmihOiniOOAjeafpeeciyBNYXJrZG93biDmuLLmn5PmlYjmnpzvvIzngrnjgIznvJbovpHjgI3ov5Tlm54KNC4g54K5IGArIOaWsOW7umAg5Yib5bu65LiL5LiA5p2h56yU6K6w77yb5qCH562+5LiK55qEIGDDl2Ag5Yig6Zmk5b2T5YmN56yU6K6wCgo+IE1hcmtkb3duIOmihOiniOWFiOWvuei+k+WFpeWBmiBIVE1MIOi9rOS5ieWGjea4suafk++8jOadnOe7nSBYU1PjgIIKCiMjIPCfpZog5b2p6JuL56eY57GNCgp8IOaTjeS9nCB8IOaViOaenCB8CnwtLS0tLS18LS0tLS0tfAp8IOKGkSDihpEg4oaTIOKGkyDihpAg4oaSIOKGkCDihpIgQiBBIHwg5YWo5bGP5b2p5bim54Of6IqxIHwKfCDov57ngrnmoIfpopggNSDmrKEgfCDlvIDlj5HogIXmqKHlvI/pnaLmnb8gfAp8IOi+k+WFpSBgc29sY2F0YCDlkI7lm57ovaYgfCDotZvljZrmnIvlhYvpmpDol4/kuLvpopggfAp8IEN0cmwgKyBTaGlmdCArIFQgfCDliIfmjaLotZvljZrmnIvlhYvkuLvpopggfAoKKirmnKzkvZzkuJPlsZ4qKu+8muino+mUgeS7u+aEj+W9qeibi+WQju+8jOW9k+WJjeeslOiusOS8muiHquWKqOWGmeWFpeS4gOautemakOiXjyBNYXJrZG93biDlhoXlrrnjgIIKCiMjIOaKgOacr+agiAoK57qvIEhUTUwgLyBDU1MgLyBKYXZhU2NyaXB077yMbG9jYWxTdG9yYWdlICsgU2VydmljZSBXb3JrZXLjgIIK
+# 便签本 (Note Pad) v2.0
+
+单文件 PWA 便签工具，支持多笔记、自动保存与 Markdown 预览。
+
+## 🆕 v2.0 更新
+
+- 新增 **多笔记切换**：顶部标签栏新建 / 切换 / 删除笔记，各自独立保存
+- 新增 **自动保存状态提示**：小圆点 + 「保存中… / 已保存 HH:MM:SS」
+- 新增 **Markdown 预览**：标题、粗体、斜体、删除线、列表、引用、代码块、链接
+- 字数统计升级为 **字符 / 词数 / 行数** 三项
+- 注入 SOLCAT 彩蛋引擎，UI 全面美化
+
+## 功能
+
+- **即时编辑**：打开即可写，无需登录
+- **防抖自动保存**：停止输入 500ms 后落盘，减少长文本写入开销
+- **笔记标题**：可自定义标题，标签栏同步显示
+- **导出 TXT**：以当前笔记标题命名下载
+- **中英文切换**：界面文案同步切换
+
+## 使用方法
+
+1. 打开 `index.html`
+2. 输入正文，标题可留空（默认「未命名笔记」）
+3. 点「预览」查看 Markdown 渲染效果，点「编辑」返回
+4. 点 `+ 新建` 创建下一条笔记；标签上的 `×` 删除当前笔记
+
+> Markdown 预览先对输入做 HTML 转义再渲染，杜绝 XSS。
+
+## 🥚 彩蛋秘籍
+
+| 操作 | 效果 |
+|------|------|
+| ↑ ↑ ↓ ↓ ← → ← → B A | 全屏彩带烟花 |
+| 连点标题 5 次 | 开发者模式面板 |
+| 输入 `solcat` 后回车 | 赛博朋克隐藏主题 |
+| Ctrl + Shift + T | 切换赛博朋克主题 |
+
+**本作专属**：解锁任意彩蛋后，当前笔记会自动写入一段隐藏 Markdown 内容。
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript，localStorage + Service Worker。

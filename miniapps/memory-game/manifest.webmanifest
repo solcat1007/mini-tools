@@ -1,1 +1,20 @@
-ewogICJuYW1lIjogIuiusOW/hue/u+eJjCDCtyB2Mi4wIiwKICAic2hvcnRfbmFtZSI6ICLorrDlv4bnv7vniYwiLAogICJkZXNjcmlwdGlvbiI6ICLorrDlv4bnv7vniYwgdjIuMO+8muWbm+aho+mavuW6puOAgeiuoeaXtuatpeaVsOOAgei/nuWHu+WlluWKseOAgeacgOS9s+iusOW9leS4jiAzRCDnv7vovazliqjnlLsiLAogICJzdGFydF91cmwiOiAiLi9pbmRleC5odG1sIiwKICAic2NvcGUiOiAiLi8iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiI2Y2ZjdmOSIsCiAgInRoZW1lX2NvbG9yIjogIiM3ZTU3YzIiLAogICJpY29ucyI6IFsKICAgIHsKICAgICAgInNyYyI6ICIuL2ljb24uc3ZnIiwKICAgICAgInNpemVzIjogImFueSIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiLAogICAgICAicHVycG9zZSI6ICJhbnkgbWFza2FibGUiCiAgICB9CiAgXSwKICAidmVyc2lvbiI6ICIyLjAuMCIKfQo=
+{
+  "name": "记忆翻牌 · v2.0",
+  "short_name": "记忆翻牌",
+  "description": "记忆翻牌 v2.0：四档难度、计时步数、连击奖励、最佳记录与 3D 翻转动画",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f9",
+  "theme_color": "#7e57c2",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "version": "2.0.0"
+}

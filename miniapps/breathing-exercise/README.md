@@ -1,1 +1,74 @@
-IyDlkbzlkLjnu4PkuaAgKEJyZWF0aGluZyBFeGVyY2lzZSkKCiMjIHYyLjAg5pu05paw77yIMjAyNu+8iQoKLSAqKuWFreenjeWRvOWQuOazlSoq77yaNC03LTjjgIHnrrHlvI/jgIHoiJLnvJPjgIHliqnnnKDjgIHkuJPms6jjgIHoh6rlrprkuYkKLSAqKuiHquWumuS5ieaXtumVvyoq77ya6Ieq55Sx6K6+572u5ZC45rCUL+Wxj+aBry/lkbzmsJQv5pS+5p2+56eS5pWw5LiO6L2u5pWw77yM5Y2z5pe25bqU55SoCi0gKirmn5Tlkozpn7PmlYgqKu+8mldlYkF1ZGlvIOWunuaXtuWQiOaIkOmYtuauteaPkOekuumfs++8jOS4gOmUruW8gOWFs++8jOmbtuWklumDqOS+nei1lgotICoq6L+b5bqm546vKirvvJrlpJblnIjlnIblvKfmmL7npLrmlbTlnLrnu4PkuaDlrozmiJDluqYKLSAqKue7g+S5oOe7n+iuoSoq77ya5LuK5pelIC8g57Sv6K6hIC8g6L+e57ut5aSp5pWw77yMbG9jYWxTdG9yYWdlIOaMgeS5heWMlgoKKirkuJPlsZ7lvanom4sqKu+8muWujOaVtOWBmuWujOS4gOi9rue7g+S5oOino+mUgeOAjOemheWumui+vuaIkOOAje+8jOWchueOr+WPmOmHkeW5tuWlj+S4iuihjOmfs+mYtuOAggoKCuS4gOS4queugOa0geeahOWRvOWQuOe7g+S5oOe9kemhteW6lOeUqO+8jOmAmui/h+WchuW9ouWKqOeUu+W8leWvvOeUqOaIt+i/m+ihjOacieiKguWlj+eahOa3seWRvOWQuOiuree7g++8jOW4ruWKqeaUvuadvui6q+W/g+OAgee8k+ino+WOi+WKm+OAggoKIyMg5Yqf6IO954m55oCnCgotICoq5LiJ56eN5ZG85ZC45qih5byPKioKICAtICoqNC03LTgg5ZG85ZC45rOVKirvvJrlkLjmsJQgNCDnp5Ig4oaSIOWxj+aBryA3IOenkiDihpIg5ZG85rCUIDgg56eS77yM5YWxIDQg6L2uCiAgLSAqKuebkuW8j+WRvOWQuCoq77ya5ZC45rCUIDQg56eSIOKGkiDlsY/mga8gNCDnp5Ig4oaSIOWRvOawlCA0IOenkiDihpIg5pS+5p2+IDQg56eS77yM5YWxIDUg6L2uCiAgLSAqKjQtNC00LTQg5ZG85ZC45rOVKirvvJrlkLjmsJQgNCDnp5Ig4oaSIOWxj+aBryA0IOenkiDihpIg5ZG85rCUIDQg56eSIOKGkiDmlL7mnb4gNCDnp5LvvIzlhbEgNCDova4KLSAqKuWPr+inhuWMluW8leWvvCoq77yaQ2FudmFzIOe7mOWItueahOWchuW9ouWKqOeUu++8jOWQuOawlOaXtuWchuW8p+WinumVv++8jOWRvOawlOaXtuWchuW8p+e8qeWHj++8jOebtOingui3n+majwotICoq5Lit6Iux5paH5YiH5o2iKirvvJrmlK/mjIHkuK3mloflkozoi7HmlofnlYzpnaLvvIzngrnlh7vlt6bkuIrop5LmjInpkq7ljbPlj6/liIfmjaIKLSAqKuWFqOWxj+aooeW8jyoq77ya5LiT5rOo57uD5Lmg5pe25LiA6ZSu6L+b5YWl5YWo5bGPCi0gKirorqHml7bmj5DnpLoqKu+8muavj+S4qumYtuauteaYvuekuuWJqeS9meenkuaVsO+8jOiKguWlj+a4heaZsAotICoq6L2u5qyh6K6h5pWwKirvvJrlrp7ml7bmmL7npLrlvZPliY3nu4PkuaDova7mrKEKCiMjIOS9v+eUqOaWueazlQoKMS4g55u05o6l5Zyo5rWP6KeI5Zmo5Lit5omT5byAIGBpbmRleC5odG1sYAoyLiDpgInmi6nlkbzlkLjmqKHlvI/vvIjpu5jorqQgNC03LTjvvIkKMy4g54K55Ye744CM5byA5aeL44CN5oyJ6ZKu77yM6Lef6ZqP5Yqo55S75o+Q56S66L+b6KGM5ZG85ZC4CjQuIOe7g+S5oOi/h+eoi+S4reWPr+maj+aXtueCueWHu+OAjOWBnOatouOAjee7k+adnwoKIyMg6aG555uu57uT5p6ECgpgYGAK5ZG85ZC457uD5LmgLwrilJzilIDilIAgaW5kZXguaHRtbCAgICAjIOS4u+mhtemdou+8iOWNleaWh+S7tuW6lOeUqO+8iQrilJzilIDilIAgUkVBRE1FLm1kICAgICAjIOmhueebruivtOaYjgrilJTilIDilIAgLmdpdGlnbm9yZQpgYGAKCiMjIOaKgOacr+WunueOsAoKLSDnuq/liY3nq6/lrp7njrDvvIzml6DpnIDku7vkvZXkvp3otZbmiJbmnoTlu7rlt6XlhbcKLSBIVE1MNSBDYW52YXMg57uY5Yi25ZG85ZC45Yqo55S7Ci0g5Y6f55SfIEphdmFTY3JpcHQg5o6n5Yi25ZG85ZC46IqC5aWP5LiO54q25oCB5YiH5o2iCi0g5ZON5bqU5byP6K6+6K6h77yM6YCC6YWN5qGM6Z2i5ZKM56e75Yqo56uvCgojIyDlt7Lnn6Xpl67popgKCjEuIOebkuW8j+WRvOWQuOS4jiA0LTQtNC00IOaooeW8j+WunumZheatpemqpOebuOWQjO+8iOS7hei9ruaVsOS4jeWQjO+8ie+8jOWPr+iAg+iZkeWQiOW5tgoyLiDlhajlsY/mjInpkq7mlofmnKzmnKrlm73pmYXljJbvvIzliIfmjaLoi7HmloflkI7ku43mmL7npLrkuK3mlocKMy4g5YWo5bGP5oyJ6ZKu6L+b5YWlL+mAgOWHuuWFqOWxj+WQjuaWh+acrOacquabtOaWsOeKtuaAgeaPkOekugo0LiDmraXpqqTliIfmjaLml7blnIblvKfliqjnlLvmnInnn63mmoLpl6rng4EKCiMjIOiuuOWPrwoKTUlUCgojIyDlvanom4vnp5jnsY0KCuaJgOacieWwj+W3peWFt+WFseeUqOWQjOS4gOWll+W9qeibi+WNj+iuru+8iEVHRyBQUk9UT0NPTCB2Mi4w77yJ77yaCgp8IOenmOexjSB8IOaViOaenCB8CnwtLS0tLS18LS0tLS0tfAp8IGDihpEg4oaRIOKGkyDihpMg4oaQIOKGkiDihpAg4oaSIEIgQWAgfCDlhajlsY/lvanluKbng5/oirEgKyDop6blj5HmnKzlupTnlKjkuJPlsZ7lvanom4sgfAp8IOi/nueCuemhtemdouagh+mimCA1IOasoSB8IOaJk+W8gOW8gOWPkeiAheaooeW8j+mdouadvyB8Cnwg6L6T5YWlIGBzb2xjYXRgIOWQjuaMieWbnui9piB8IOWQr+eUqOi1m+WNmuaci+WFi+makOiXj+S4u+mimCB8CnwgYEN0cmwgKyBTaGlmdCArIFRgIHwg5YiH5o2i6LWb5Y2a5pyL5YWL6ZqQ6JeP5Li76aKYIHwKfCDmiZPlvIDmtY/op4jlmajmjqfliLblj7AgfCDmn6XnnIsgU09MQ0FUIEFTQ0lJIOe9suWQjeS4juino+mUgeaPkOekuiB8Cgo+IOaPkOekuu+8muavj+S4quW6lOeUqOi/mOiXj+acieS4gOS4quS4k+WxnuW9qeibi++8jOingeS4iuaWuSB2Mi4wIOabtOaWsOivtOaYjuOAggo=
+# 呼吸练习 (Breathing Exercise)
+
+## v2.0 更新（2026）
+
+- **六种呼吸法**：4-7-8、箱式、舒缓、助眠、专注、自定义
+- **自定义时长**：自由设置吸气/屏息/呼气/放松秒数与轮数，即时应用
+- **柔和音效**：WebAudio 实时合成阶段提示音，一键开关，零外部依赖
+- **进度环**：外圈圆弧显示整场练习完成度
+- **练习统计**：今日 / 累计 / 连续天数，localStorage 持久化
+
+**专属彩蛋**：完整做完一轮练习解锁「禅定达成」，圆环变金并奏上行音阶。
+
+
+一个简洁的呼吸练习网页应用，通过圆形动画引导用户进行有节奏的深呼吸训练，帮助放松身心、缓解压力。
+
+## 功能特性
+
+- **三种呼吸模式**
+  - **4-7-8 呼吸法**：吸气 4 秒 → 屏息 7 秒 → 呼气 8 秒，共 4 轮
+  - **盒式呼吸**：吸气 4 秒 → 屏息 4 秒 → 呼气 4 秒 → 放松 4 秒，共 5 轮
+  - **4-4-4-4 呼吸法**：吸气 4 秒 → 屏息 4 秒 → 呼气 4 秒 → 放松 4 秒，共 4 轮
+- **可视化引导**：Canvas 绘制的圆形动画，吸气时圆弧增长，呼气时圆弧缩减，直观跟随
+- **中英文切换**：支持中文和英文界面，点击左上角按钮即可切换
+- **全屏模式**：专注练习时一键进入全屏
+- **计时提示**：每个阶段显示剩余秒数，节奏清晰
+- **轮次计数**：实时显示当前练习轮次
+
+## 使用方法
+
+1. 直接在浏览器中打开 `index.html`
+2. 选择呼吸模式（默认 4-7-8）
+3. 点击「开始」按钮，跟随动画提示进行呼吸
+4. 练习过程中可随时点击「停止」结束
+
+## 项目结构
+
+```
+呼吸练习/
+├── index.html    # 主页面（单文件应用）
+├── README.md     # 项目说明
+└── .gitignore
+```
+
+## 技术实现
+
+- 纯前端实现，无需任何依赖或构建工具
+- HTML5 Canvas 绘制呼吸动画
+- 原生 JavaScript 控制呼吸节奏与状态切换
+- 响应式设计，适配桌面和移动端
+
+## 已知问题
+
+1. 盒式呼吸与 4-4-4-4 模式实际步骤相同（仅轮数不同），可考虑合并
+2. 全屏按钮文本未国际化，切换英文后仍显示中文
+3. 全屏按钮进入/退出全屏后文本未更新状态提示
+4. 步骤切换时圆弧动画有短暂闪烁
+
+## 许可
+
+MIT
+
+## 彩蛋秘籍
+
+所有小工具共用同一套彩蛋协议（EGG PROTOCOL v2.0）：
+
+| 秘籍 | 效果 |
+|------|------|
+| `↑ ↑ ↓ ↓ ← → ← → B A` | 全屏彩带烟花 + 触发本应用专属彩蛋 |
+| 连点页面标题 5 次 | 打开开发者模式面板 |
+| 输入 `solcat` 后按回车 | 启用赛博朋克隐藏主题 |
+| `Ctrl + Shift + T` | 切换赛博朋克隐藏主题 |
+| 打开浏览器控制台 | 查看 SOLCAT ASCII 署名与解锁提示 |
+
+> 提示：每个应用还藏有一个专属彩蛋，见上方 v2.0 更新说明。

@@ -1,1 +1,43 @@
-IyDlr4bnoIHnlJ/miJDlmaggKFBhc3N3b3JkIEdlbmVyYXRvcikgdjIuMAoK6auY5by65bqm6ZqP5py65a+G56CB55Sf5oiQ5bel5YW377yM5YWo6YOo5Zyo5pys5Zyw5a6M5oiQ77yM5LiN5LiK5Lyg5Lu75L2V5pWw5o2u44CCCgojIyDwn4aVIHYyLjAg5pu05pawCgotIOaWsOWiniAqKuW8uuW6pueOr+W9ouWbvioq77yaU1ZHIOmjjuagvOmUpeW9oua4kOWPmOWchueOr++8jOWunuaXtuaYvuekuuivhOe6p+S4jueGteWAvAotIOaWsOWiniAqKuaJuemHj+eUn+aIkCoq77ya5LiA5qyh55Sf5oiQIDHigJMxMiDmnaHlr4bnoIHvvIzngrnlh7vku7vmhI/kuIDmnaHljbPlj6/lpI3liLYKLSDmlrDlop4gKiroh6rlrprkuYnlrZfnrKbmjpLpmaQqKu+8mui+k+WFpeS4jeaDs+WHuueOsOeahOWtl+espu+8jOWvhueggeaxoOiHquWKqOi/h+a7pAotIOaWsOWiniAqKueUn+aIkOWOhuWPsioq77ya5pyA6L+RIDI0IOadoeiusOW9leacrOWcsOS/neWtmO+8jOeCueWHu+WNs+WPr+WkjeeUqAotIOmaj+acuueul+azleWNh+e6p+S4uiAqKuaLkue7nemHh+agtyoq77yM5raI6Zmk5Y+W5qih5YGP5beu77yM5a2X56ym5YiG5biD5pu05Z2H5YyACi0g5rOo5YWlIFNPTENBVCDlvanom4vlvJXmk47vvIxVSSDlhajpnaLnvo7ljJYKCiMjIOWKn+iDvQoKLSAqKuWvhueggeWtpuWuieWFqOmaj+acuioq77ya5L2/55SoIGBjcnlwdG8uZ2V0UmFuZG9tVmFsdWVzKClgCi0gKirlm5vnp43lrZfnrKbpm4YqKu+8muWwj+WGmeOAgeWkp+WGmeOAgeaVsOWtl+OAgeespuWPt+iHqueUsee7hOWQiO+8iOiHs+WwkeS/neeVmeS4gOenje+8iQotICoq6ZW/5bqm6LCD6IqCKirvvJrmu5HlnZcgNuKAkzY0IOS9je+8jOWunuaXtuaYvuekuumVv+W6puS4jueGteWAvAotICoq5by65bqm6K+E5LywKirvvJrlvLEgLyDkuK0gLyDlvLogLyDmnoHlvLog5Zub5qGj77yM546v5b2i5Zu+ICsg6Imy5b2p5Y+N6aaICi0gKirmjpLpmaTlrZfnrKYqKu+8muWmguaOkumZpCBgME8xbEl8YO+8jOmBv+WFjea3t+a3hgotICoq5LiA6ZSu5aSN5Yi2KirvvJrngrnlh7vlr4bnoIHmiJblpI3liLbmjInpkq7ljbPlj6/lhpnlhaXliarotLTmnb8KCiMjIOS9v+eUqOaWueazlQoKMS4g5omT5byAIGBpbmRleC5odG1sYAoyLiDli77pgInlrZfnrKbpm4bvvIzmi5bliqjmu5HlnZforr7nva7plb/luqbkuI7mibnph4/mlbDph48KMy4g5b+F6KaB5pe25aGr5YaZ44CM5o6S6Zmk5a2X56ym44CNCjQuIOeCueOAjOeUn+aIkOOAjeaIluOAjOaJuemHj+eUn+aIkOOAje+8jOeCueWHu+e7k+aenOWNs+WPr+WkjeWItgoKIyMg8J+lmiDlvanom4vnp5jnsY0KCnwg5pON5L2cIHwg5pWI5p6cIHwKfC0tLS0tLXwtLS0tLS18Cnwg4oaRIOKGkSDihpMg4oaTIOKGkCDihpIg4oaQIOKGkiBCIEEgfCDlhajlsY/lvanluKbng5/oirEgfAp8IOi/nueCueagh+mimCA1IOasoSB8IOW8gOWPkeiAheaooeW8j+mdouadvyB8Cnwg6L6T5YWlIGBzb2xjYXRgIOWQjuWbnui9piB8IOi1m+WNmuaci+WFi+makOiXj+S4u+mimCB8CnwgQ3RybCArIFNoaWZ0ICsgVCB8IOWIh+aNoui1m+WNmuaci+WFi+S4u+mimCB8CgoqKuacrOS9nOS4k+Wxnioq77ya6Kej6ZSB5Lu75oSP5b2p6JuL5ZCO77yM6Ieq5Yqo55Sf5oiQ6ZqQ6JeP5a+G56CBIGBTb2xjYXRAMjAyNiFg44CCCgojIyDmioDmnK/moIgKCue6ryBIVE1MIC8gQ1NTIC8gSmF2YVNjcmlwdO+8jFdlYiBDcnlwdG8gQVBJ77yMbG9jYWxTdG9yYWdlICsgU2VydmljZSBXb3JrZXLjgIIK
+# 密码生成器 (Password Generator) v2.0
+
+高强度随机密码生成工具，全部在本地完成，不上传任何数据。
+
+## 🆕 v2.0 更新
+
+- 新增 **强度环形图**：SVG 风格锥形渐变圆环，实时显示评级与熵值
+- 新增 **批量生成**：一次生成 1–12 条密码，点击任意一条即可复制
+- 新增 **自定义字符排除**：输入不想出现的字符，密码池自动过滤
+- 新增 **生成历史**：最近 24 条记录本地保存，点击即可复用
+- 随机算法升级为 **拒绝采样**，消除取模偏差，字符分布更均匀
+- 注入 SOLCAT 彩蛋引擎，UI 全面美化
+
+## 功能
+
+- **密码学安全随机**：使用 `crypto.getRandomValues()`
+- **四种字符集**：小写、大写、数字、符号自由组合（至少保留一种）
+- **长度调节**：滑块 6–64 位，实时显示长度与熵值
+- **强度评估**：弱 / 中 / 强 / 极强 四档，环形图 + 色彩反馈
+- **排除字符**：如排除 `0O1lI|`，避免混淆
+- **一键复制**：点击密码或复制按钮即可写入剪贴板
+
+## 使用方法
+
+1. 打开 `index.html`
+2. 勾选字符集，拖动滑块设置长度与批量数量
+3. 必要时填写「排除字符」
+4. 点「生成」或「批量生成」，点击结果即可复制
+
+## 🥚 彩蛋秘籍
+
+| 操作 | 效果 |
+|------|------|
+| ↑ ↑ ↓ ↓ ← → ← → B A | 全屏彩带烟花 |
+| 连点标题 5 次 | 开发者模式面板 |
+| 输入 `solcat` 后回车 | 赛博朋克隐藏主题 |
+| Ctrl + Shift + T | 切换赛博朋克主题 |
+
+**本作专属**：解锁任意彩蛋后，自动生成隐藏密码 `Solcat@2026!`。
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript，Web Crypto API，localStorage + Service Worker。

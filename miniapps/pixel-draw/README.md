@@ -1,1 +1,56 @@
-IyDlg4/ntKDnlLvmnb8gKFBpeGVsIERyYXcpCgojIyB2Mi4wIOabtOaWsO+8iDIwMjbvvIkKCi0gKirosIPoibLmnb/mianlsZUqKu+8mjI0IOiJsuiwg+iJsuadvyArIOiHquWumuS5ieWPluiJsuWZqCArIFNoaWZ0IOeCueWHu+WQuOiJsgotICoq5pKk6ZSAIC8g6YeN5YGaKirvvJrmr4/nrJTkuIDmrKHlv6vnhafvvIzmnIDlpJogNDAg5q2l77yMYEN0cmwrWmAgLyBgQ3RybCtZYO+8iOaIliBgQ3RybCtTaGlmdCtaYO+8iQotICoqUE5HIOWvvOWFpeWvvOWHuioq77ya5a+85YWl5Zu+54mH6Ieq5Yqo57yp5pS+6YeH5qC35Yiw572R5qC877yM5a+85Ye65L+d55WZ6YCP5piO6IOM5pmvCi0gKirnvZHmoLzlsLrlr7josIPoioIqKu+8mjgvMTYvMzIvNDgvNjQg5Zub5qGj77yM5YiH5o2i5pe25oyJ5q+U5L6L6YeN6YeH5qC35L+d55WZ5L2c5ZOBCi0gKirkuIDplK7liIbkuqsqKu+8muS8mOWFiOiwg+eUqOezu+e7n+WIhuS6q+mdouadv++8jOS4jeaUr+aMgeaXtuWbnumAgOS4uuS4i+i9vSBQTkcKLSAqKumakOiXj+W9qeiZueeslCoq77ya5oyJ5Z2Q5qCH5b6q546v5Y+W6Imy55qE5b2p6JuL55S756yUCgoqKuS4k+WxnuW9qeibiyoq77ya5r+A5rS75b2p6Jm556yU5oiWIEtPTkFNSSDnp5jnsY3vvIznlLvluIPop5LokL3nlZnkuIsgU09MQ0FUIOmHkeiJsuetvuWQjeOAggoKCuS4gOS4queugOa0geeahOe9kemhteWDj+e0oOe7mOeUu+W3peWFt++8jOaUr+aMgeeUu+eslOOAgeapoeearuOAgeWhq+WFheetieWfuuehgOe7mOeUu+WKn+iDveOAggoKIyMg5Yqf6IO9CgotICoq5YOP57Sg57uY55S7KirvvJrlnKjlj6/osIPoioLlpKflsI/nmoTnvZHmoLzkuIrpgJDlg4/ntKDnu5jliLYKLSAqKuS4ieenjeW3peWFtyoq77yaCiAgLSDnlLvnrJTvvJrkvb/nlKjlvZPliY3popzoibLnu5jliLblg4/ntKAKICAtIOapoeearu+8muaTpumZpOWDj+e0oO+8iOaBouWkjeeZveiJsu+8iQogIC0g5aGr5YWF77ya5LiA6ZSu5aGr5YWF5ZCM6Imy5Yy65Z+f77yI5rSq5rC05aGr5YWF566X5rOV77yJCi0gKirpopzoibLpgInmi6kqKu+8muWGhee9ruWPluiJsuWZqO+8jOS7u+aEj+mAieaLqeminOiJsgotICoq5Y+v6LCD572R5qC8KirvvJrmlK/mjIEgOHg4IOWIsCA2NHg2NCDnmoTnvZHmoLzlr4bluqYKLSAqKua4heepuueUu+W4gyoq77ya5LiA6ZSu6YeN572uCi0gKirlr7zlh7ogUE5HKirvvJrlsIbnlLvkvZzkv53lrZjkuLogUE5HIOWbvueJh+S4i+i9vQotICoq5Lit6Iux5paH5YiH5o2iKirvvJrnlYzpnaLmlK/mjIHkuK3mlocv6Iux5paHCi0gKirlhajlsY/mqKHlvI8qKu+8muayiea1uOW8j+e7mOeUu+S9k+mqjAoKIyMg5L2/55So5pa55rOVCgoxLiDnlKjmtY/op4jlmajmiZPlvIAgYGluZGV4Lmh0bWxgCjIuIOeCueWHu+minOiJsuWchuWciOmAieaLqeeUu+eslOminOiJsgozLiDlnKjnlLvluIPkuIrngrnlh7vmiJbmi5bmi73ov5vooYzlg4/ntKDnu5jnlLsKNC4g5L2/55SoIuWhq+WFhSLlt6Xlhbfngrnlh7vlsIHpl63ljLrln5/lv6vpgJ/loavoibIKNS4g54K55Ye7ICsvLSDosIPmlbTnvZHmoLzlr4bluqYKNi4g54K55Ye7IuWvvOWHulBORyLkv53lrZjkvZzlk4EKCiMjIOaKgOacr+agiAoK57qvIEhUTUwvQ1NTL0phdmFTY3JpcHTvvIzkvb/nlKggQ2FudmFzIEFQSSDlkozmtKrmsLTloavlhYXnrpfms5XjgIIKCiMjIOW9qeibi+enmOexjQoK5omA5pyJ5bCP5bel5YW35YWx55So5ZCM5LiA5aWX5b2p6JuL5Y2P6K6u77yIRUdHIFBST1RPQ09MIHYyLjDvvInvvJoKCnwg56eY57GNIHwg5pWI5p6cIHwKfC0tLS0tLXwtLS0tLS18CnwgYOKGkSDihpEg4oaTIOKGkyDihpAg4oaSIOKGkCDihpIgQiBBYCB8IOWFqOWxj+W9qeW4pueDn+iKsSArIOinpuWPkeacrOW6lOeUqOS4k+WxnuW9qeibiyB8Cnwg6L+e54K56aG16Z2i5qCH6aKYIDUg5qyhIHwg5omT5byA5byA5Y+R6ICF5qih5byP6Z2i5p2/IHwKfCDovpPlhaUgYHNvbGNhdGAg5ZCO5oyJ5Zue6L2mIHwg5ZCv55So6LWb5Y2a5pyL5YWL6ZqQ6JeP5Li76aKYIHwKfCBgQ3RybCArIFNoaWZ0ICsgVGAgfCDliIfmjaLotZvljZrmnIvlhYvpmpDol4/kuLvpopggfAp8IOaJk+W8gOa1j+iniOWZqOaOp+WItuWPsCB8IOafpeeciyBTT0xDQVQgQVNDSUkg572y5ZCN5LiO6Kej6ZSB5o+Q56S6IHwKCj4g5o+Q56S677ya5q+P5Liq5bqU55So6L+Y6JeP5pyJ5LiA5Liq5LiT5bGe5b2p6JuL77yM6KeB5LiK5pa5IHYyLjAg5pu05paw6K+05piO44CCCg==
+# 像素画板 (Pixel Draw)
+
+## v2.0 更新（2026）
+
+- **调色板扩展**：24 色调色板 + 自定义取色器 + Shift 点击吸色
+- **撤销 / 重做**：每笔一次快照，最多 40 步，`Ctrl+Z` / `Ctrl+Y`（或 `Ctrl+Shift+Z`）
+- **PNG 导入导出**：导入图片自动缩放采样到网格，导出保留透明背景
+- **网格尺寸调节**：8/16/32/48/64 四档，切换时按比例重采样保留作品
+- **一键分享**：优先调用系统分享面板，不支持时回退为下载 PNG
+- **隐藏彩虹笔**：按坐标循环取色的彩蛋画笔
+
+**专属彩蛋**：激活彩虹笔或 KONAMI 秘籍，画布角落留下 SOLCAT 金色签名。
+
+
+一个简洁的网页像素绘画工具，支持画笔、橡皮、填充等基础绘画功能。
+
+## 功能
+
+- **像素绘画**：在可调节大小的网格上逐像素绘制
+- **三种工具**：
+  - 画笔：使用当前颜色绘制像素
+  - 橡皮：擦除像素（恢复白色）
+  - 填充：一键填充同色区域（洪水填充算法）
+- **颜色选择**：内置取色器，任意选择颜色
+- **可调网格**：支持 8x8 到 64x64 的网格密度
+- **清空画布**：一键重置
+- **导出 PNG**：将画作保存为 PNG 图片下载
+- **中英文切换**：界面支持中文/英文
+- **全屏模式**：沉浸式绘画体验
+
+## 使用方法
+
+1. 用浏览器打开 `index.html`
+2. 点击颜色圆圈选择画笔颜色
+3. 在画布上点击或拖拽进行像素绘画
+4. 使用"填充"工具点击封闭区域快速填色
+5. 点击 +/- 调整网格密度
+6. 点击"导出PNG"保存作品
+
+## 技术栈
+
+纯 HTML/CSS/JavaScript，使用 Canvas API 和洪水填充算法。
+
+## 彩蛋秘籍
+
+所有小工具共用同一套彩蛋协议（EGG PROTOCOL v2.0）：
+
+| 秘籍 | 效果 |
+|------|------|
+| `↑ ↑ ↓ ↓ ← → ← → B A` | 全屏彩带烟花 + 触发本应用专属彩蛋 |
+| 连点页面标题 5 次 | 打开开发者模式面板 |
+| 输入 `solcat` 后按回车 | 启用赛博朋克隐藏主题 |
+| `Ctrl + Shift + T` | 切换赛博朋克隐藏主题 |
+| 打开浏览器控制台 | 查看 SOLCAT ASCII 署名与解锁提示 |
+
+> 提示：每个应用还藏有一个专属彩蛋，见上方 v2.0 更新说明。

@@ -1,1 +1,47 @@
-IyDnlarojITpkp8gKFBvbW9kb3JvIFRpbWVyKSB2Mi4wCgrnroDmtIHkvYblrozmlbTnmoTnlarojITlt6XkvZzms5XorqHml7blmajvvIzluK7liqnkv53mjIHkuJPms6jjgIHpq5jmlYjlt6XkvZzjgILljZXmlofku7YgUFdB77yM56a757q/5Lmf6IO955So44CCCgojIyB2Mi4wIOabtOaWsOS6rueCuQoKLSAqKuiHquWumuS5ieaXtumVvyoq77ya5LiT5rOoIC8g55+t5LyR5oGvIC8g6ZW/5LyR5oGv5YiG6ZKf5pWw44CB6ZW/5LyR5oGv6Ze06ZqU5Z2H5Y+v6K6+572u5bm25pys5Zyw5L+d5a2YCi0gKirku7vliqHlhbPogZQqKu+8mue7tOaKpOS7u+WKoeWIl+ihqO+8jOavj+S4queVquiMhOmSn+WPr+agh+azqOW9k+WJjeS7u+WKoe+8jOW5tuaYvuekuuWQhOS7u+WKoee0r+iuoeeVquiMhOaVsAotICoq5LiT5rOo57uf6K6hKirvvJrku4rml6XnlarojITmlbDjgIHmnKzlkajkuJPms6jliIbpkp/jgIHntK/orqHnlarojITmlbDvvIzpmYTmnIDov5EgNyDlpKnmn7Hnirblm77vvIhsb2NhbFN0b3JhZ2Ug5oyB5LmF5YyW77yM5L+d55WZIDYwIOWkqe+8iQotICoq5aOw6Z+z5o+Q6YaSKirvvJpXZWIgQXVkaW8gQVBJIOWunuaXtuWQiOaIkOaPkOekuumfs+S4jueZveWZqumfs++8jOaXoOmcgOS7u+S9leWklumDqOmfs+mikeaWh+S7tgotICoq5qGM6Z2i6YCa55+lKirvvJrpmLbmrrXnu5PmnZ/lvLnlh7rmtY/op4jlmajpgJrnn6XvvIjpppbmrKHlvIDlp4vorqHml7bml7bnlLPor7fmnYPpmZDvvIkKLSAqKua3seiJsi/mtYXoibLkuLvpopgqKu+8muS4gOmUruWIh+aNou+8jOS4u+mimOWBj+Wlvemaj+iuvue9ruS/neWtmAotICoq6ZSu55uY5b+r5o236ZSuKirvvJpg56m65qC8YCDlvIDlp4sv5pqC5YGc77yMYFJgIOmHjee9ru+8iOi+k+WFpeahhuWGheS4jeinpuWPke+8iQotICoq5Lit6Iux5paH5YiH5o2iKirvvJrnlYzpnaLmlK/mjIHkuK3mlocv6Iux5paHCi0gKipQV0Eg56a757q/5Y+v55SoKirvvJpTZXJ2aWNlIFdvcmtlciDnvJPlrZjpobXpnaLotYTmupAKCiMjIOWOn+acieWKn+iDvQoKLSDkuJPms6ggLyDkvJHmga/oh6rliqjkuqTmm7/vvIznlKjnm67moIfml7bpl7TmiLPorqHml7bvvIzlkI7lj7DmjonluKfkuZ/kuI3kvJrotbDmhaIKLSDlvIDlp4sgLyDmmoLlgZwgLyDnu6fnu60gLyDph43nva7vvIznlarojITorqHmlbDkuI7njq/lvaLov5vluqblj6/op4bljJYKCiMjIOS9v+eUqOaWueazlQoKMS4g55So5rWP6KeI5Zmo5omT5byAIGBpbmRleC5odG1sYO+8iOaIlumDqOe9suS4uumdmeaAgeermeeCueWQjua3u+WKoOWIsOS4u+Wxj+W5le+8iQoyLiDlnKjjgIzml7bplb/orr7nva7jgI3ph4zmjInpnIDosIPmlbTkuJPms6jjgIHkvJHmga/ml7bplb/kuI7plb/kvJHmga/pl7TpmpTvvIzngrnlh7vkv53lrZgKMy4g5Zyo44CM5Lu75Yqh5YiX6KGo44CN5re75Yqg5Lu75Yqh77yM54K55Ye75Lu75Yqh5Y2z5Y+v6K6+5Li65b2T5YmN55Wq6IyE55qE5qCH5rOoCjQuIOeCueWHu+OAjOW8gOWni+OAjeaIluaMiSBg56m65qC8YCDlkK/liqjvvJvliLDngrnoh6rliqjov5vlhaXkvJHmga/lubbmkq3mlL7mj5DnpLrpn7PjgIHlvLnlh7rpgJrnn6UKNS4g6ZyA6KaB546v5aKD6Z+z5pe25omT5byA44CM55m95Zmq6Z+z44CN77yb5oyJIGBSYCDlj6/pmo/ml7bph43nva4KNi4g6aaW5qyh5byA5aeL5pe25Lya6K+35rGC6YCa55+l5p2D6ZmQ77yM5bu66K6u5YWB6K645Lul5o6l5pS25pe26Ze05Yiw5o+Q6YaSCgojIyDmioDmnK/moIgKCue6ryBIVE1MIC8gQ1NTIC8gSmF2YVNjcmlwdCDljZXmlofku7bvvIxXZWIgQXVkaW8gQVBJ44CBTm90aWZpY2F0aW9uIEFQSeOAgWxvY2FsU3RvcmFnZeOAgVNlcnZpY2UgV29ya2Vy77yM6Zu25L6d6LWW44CB6Zu25aSW6YOo6LWE5rqQ44CCCgojIyDlvanom4vnp5jnsY0KCuWGhee9riBTT0xDQVQgRUFTVEVSIEVHRyBQUk9UT0NPTCB2Mi4w77yM6K+V6K+V6L+Z5Lqb6ZqQ6JeP5YWl5Y+j77yaCgp8IOaTjeS9nCB8IOaViOaenCB8CnwgLS0tIHwgLS0tIHwKfCBg4oaRIOKGkSDihpMg4oaTIOKGkCDihpIg4oaQIOKGkiBCIEFgIHwg5YWo5bGP5b2p5bim54Of6Iqx77yM5pKt5pS+6IOc5Yip5peL5b6LIHwKfCDov57ngrnpobbpg6jmoIfpopggNSDmrKEgfCDmiZPlvIDpmpDol4/lvIDlj5HogIXpnaLmnb8gfAp8IOi+k+WFpSBgc29sY2F0YCDlkI7mjInlm57ovaYgfCDliIfmjaLotZvljZrmnIvlhYvpmpDol4/kuLvpopjvvIjlho3mjInkuIDmrKHov5jljp/vvIkgfAp8IGBDdHJsICsgU2hpZnQgKyBUYCB8IOWQjOS4iu+8jOWIh+aNoui1m+WNmuaci+WFi+makOiXj+S4u+mimCB8CnwgKirkuJPlsZ7lvanom4sqKu+8muS7u+WKoeWQjeWMheWQqyBgc29sY2F0YCDlubbmt7vliqAgfCDop6PplIHjgIxTT0xDQVQg55qE6Zmq5Ly044CN6ZqQ6JeP5Lu75Yqh77yM5pKt5pS+5LiT5bGe5peL5b6LIHwKCuaJk+W8gOa1j+iniOWZqOaOp+WItuWPsOi/mOiDveeci+WIsCBBU0NJSSDnvbLlkI3kuI7mm7TlpJrmj5DnpLrjgILlt7Lop6PplIHnmoTlvanom4vlj6/lnKjlvIDlj5HogIXpnaLmnb/kuK3mn6XnnIvjgIIK
+# 番茄钟 (Pomodoro Timer) v2.0
+
+简洁但完整的番茄工作法计时器，帮助保持专注、高效工作。单文件 PWA，离线也能用。
+
+## v2.0 更新亮点
+
+- **自定义时长**：专注 / 短休息 / 长休息分钟数、长休息间隔均可设置并本地保存
+- **任务关联**：维护任务列表，每个番茄钟可标注当前任务，并显示各任务累计番茄数
+- **专注统计**：今日番茄数、本周专注分钟、累计番茄数，附最近 7 天柱状图（localStorage 持久化，保留 60 天）
+- **声音提醒**：Web Audio API 实时合成提示音与白噪音，无需任何外部音频文件
+- **桌面通知**：阶段结束弹出浏览器通知（首次开始计时时申请权限）
+- **深色/浅色主题**：一键切换，主题偏好随设置保存
+- **键盘快捷键**：`空格` 开始/暂停，`R` 重置（输入框内不触发）
+- **中英文切换**：界面支持中文/英文
+- **PWA 离线可用**：Service Worker 缓存页面资源
+
+## 原有功能
+
+- 专注 / 休息自动交替，用目标时间戳计时，后台掉帧也不会走慢
+- 开始 / 暂停 / 继续 / 重置，番茄计数与环形进度可视化
+
+## 使用方法
+
+1. 用浏览器打开 `index.html`（或部署为静态站点后添加到主屏幕）
+2. 在「时长设置」里按需调整专注、休息时长与长休息间隔，点击保存
+3. 在「任务列表」添加任务，点击任务即可设为当前番茄的标注
+4. 点击「开始」或按 `空格` 启动；到点自动进入休息并播放提示音、弹出通知
+5. 需要环境音时打开「白噪音」；按 `R` 可随时重置
+6. 首次开始时会请求通知权限，建议允许以接收时间到提醒
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript 单文件，Web Audio API、Notification API、localStorage、Service Worker，零依赖、零外部资源。
+
+## 彩蛋秘籍
+
+内置 SOLCAT EASTER EGG PROTOCOL v2.0，试试这些隐藏入口：
+
+| 操作 | 效果 |
+| --- | --- |
+| `↑ ↑ ↓ ↓ ← → ← → B A` | 全屏彩带烟花，播放胜利旋律 |
+| 连点顶部标题 5 次 | 打开隐藏开发者面板 |
+| 输入 `solcat` 后按回车 | 切换赛博朋克隐藏主题（再按一次还原） |
+| `Ctrl + Shift + T` | 同上，切换赛博朋克隐藏主题 |
+| **专属彩蛋**：任务名包含 `solcat` 并添加 | 解锁「SOLCAT 的陪伴」隐藏任务，播放专属旋律 |
+
+打开浏览器控制台还能看到 ASCII 署名与更多提示。已解锁的彩蛋可在开发者面板中查看。

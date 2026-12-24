@@ -1,1 +1,20 @@
-ewogICJuYW1lIjogIuWRvOWQuOiuree7gyDCtyB2Mi4wIiwKICAic2hvcnRfbmFtZSI6ICLlkbzlkLjorq3nu4MiLAogICJkZXNjcmlwdGlvbiI6ICLlkbzlkLjorq3nu4MgdjIuMO+8muWkmuenjeWRvOWQuOazleOAgeiHquWumuS5ieaXtumVv+OAgeaflOWSjOmfs+aViOOAgei/m+W6pueOr+S4jue7g+S5oOe7n+iuoSIsCiAgInN0YXJ0X3VybCI6ICIuL2luZGV4Lmh0bWwiLAogICJzY29wZSI6ICIuLyIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZjZmN2Y5IiwKICAidGhlbWVfY29sb3IiOiAiIzI2YTY5YSIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogIi4vaWNvbi5zdmciLAogICAgICAic2l6ZXMiOiAiYW55IiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0KICBdLAogICJ2ZXJzaW9uIjogIjIuMC4wIgp9Cg==
+{
+  "name": "呼吸训练 · v2.0",
+  "short_name": "呼吸训练",
+  "description": "呼吸训练 v2.0：多种呼吸法、自定义时长、柔和音效、进度环与练习统计",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f9",
+  "theme_color": "#26a69a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "version": "2.0.0"
+}

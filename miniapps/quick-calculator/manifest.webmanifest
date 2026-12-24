@@ -1,1 +1,20 @@
-ewogICJ2ZXJzaW9uIjogIjIuMC4wIiwKICAibmFtZSI6ICLorqHnrpflmaggwrcg5bCP5bel5YW3IiwKICAic2hvcnRfbmFtZSI6ICLorqHnrpflmagiLAogICJkZXNjcmlwdGlvbiI6ICLplK7nm5jlrozmlbTmlK/mjIHjgIHluYLov5DnrpfjgIHljoblj7LorrDlvZXnmoTorqHnrpflmaggdjIuMCIsCiAgInN0YXJ0X3VybCI6ICIuL2luZGV4Lmh0bWwiLAogICJzY29wZSI6ICIuLyIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZjZmN2Y5IiwKICAidGhlbWVfY29sb3IiOiAiIzc4OTA5YyIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogIi4vaWNvbi5zdmciLAogICAgICAic2l6ZXMiOiAiYW55IiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0KICBdCn0K
+{
+  "version": "2.0.0",
+  "name": "计算器 · 小工具",
+  "short_name": "计算器",
+  "description": "键盘完整支持、幂运算、历史记录的计算器 v2.0",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f9",
+  "theme_color": "#78909c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

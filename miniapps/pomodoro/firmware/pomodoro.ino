@@ -1,1 +1,161 @@
-LyogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAqIOeVquiMhOmSnyDCtyBFU1AzMiDlm7rku7YKICogLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAqIOWKn+iDve+8mgogKiAgIDEuIOiHquW7uiBXaUZpIOeDreeCue+8iEFQIOaooeW8j++8ie+8jOaJi+acuui/nuS4iuWNs+WPr+iuv+mXrgogKiAgIDIuIOeUqCBMaXR0bGVGUyDlrZjmlL7nvZHpobXmlofku7bvvIxXZWJTZXJ2ZXIg5a+55aSW5o+Q5L6b6Z2Z5oCB5pyN5YqhCiAqICAgMy4gT0xFRCDlrp7ml7bmmL7npLrng63ngrnlkI3kuI7orr/pl67lnLDlnYAKICogICA0LiAyNeWIhumSn+S4k+azqOW+queOrwogKgogKiDmjqXnur/vvIhFU1AzMiBEZXZLaXRDICsgU1NEMTMwNiAxMjh4NjQgT0xFRO+8jEkyQ++8ie+8mgogKiAgIE9MRUQgVkNDIOKGkiAzLjNWCiAqICAgT0xFRCBHTkQg4oaSIEdORAogKiAgIE9MRUQgU0RBIOKGkiBHUElPMjEKICogICBPTEVEIFNDTCDihpIgR1BJTzIyCiAqCiAqICAgCiAqCiAqIOeDp+W9leatpemqpO+8mgogKiAgIDEuIEFyZHVpbm8gSURFIOWuieijhSBFU1AzMiDlvIDlj5Hmnb/mlK/mjIEKICogICAyLiDlronoo4XlupPvvJpVOGcy77yIb2xpdmVy77yJ44CBV2ViU2VydmVyIOW3suWGhee9ruS6jiBFU1AzMiDljIUKICogICAzLiDlronoo4UgRVNQMzIgTGl0dGxlRlMg5LiK5Lyg5o+S5Lu277yM5oqKIGZpcm13YXJlL2RhdGEvIOaVtOS4quebruW9leS4iuS8oOS4uiBMaXR0bGVGUwogKiAgIDQuIOWGjeS4iuS8oOacrCAuaW5vICBza2V0Y2gKICogICA1LiDmiYvmnLrov57kuIogV2lGaSDng63ngrnvvIzmtY/op4jlmajorr/pl64gT0xFRCDkuIrmmL7npLrnmoTlnLDlnYAKICogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAqLwoKI2luY2x1ZGUgPFdpRmkuaD4KI2luY2x1ZGUgPFdlYlNlcnZlci5oPgojaW5jbHVkZSA8TGl0dGxlRlMuaD4KI2luY2x1ZGUgPFU4ZzJsaWIuaD4KCi8qIC0tLS0tLS0tLS0g56Gs5Lu25byV6ISa5a6a5LmJIC0tLS0tLS0tLS0KICog6ZuG5Lit5Zyo6L+Z6YeM77yM5pa55L6/5oyJ5a6e6ZmF5o6l57q/5L+u5pS5ICovCiNkZWZpbmUgUElOX1NEQSAgICAgICAyMSAgICAgIC8qIE9MRUQgSTJDIOaVsOaNrue6vyAqLwojZGVmaW5lIFBJTl9TQ0wgICAgICAgMjIgICAgICAvKiBPTEVEIEkyQyDml7bpkp/nur8gKi8KI2RlZmluZSBQSU5fQlVUVE9OICAgIDQgICAgICAgLyog5oyJ6ZSu77yM5YaF6YOo5LiK5ouJ77yM5oyJ5LiL5Li65L2OICovCiNkZWZpbmUgUElOX0xFRCAgICAgICAyICAgICAgIC8qIOadv+i9vSBMRUTvvIjlkbzlkLjorq3nu4Pml7blgZrmuJDkuq7muJDnga3vvIkgKi8KCi8qIC0tLS0tLS0tLS0g54Ot54K56YWN572uIC0tLS0tLS0tLS0gKi8KY29uc3QgY2hhciogQVBfU1NJRCA9ICJwb21vZG9ybyI7CmNvbnN0IGNoYXIqIEFQX1BBU1MgPSAiMTIzNDU2NzgiOyAgICAgIC8qIOiHs+WwkSA4IOS9je+8jOWQpuWImSBFU1AzMiDkvJrmi5Lnu53lkK/liqggQVAgKi8KCldlYlNlcnZlciBzZXJ2ZXIoODApOwpVOEcyX1NTRDEzMDZfMTI4WDY0X05PTkFNRV9GX0hXX0kyQyB1OGcyKFU4RzJfUjAsIFU4WDhfUElOX05PTkUsIFBJTl9TQ0wsIFBJTl9TREEpOwoKCgovKiA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KICog572R6aG15paH5Lu25pyN5YqhCiAqIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogKiDnlKggTGl0dGxlRlMg6K+75paH5Lu25YaN5Zue57uZ5rWP6KeI5Zmo44CCCiAqIOazqOaEj++8muS4jeiDveeUqCBTUElGRlMg55qE5rWB5byP5o6l5Y+j55u05o6lIHdyaXRlIOWkp+aWh+S7tu+8jAogKiDov5nph4zkuIDmrKHmgKfor7vlhaXlhoXlrZgg4oCU4oCUIOWNleS4qiBIVE1MIOe6piAxMEtC77yMRVNQMzIg5YaF5a2Y5aSf55So44CCCiAqID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gKi8KCi8qKiDmoLnmja4gVVJMIOi3r+W+hOaOqOaWrSBDb250ZW50LVR5cGUgKi8KU3RyaW5nIG1pbWVPZihjb25zdCBTdHJpbmcmIHBhdGgpewogIGlmIChwYXRoLmVuZHNXaXRoKCIuaHRtbCIpKSByZXR1cm4gInRleHQvaHRtbDsgY2hhcnNldD11dGYtOCI7CiAgaWYgKHBhdGguZW5kc1dpdGgoIi5jc3MiKSkgIHJldHVybiAidGV4dC9jc3M7IGNoYXJzZXQ9dXRmLTgiOwogIGlmIChwYXRoLmVuZHNXaXRoKCIuanMiKSkgICByZXR1cm4gImFwcGxpY2F0aW9uL2phdmFzY3JpcHQ7IGNoYXJzZXQ9dXRmLTgiOwogIGlmIChwYXRoLmVuZHNXaXRoKCIuc3ZnIikpICByZXR1cm4gImltYWdlL3N2Zyt4bWwiOwogIGlmIChwYXRoLmVuZHNXaXRoKCIuanNvbiIpKSByZXR1cm4gImFwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgiOwogIGlmIChwYXRoLmVuZHNXaXRoKCIud2VibWFuaWZlc3QiKSkgcmV0dXJuICJhcHBsaWNhdGlvbi9tYW5pZmVzdCtqc29uOyBjaGFyc2V0PXV0Zi04IjsKICByZXR1cm4gInRleHQvcGxhaW47IGNoYXJzZXQ9dXRmLTgiOwp9CgovKiog5LuOIExpdHRsZUZTIOivu+WPluaWh+S7tuW5tui/lOWbnue7meWuouaIt+erryAqLwpib29sIHNlcnZlRmlsZShjb25zdCBTdHJpbmcmIHBhdGgpewogIGlmICghTGl0dGxlRlMuZXhpc3RzKHBhdGgpKSByZXR1cm4gZmFsc2U7CgogIEZpbGUgZiA9IExpdHRsZUZTLm9wZW4ocGF0aCwgInIiKTsKICBpZiAoIWYpIHJldHVybiBmYWxzZTsKCiAgc2VydmVyLnN0cmVhbUZpbGUoZiwgbWltZU9mKHBhdGgpKTsKICBmLmNsb3NlKCk7CiAgcmV0dXJuIHRydWU7Cn0KCi8qKiDlpITnkIbmiYDmnIkgR0VUIOivt+axgu+8muaguei3r+W+hOe7mSBpbmRleC5odG1s77yM5YW25L2Z5oyJ6Lev5b6E5om+5paH5Lu2ICovCnZvaWQgaGFuZGxlUmVxdWVzdCgpewogIFN0cmluZyBwID0gc2VydmVyLnVyaSgpOwogIGlmIChwID09ICIvIiB8fCBwID09ICIvaW5kZXguaHRtbCIpewogICAgaWYgKHNlcnZlRmlsZSgiL2luZGV4Lmh0bWwiKSkgcmV0dXJuOwogICAgc2VydmVyLnNlbmQoMjAwLCAidGV4dC9odG1sOyBjaGFyc2V0PXV0Zi04IiwgRigiPGgxPjQwNDwvaDE+PHA+aW5kZXguaHRtbCBub3QgZm91bmQuIFBsZWFzZSB1cGxvYWQgdGhlIGRhdGEgZm9sZGVyIHRvIExpdHRsZUZTLjwvcD4iKSk7CiAgICByZXR1cm47CiAgfQogIGlmIChzZXJ2ZUZpbGUocCkpIHJldHVybjsKICBzZXJ2ZXIuc2VuZCg0MDQsICJ0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04IiwgIk5vdCBGb3VuZCIpOwp9CgovKiA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KICogT0xFRCDmmL7npLoKICogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAqLwoKLyoqIOWIt+aWsOWxj+W5le+8muaYvuekuueDreeCueWQjeS4juiuv+mXruWcsOWdgCAqLwp2b2lkIHJlZnJlc2hTY3JlZW4oKXsKICB1OGcyLmNsZWFyQnVmZmVyKCk7CiAgdThnMi5zZXRGb250KHU4ZzJfZm9udF82eDEyX3RmKTsKCiAgdThnMi5kcmF3U3RyKDAsIDEyLCAi55Wq6IyE6ZKfIik7CiAgdThnMi5kcmF3U3RyKDAsIDI2LCBBUF9TU0lEKTsKCiAgU3RyaW5nIGlwID0gImh0dHA6Ly8iICsgV2lGaS5zb2Z0QVBJUCgpLnRvU3RyaW5nKCk7CiAgdThnMi5zZXRGb250KHU4ZzJfZm9udF81eDhfdGYpOwogIHU4ZzIuZHJhd1N0cigwLCA0MiwgaXAuY19zdHIoKSk7CgogIHU4ZzIuZHJhd1N0cigwLCA1OCwgIktFWSA9IHBhdXNlL3Jlc3VtZSIpOwoKICB1OGcyLnNlbmRCdWZmZXIoKTsKfQoKLyogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAqIOeUn+WRveWRqOacnwogKiA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09ICovCgp2b2lkIHNldHVwKCl7CiAgU2VyaWFsLmJlZ2luKDExNTIwMCk7CiAgU2VyaWFsLnByaW50bG4oKTsKICBTZXJpYWwucHJpbnRsbihGKCLnlarojITpkp8gwrcgRVNQMzIg5ZCv5Yqo5LitIikpOwoKICAvLyAtLS0tIOaWh+S7tuezu+e7nyAtLS0tCiAgLy8gZm9ybWF0T25GYWlsPXRydWXvvJrpppbmrKHkvb/nlKjmiJbliIbljLrmjZ/lnY/ml7boh6rliqjmoLzlvI/ljJbvvIzpgb/lhY3miYvliqjlubLpooQKICBpZiAoIUxpdHRsZUZTLmJlZ2luKHRydWUpKXsKICAgIFNlcmlhbC5wcmludGxuKEYoIlvplJnor69dIExpdHRsZUZTIOaMgui9veWksei0pe+8jOe9kemhteaWh+S7tuaXoOazleaPkOS+myIpKTsKICB9IGVsc2UgewogICAgU2VyaWFsLnByaW50bG4oRigiW09LXSBMaXR0bGVGUyDlt7LmjILovb0iKSk7CiAgfQoKICAvLyAtLS0tIOehrOS7tuWIneWni+WMliAtLS0tCiAgcGluTW9kZShQSU5fQlVUVE9OLCBJTlBVVF9QVUxMVVApOwogIHBpbk1vZGUoUElOX0xFRCwgT1VUUFVUKTsKICAKCiAgLy8gLS0tLSBPTEVEIC0tLS0KICB1OGcyLmJlZ2luKCk7CiAgdThnMi5lbmFibGVVVEY4UHJpbnQoKTsKCiAgLy8gLS0tLSBXaUZpIOeDreeCuSAtLS0tCiAgV2lGaS5tb2RlKFdJRklfQVApOwogIGJvb2wgb2sgPSBXaUZpLnNvZnRBUChBUF9TU0lELCBBUF9QQVNTKTsKICBpZiAoIW9rKXsKICAgIFNlcmlhbC5wcmludGxuKEYoIlvplJnor69dIOeDreeCueWQr+WKqOWksei0pSIpKTsKICB9IGVsc2UgewogICAgU2VyaWFsLnByaW50KEYoIltPS10g54Ot54K55bey5ZCv5YqoOiAiKSk7IFNlcmlhbC5wcmludGxuKEFQX1NTSUQpOwogICAgU2VyaWFsLnByaW50KEYoIiAgICAg6K6/6Zeu5Zyw5Z2AOiBodHRwOi8vIikpOyBTZXJpYWwucHJpbnRsbihXaUZpLnNvZnRBUElQKCkpOwogIH0KCiAgLy8gLS0tLSBXZWIg5pyN5YqhIC0tLS0KICAvLyBvbk5vdEZvdW5kIOWFnOW6le+8muS7u+aEj+i3r+W+hOmDvei/lOWbniBpbmRleC5odG1s77yM6YWN5ZCIIFBXQSDot6/nlLHmm7TnqLMKICBzZXJ2ZXIub25Ob3RGb3VuZChoYW5kbGVSZXF1ZXN0KTsKICBzZXJ2ZXIuYmVnaW4oKTsKICBTZXJpYWwucHJpbnRsbihGKCJbT0tdIFdlYiDmnI3liqHlmajlt7Lnm5HlkKwgODAg56uv5Y+jIikpOwoKICByZWZyZXNoU2NyZWVuKCk7Cn0KCi8qKiDkuLvlvqrnjq/vvJrlloIgd2Vic2VydmVyICsg6LeR56Gs5Lu25Lqk5LqSICovCnZvaWQgbG9vcCgpewogIHNlcnZlci5oYW5kbGVDbGllbnQoKTsKICAKICBkZWxheSgyMCk7Cn0K
+/* ============================================================
+ * 番茄钟 · ESP32 固件
+ * ------------------------------------------------------------
+ * 功能：
+ *   1. 自建 WiFi 热点（AP 模式），手机连上即可访问
+ *   2. 用 LittleFS 存放网页文件，WebServer 对外提供静态服务
+ *   3. OLED 实时显示热点名与访问地址
+ *   4. 25分钟专注循环
+ *
+ * 接线（ESP32 DevKitC + SSD1306 128x64 OLED，I2C）：
+ *   OLED VCC → 3.3V
+ *   OLED GND → GND
+ *   OLED SDA → GPIO21
+ *   OLED SCL → GPIO22
+ *
+ *   
+ *
+ * 烧录步骤：
+ *   1. Arduino IDE 安装 ESP32 开发板支持
+ *   2. 安装库：U8g2（oliver）、WebServer 已内置于 ESP32 包
+ *   3. 安装 ESP32 LittleFS 上传插件，把 firmware/data/ 整个目录上传为 LittleFS
+ *   4. 再上传本 .ino  sketch
+ *   5. 手机连上 WiFi 热点，浏览器访问 OLED 上显示的地址
+ * ========================================================== */
+
+#include <WiFi.h>
+#include <WebServer.h>
+#include <LittleFS.h>
+#include <U8g2lib.h>
+
+/* ---------- 硬件引脚定义 ----------
+ * 集中在这里，方便按实际接线修改 */
+#define PIN_SDA       21      /* OLED I2C 数据线 */
+#define PIN_SCL       22      /* OLED I2C 时钟线 */
+#define PIN_BUTTON    4       /* 按键，内部上拉，按下为低 */
+#define PIN_LED       2       /* 板载 LED（呼吸训练时做渐亮渐灭） */
+
+/* ---------- 热点配置 ---------- */
+const char* AP_SSID = "pomodoro";
+const char* AP_PASS = "12345678";      /* 至少 8 位，否则 ESP32 会拒绝启动 AP */
+
+WebServer server(80);
+U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0, U8X8_PIN_NONE, PIN_SCL, PIN_SDA);
+
+
+
+/* ============================================================
+ * 网页文件服务
+ * ------------------------------------------------------------
+ * 用 LittleFS 读文件再回给浏览器。
+ * 注意：不能用 SPIFFS 的流式接口直接 write 大文件，
+ * 这里一次性读入内存 —— 单个 HTML 约 10KB，ESP32 内存够用。
+ * ========================================================== */
+
+/** 根据 URL 路径推断 Content-Type */
+String mimeOf(const String& path){
+  if (path.endsWith(".html")) return "text/html; charset=utf-8";
+  if (path.endsWith(".css"))  return "text/css; charset=utf-8";
+  if (path.endsWith(".js"))   return "application/javascript; charset=utf-8";
+  if (path.endsWith(".svg"))  return "image/svg+xml";
+  if (path.endsWith(".json")) return "application/json; charset=utf-8";
+  if (path.endsWith(".webmanifest")) return "application/manifest+json; charset=utf-8";
+  return "text/plain; charset=utf-8";
+}
+
+/** 从 LittleFS 读取文件并返回给客户端 */
+bool serveFile(const String& path){
+  if (!LittleFS.exists(path)) return false;
+
+  File f = LittleFS.open(path, "r");
+  if (!f) return false;
+
+  server.streamFile(f, mimeOf(path));
+  f.close();
+  return true;
+}
+
+/** 处理所有 GET 请求：根路径给 index.html，其余按路径找文件 */
+void handleRequest(){
+  String p = server.uri();
+  if (p == "/" || p == "/index.html"){
+    if (serveFile("/index.html")) return;
+    server.send(200, "text/html; charset=utf-8", F("<h1>404</h1><p>index.html not found. Please upload the data folder to LittleFS.</p>"));
+    return;
+  }
+  if (serveFile(p)) return;
+  server.send(404, "text/plain; charset=utf-8", "Not Found");
+}
+
+/* ============================================================
+ * OLED 显示
+ * ========================================================== */
+
+/** 刷新屏幕：显示热点名与访问地址 */
+void refreshScreen(){
+  u8g2.clearBuffer();
+  u8g2.setFont(u8g2_font_6x12_tf);
+
+  u8g2.drawStr(0, 12, "番茄钟");
+  u8g2.drawStr(0, 26, AP_SSID);
+
+  String ip = "http://" + WiFi.softAPIP().toString();
+  u8g2.setFont(u8g2_font_5x8_tf);
+  u8g2.drawStr(0, 42, ip.c_str());
+
+  u8g2.drawStr(0, 58, "KEY = pause/resume");
+
+  u8g2.sendBuffer();
+}
+
+/* ============================================================
+ * 生命周期
+ * ========================================================== */
+
+void setup(){
+  Serial.begin(115200);
+  Serial.println();
+  Serial.println(F("番茄钟 · ESP32 启动中"));
+
+  // ---- 文件系统 ----
+  // formatOnFail=true：首次使用或分区损坏时自动格式化，避免手动干预
+  if (!LittleFS.begin(true)){
+    Serial.println(F("[错误] LittleFS 挂载失败，网页文件无法提供"));
+  } else {
+    Serial.println(F("[OK] LittleFS 已挂载"));
+  }
+
+  // ---- 硬件初始化 ----
+  pinMode(PIN_BUTTON, INPUT_PULLUP);
+  pinMode(PIN_LED, OUTPUT);
+  
+
+  // ---- OLED ----
+  u8g2.begin();
+  u8g2.enableUTF8Print();
+
+  // ---- WiFi 热点 ----
+  WiFi.mode(WIFI_AP);
+  bool ok = WiFi.softAP(AP_SSID, AP_PASS);
+  if (!ok){
+    Serial.println(F("[错误] 热点启动失败"));
+  } else {
+    Serial.print(F("[OK] 热点已启动: ")); Serial.println(AP_SSID);
+    Serial.print(F("     访问地址: http://")); Serial.println(WiFi.softAPIP());
+  }
+
+  // ---- Web 服务 ----
+  // onNotFound 兜底：任意路径都返回 index.html，配合 PWA 路由更稳
+  server.onNotFound(handleRequest);
+  server.begin();
+  Serial.println(F("[OK] Web 服务器已监听 80 端口"));
+
+  refreshScreen();
+}
+
+/** 主循环：喂 webserver + 跑硬件交互 */
+void loop(){
+  server.handleClient();
+  
+  delay(20);
+}

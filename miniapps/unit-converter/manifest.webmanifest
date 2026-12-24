@@ -1,1 +1,20 @@
-ewogICJ2ZXJzaW9uIjogIjIuMC4wIiwKICAibmFtZSI6ICLljZXkvY3mjaLnrpcgwrcg5bCP5bel5YW3IiwKICAic2hvcnRfbmFtZSI6ICLljZXkvY3mjaLnrpciLAogICJkZXNjcmlwdGlvbiI6ICLplb/luqbph43ph4/muKnluqbop5Lluqbljovlipvog73ph4/nrYnljZXkvY3kupLovazvvIzluKbmjaLnrpfljoblj7IgdjIuMCIsCiAgInN0YXJ0X3VybCI6ICIuL2luZGV4Lmh0bWwiLAogICJzY29wZSI6ICIuLyIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZjZmN2Y5IiwKICAidGhlbWVfY29sb3IiOiAiIzQyYTVmNSIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogIi4vaWNvbi5zdmciLAogICAgICAic2l6ZXMiOiAiYW55IiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0KICBdCn0K
+{
+  "version": "2.0.0",
+  "name": "单位换算 · 小工具",
+  "short_name": "单位换算",
+  "description": "长度重量温度角度压力能量等单位互转，带换算历史 v2.0",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f9",
+  "theme_color": "#42a5f5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

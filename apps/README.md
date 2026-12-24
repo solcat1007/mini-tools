@@ -1,1 +1,389 @@
-IyBNaW5pIFRvb2xzIOKAlCDlt6Xlhbfor6bnu4bor7TmmI4KCiMjIHYyLjAg5pu05pawCgotIOavj+S4quW3peWFt+mhteW3suazqOWFpSBTT0xDQVQg5b2p6JuL5Y2P6K6uIHYyLjDvvJpLb25hbWkg56eY57GNIC8g6L+e54K55qCH6aKYIDUg5qyhIC8gYHNvbGNhdGAgKyDlm57ovaYgLyBDdHJsK1NoaWZ0K1TvvIzlubbluKblt6XlhbfkuJPlsZ7lvanom4vjgIIKLSAqKuWvhueggeeUn+aIkOWZqCoq77ya5paw5aKe44CM5L+d6K+B5q+P57G75a2X56ym6Iez5bCRIDEg5Liq44CN5LiO44CM4pigIOW9qeibi+aooeW8j++8muW1jOWFpSBzb2xjYXTjgI3jgIIKLSAqKue9l+mprOaVsOWtl+i9rOaNouWZqCoq77ya5paw5aKe5om56YeP6L2s5o2i77yI5q+P6KGM5LiA5p2h44CB6Ieq5Yqo6K+G5Yir5pa55ZCR77yJ5LiO5aSN5Yi257uT5p6c44CCCi0gKirlkb3lkI3po47moLzovazmjaIqKu+8muaWsOWiniBkb3QuY2FzZSAvIFRyYWluLUNhc2UgLyDpppblrZfmr43nvKnlhpkgLyDlrZfnrKblj43ovawg5LiO44CM5aSN5Yi25YWo6YOo57uT5p6c44CN44CCCgojIyAxLiBNYXJrZG93biDnvJbovpHlmaggKGBtYXJrZG93bi1lZGl0b3IuaHRtbGApCgrlrp7ml7bpooTop4ggTWFya2Rvd24g57yW6L6R5Zmo77yM5bem5Y+z5YiG5qCP6K6+6K6h44CCCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOWunuaXtumihOiniCB8IOW3puS+p+e8luWGme+8jOWPs+S+p+WNs+aXtua4suafkyB8Cnwg6K+t5rOV5pSv5oyBIHwg5qCH6aKY44CB5Yqg57KXL+aWnOS9k+OAgeWIoOmZpOe6v+OAgeS7o+eggeWdl+OAgeihqOagvOOAgeW8leeUqOOAgeWIl+ihqOOAgemTvuaOpeOAgeWbvueJhyB8Cnwg5a+85Ye6IHwg5a+85Ye6IC5tZCDlkowgLmh0bWwg5paH5Lu2IHwKfCDlrZfmlbDnu5/orqEgfCDlrp7ml7bmmL7npLrlrZfmlbDjgIHooYzmlbDjgIHlrZfnrKbmlbAgfAoKfCDlv6vmjbfplK4gfCDlip/og70gfAp8LS0tLS0tLS18LS0tLS0tfAp8IEN0cmwrUyB8IOWvvOWHuiAubWQg5paH5Lu2IHwKfCBDdHJsK1NoaWZ0K0UgfCDlr7zlh7ogLmh0bWwg5paH5Lu2IHwKfCBDdHJsK08gfCDmiZPlvIDmlofku7YgfAp8IEN0cmwrQiB8IOWKoOeylyB8CnwgQ3RybCtJIHwg5pac5L2TIHwKCi0tLQoKIyMgMi4gSlNPTiDmoLzlvI/ljJYgKGBqc29uLWZvcm1hdHRlci5odG1sYCkKCnwg5Yqf6IO9IHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18Cnwg5qC85byP5YyWIHwg576O5YyW6L6T5Ye677yM5Y+v6YCJ57yp6L+b57qn5YirIHwKfCDljovnvKkgfCDljrvpmaTnqbrmoLzlkozmjaLooYwgfAp8IOagoemqjCB8IOajgOafpeagvOW8j+aYr+WQpuWQiOazle+8jOaYvuekuuexu+Wei+WSjOmUruaVsOmHjyB8Cnwg5o6S5bqP6ZSuIHwg5a2X5q+N6aG65bqP6YCS5b2S5o6S5YiXIHwKfCDovazkuYkv5Y+N6L2s5LmJIHwg5paH5pys5LiOIEpTT04g5a2X56ym5Liy5a2X6Z2i6YeP5LqS6L2sIHwKCnwg5b+r5o236ZSuIHwg5Yqf6IO9IHwKfC0tLS0tLS0tfC0tLS0tLXwKfCBDdHJsK0VudGVyIHwg5qC85byP5YyWIHwKfCBDdHJsK0sgfCDljovnvKkgfAp8IEN0cmwrTCB8IOa4heepuiB8CnwgQ3RybCtTaGlmdCtTIHwg5o6S5bqP6ZSuIHwKCi0tLQoKIyMgMy4g6aKc6Imy5ou+5Y+W5ZmoIChgY29sb3ItcGlja2VyLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDpopzoibLpgInmi6kgfCDns7vnu5/lj5boibLlmaggKyDlsY/luZXlj5boibIgfAp8IOagvOW8j+i9rOaNoiB8IOiHquWKqOaYvuekuiBIRVggLyBSR0IgLyBIU0wgfAp8IOmihOiuvuiwg+iJsuadvyB8IOW4uOeUqOiJsuOAgeaaluiJsuezu+OAgeWGt+iJsuezu+OAgeiHqueEtuiJsiB8Cnwg5aSN5Yi2IHwg54K55Ye75pWw5YC85a2X5q6155u05o6l5aSN5Yi2IHwKCi0tLQoKIyMgNC4g6K6h5pe25ZmoIChgdGltZXIuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOWAkuiuoeaXtiB8IOaXti/liIYv56eS6K6+572u77yMMX42MCDliIbpkp/pooTorr4gfAp8IOenkuihqCB8IOS7jiAwIOW8gOWni+ato+WQkeiuoeaXtiB8Cnwg55Wq6IyE6ZKfIHwg5aSa6Zi25q615bqP5YiX6K6h5pe2IHwKfCDpgJrnn6UgfCDmtY/op4jlmajmoYzpnaLpgJrnn6UgKyDmj5DnpLrpn7MgfAoKfCDlv6vmjbfplK4gfCDlip/og70gfAp8LS0tLS0tLS18LS0tLS0tfAp8IFNwYWNlIHwg5byA5aeLIC8g5pqC5YGcIHwKfCBSIHwg6YeN572uIHwKfCBGIHwg5YWo5bGPIHwKCi0tLQoKIyMgNS4g5paH5pys5beu5byC5a+55q+UIChgdGV4dC1kaWZmLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDpgJDooYzlr7nmr5QgfCBMQ1Mg566X5rOV57K+5YeG5Yy56YWNIHwKfCDpq5jkuq7moIforrAgfCDmlrDlop7ooYznu7/lupXjgIHliKDpmaTooYznuqLlupUgfAp8IOW/veeVpemAiemhuSB8IOW/veeVpeWkp+Wwj+WGmeOAgeW/veeVpeepuueZveWtl+espiB8Cnwg5Lqk5o2iIHwg5LiA6ZSu5Lqk5o2i5bem5Y+z5Lik5L6n5paH5pysIHwKCnwg5b+r5o236ZSuIHwg5Yqf6IO9IHwKfC0tLS0tLS0tfC0tLS0tLXwKfCBDdHJsK0VudGVyIHwg5omn6KGM5a+55q+UIHwKfCBDdHJsK1NoaWZ0K1ggfCDkuqTmjaLkuKTkvqcgfAoKLS0tCgojIyA2LiDmraPliJnooajovr7lvI/mtYvor5XlmaggKGByZWdleC10ZXN0ZXIuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOWunuaXtuWMuemFjSB8IOi+k+WFpeato+WImeWNs+aXtumrmOS6ruaJgOacieWMuemFjSB8Cnwg5qCH5b+X5pSv5oyBIHwgZyAvIGkgLyBtIC8gcyAvIHUgfAp8IOaNleiOt+e7hCB8IOaYvuekuuavj+S4quWMuemFjeeahCAkMS8kMiDnrYkgfAp8IOWGhee9rumihOiuviB8IOmCrueusS/miYvmnLrlj7cvVVJML+aXpeacny9JUCB8CgotLS0KCiMjIDcuIEJhc2U2NCDnvJbop6PnoIEgKGBiYXNlNjQtdG9vbC5odG1sYCkKCnwg5Yqf6IO9IHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18Cnwg5paH5pys57yW56CBIHwg5pmu6YCa5paH5pysIOKGkiBCYXNlNjQgfAp8IOaWh+acrOino+eggSB8IEJhc2U2NCDihpIg5pmu6YCa5paH5pysIHwKfCDlm77niYfnvJbnoIEgfCDkuIrkvKDlm77niYcg4oaSIEJhc2U2NCDlrZfnrKbkuLIgfAp8IOWbvueJh+ino+eggSB8IOeymOi0tCBCYXNlNjQg4oaSIOmihOiniOWbvueJhyB8CgotLS0KCiMjIDguIOS6jOe7tOeggeeUn+aIkOWZqCAoYHFyY29kZS10b29sLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDlrp7ml7bnlJ/miJAgfCDovpPlhaXmlofmnKzlkI7ljbPml7bnu5jliLYgUVIg56CBIHwKfCDlsLrlr7josIPoioIgfCAxNTB+NTAwcHgg5ruR5Z2XIHwKfCDlr7zlh7ogfCDkuIDplK7kuIvovb0gUE5HIHwKCi0tLQoKIyMgOS4g5oiq5Zu+56yU6K6wIChgc2NyZWVuc2hvdC10b29sLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDnspjotLTmiKrlm74gfCBDdHJsK1Yg5LuO5Ymq6LS05p2/57KY6LS0IHwKfCDmoIfms6jlt6XlhbcgfCDnrq3lpLTjgIHnn6nlvaLjgIHmpK3lnIbjgIHnlLvnrJTjgIHmloflrZfjgIHpqazotZvlhYsgfAp8IOminOiJsuWSjOeyl+e7hiB8IDcg6ImyICsgNSDnuqfnspfnu4YgfAoKfCDlv6vmjbfplK4gfCDlip/og70gfAp8LS0tLS0tLS18LS0tLS0tfAp8IEN0cmwrViB8IOeymOi0tOaIquWbviB8CnwgQ3RybCtaIHwg5pKk6ZSA5qCH5rOoIHwKfCBDdHJsK1MgfCDlr7zlh7ogUE5HIHwKCi0tLQoKIyMgMTAuIENTUyDmuJDlj5jnlJ/miJDlmaggKGBjc3MtZ3JhZGllbnQuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOa4kOWPmOexu+WeiyB8IOe6v+aApyAvIOW+hOWQkeS4gOmUruWIh+aNoiB8Cnwg5Y+C5pWw6LCD6IqCIHwg6KeS5bqm44CB5L2N572u44CB6Imy5qCHIHwKfCDoibLmoIfnrqHnkIYgfCDmnIDlpJogOCDkuKroioLngrkgfAp8IOmihOiuvuaooeadvyB8IDEyIOe7hOeyvue+jua4kOWPmCB8CnwgQ1NTIOWkjeWItiB8IOS4gOmUruWkjeWItuWQq+a1j+iniOWZqOWJjee8gCB8CgotLS0KCiMjIDExLiDmlofmnKznu5/orqEgKGB0ZXh0LWNvdW50ZXIuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOWfuuehgOe7n+iuoSB8IOWtl+espi/ooYwv5q61L+WPpeaVsCB8Cnwg5Lit6Iux5paH5re36K6hIHwg6Iux5paH5oyJ5Y2V6K+N77yM5Lit5paH5oyJ5Y2V5a2XIHwKfCDlrZfnrKbliIbnsbsgfCDlrZfmr40v5pWw5a2XL+agh+eCuS/nqbrmoLwgfAp8IOWFs+mUruivjSB8IFRvcCAyMCDor43popHluKbmn7Hnirblm74gfAoKLS0tCgojIyAxMi4g5ZOI5biM6K6h566XIChgaGFzaC10b29sLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDmlofmnKzlk4jluIwgfCDovpPlhaXmlofmnKzljbPml7borqHnrpcgfAp8IOaWh+S7tuWTiOW4jCB8IOaLluaLvS/kuIrkvKDku7vmhI/mlofku7YgfAp8IOeul+azlSB8IE1ENSAvIFNIQS0xIC8gU0hBLTI1NiAvIFNIQS0zODQgLyBTSEEtNTEyIHwKCi0tLQoKIyMgMTMuIENTUyDpmLTlvbHnlJ/miJDlmaggKGBjc3Mtc2hhZG93Lmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDlj4LmlbDosIPoioIgfCBYL1nlgY/np7vjgIHmqKHns4rjgIHmianmlaPjgIHpopzoibIgfAp8IOWGhemYtOW9sSB8IOS4gOmUruWIh+aNoiB8Cnwg5aSa5bGC5Y+g5YqgIHwg5pyA5aSaIDgg5bGC54us56uL6LCD6IqCIHwKfCDpooTorr4gfCA5IOe7hOaooeadvyB8CgotLS0KCiMjIDE0LiBVVUlEIOeUn+aIkOWZqCAoYHV1aWQtZ2VuZXJhdG9yLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCBVVUlEIHY0IHwg5qCH5YeGIFVVSUQg55Sf5oiQIHwKfCDmibnph4/nlJ/miJAgfCAxfjEwMCDkuKogfAp8IOagvOW8j+mAiemhuSB8IOWOu+i/nuWtl+espuOAgeWkp+Wwj+WGmSB8Cnwg6ZqP5py65a2X56ym5LiyIHwg6Ieq5a6a5LmJ6ZW/5bqm5ZKM5a2X56ym6ZuGIHwKCi0tLQoKIyMgMTUuIOW8uuWvhueggeeUn+aIkOWZqCAoYHBhc3N3b3JkLWdlbi5odG1sYCkKCnwg5Yqf6IO9IHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18Cnwg6Ieq5a6a5LmJ5a2X56ym6ZuGIHwg5aSn5YaZL+Wwj+WGmS/mlbDlrZcv56ym5Y+35Y+v6YCJIHwKfCDmjpLpmaTmt7fmt4blrZfnrKYgfCDljrvpmaQgMC9PL0kvbC8xIOaYk+a3t+Wtl+espiB8Cnwg5by65bqm5YiG5p6QIHwg5a6e5pe25pi+56S65byxL+S4rS/lvLov5p6B5by6ICsg54a15YC8IHwKfCDmibnph4/nlJ/miJAgfCDkuIDplK7nlJ/miJDlpJrmnaHlr4bnoIEgfAoKfCDlv6vmjbfplK4gfCDlip/og70gfAp8LS0tLS0tLS18LS0tLS0tfAp8IEN0cmwrUiB8IOmHjeaWsOeUn+aIkCB8CnwgQ3RybCtDIHwg5aSN5Yi25a+G56CBIHwKCi0tLQoKIyMgMTYuIFVSTOe8lueggeino+eggSAoYHVybC1lbmNvZGVyLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDnvJbnoIEv6Kej56CBIHwg5paH5pys5LiOVVJM57yW56CB5Y+M5ZCR6L2s5o2iIHwKfCDkuKTnp43moIflh4YgfCBlbmNvZGVVUkkgLyBlbmNvZGVVUklDb21wb25lbnQgfAp8IOWPguaVsOino+aekCB8IFVSTOafpeivouWtl+espuS4suaLhuS4uumUruWAvOihqOagvCB8Cgp8IOW/q+aNt+mUriB8IOWKn+iDvSB8CnwtLS0tLS0tLXwtLS0tLS18CnwgQ3RybCtFbnRlciB8IOaJp+ihjOi9rOaNoiB8CnwgQ3RybCtTaGlmdCtYIHwg5Lqk5o2i6L6T5YWl6L6T5Ye6IHwKCi0tLQoKIyMgMTcuIOWbvueJh+WOi+e8qSAoYGltYWdlLWNvbXByZXNzLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDmi5bmi73kuIrkvKAgfCDmi5blhaXmiJbpgInmi6nlm77niYcgfAp8IOi0qOmHjy/lsLrlr7ggfCDotKjph4/mu5HlnZcgKyDmr5Tkvosv6Ieq5a6a5LmJ57yp5pS+IHwKfCDmoLzlvI/pgInmi6kgfCDlr7zlh7ogSlBFRyAvIFBORyAvIFdlYlAgfAp8IOWunuaXtuWvueavlCB8IOW3puS+p+WOn+Wni+WbviB2cyDlj7PkvqfljovnvKnpooTop4ggfAoKLS0tCgojIyAxOC4g5Y2g5L2N5paH5pysIChgbG9yZW0tZ2VuLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDkuK3mlofmqKHlvI8gfCDln7rkuo7ljYPlrZfmlocr546w5Luj6K+N5bqT5Lmx5pWw5YGH5paHIHwKfCDoi7HmlofmqKHlvI8gfCDmoIflh4YgTG9yZW0gSXBzdW0g5ouJ5LiB5paHIHwKfCDnsr7lh4bmjqfliLYgfCDmjInmrrXokL0v5Y+l5a2QL+Wtl+aVsOeUn+aIkCB8CnwgSFRNTOagh+etviB8IOWPr+mAieWMheijuSBwL3NwYW4vZGl2IOagh+etviB8Cgp8IOW/q+aNt+mUriB8IOWKn+iDvSB8CnwtLS0tLS0tLXwtLS0tLS18CnwgQ3RybCtHIHwg55Sf5oiQ5paH5pysIHwKfCBDdHJsK0MgfCDlpI3liLbnu5PmnpwgfAoKLS0tCgojIyAxOS4g6KGo5qC855Sf5oiQ5ZmoIChgdGFibGUtZ2VuLmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDlj6/op4bljJbnvJbovpEgfCDooYzliJforr7nva7vvIzljZXlhYPmoLznm7TmjqXnvJbovpEgfAp8IOWvuem9kOiuvue9riB8IOihqOWktOW3pi/kuK0v5Y+z5a+56b2QIHwKfCDlr7zlh7rmoLzlvI8gfCBNYXJrZG93biDooajmoLwgLyBIVE1MIOihqOagvCB8Cgp8IOW/q+aNt+mUriB8IOWKn+iDvSB8CnwtLS0tLS0tLXwtLS0tLS18CnwgQ3RybCtNIHwg5aSN5Yi2IE1hcmtkb3duIHwKfCBDdHJsK0ggfCDlpI3liLYgSFRNTCB8CgotLS0KCiMjIDIwLiDnp5LooaggKGBzdG9wd2F0Y2guaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOavq+enkuiuoeaXtiB8IOaYvuekuuWIsOavq+enkueyvuW6pu+8iDAwOjAwLjAwMO+8iSB8Cnwg5YiG5q616K6h5pe2IHwg6L+Q6KGM5Lit54K55Ye75YiG5q616K6w5b2V5q+P5qyh5pe26Ze054K5IHwKfCDliIbmrrXliJfooaggfCDlgJLluo/mmL7npLrmr4/mrKHliIbmrrXnlKjml7blkozntK/orqHml7bpl7QgfAp8IOW/q+aNt+mUriB8IFNwYWNlIOmUruW/q+mAn+WQr+WBnCB8CgotLS0KCiMjIDIxLiDpopzoibLmoLzlvI/ovazmjaIgKGBjb2xvci1jb252ZXJ0ZXIuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOWbm+WQkeS6kui9rCB8IEhFWCDihpQgUkdCIOKGlCBIU0wg4oaUIEhTViB8Cnwg5Lu75oSP6L6T5YWlIHwg6L6T5YWl5Lu75LiA5qC85byP6Ieq5Yqo6L2s5o2i5YW25L2Z5LiJ56eNIHwKfCDpopzoibLpooTop4ggfCDlrp7ml7boibLlnZfpooTop4ggfAp8IOagvOW8j+aUr+aMgSB8IOaUr+aMgeW4pi/kuI3luKYj55qESEVY44CBcmdiKCkvaHNsKCnlh73mlbDmoLzlvI8gfAoKLS0tCgojIyAyMi4gSFRNTOWunuS9k+e8luino+eggSAoYGh0bWwtZW50aXR5Lmh0bWxgKQoKfCDlip/og70gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwKfCDnvJbnoIEgfCDmlofmnKwg4oaSIEhUTUzlrp7kvZPvvIgmbHQ7ICZndDsgJmFtcDsg562J77yJIHwKfCDop6PnoIEgfCBIVE1M5a6e5L2TIOKGkiDljp/lp4vmlofmnKwgfAp8IOS4ieenjeagvOW8jyB8IOWRveWQjeWunuS9kyAvIOWNgei/m+WItiAmI3h4eDsgLyDljYHlha3ov5vliLYgJiN4WFg7IHwKfCDkuIDplK7lpI3liLYgfCDnvJbnoIHlkozop6PnoIHnu5PmnpzlnYflj6/lpI3liLYgfAoKLS0tCgojIyAyMy4gVW5pY29kZeWtl+espuafpeivoiAoYHVuaWNvZGUtdG9vbC5odG1sYCkKCnwg5Yqf6IO9IHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18Cnwg5a2X56ym5p+l56CB54K5IHwg6L6T5YWl5a2X56ymIOKGkiDmmL7npLogVW5pY29kZSDnoIHngrnvvIhVK1hYWFjvvIkgfAp8IOeggeeCueafpeWtl+espiB8IOi+k+WFpeeggeeCuSDihpIg5pi+56S65a+55bqU5a2X56ymIHwKfCDnvJbnoIHor6bmg4UgfCBVVEYtOCAvIFVURi0xNiDlrZfoioLluo/liJcgfAp8IOWtl+espuWQjeensCB8IOaYvuekuiBVbmljb2RlIOagh+WHhuWtl+espuWQjeensO+8iOiLseaWh++8iSB8CgotLS0KCiMjIDI0LiDlkb3lkI3po47moLzovazmjaIgKGBjYXNlLWNvbnZlcnRlci5odG1sYCkKCnwg5Yqf6IO9IHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18Cnwg5Z+656GA6L2s5o2iIHwg5bCP5YaZIC8g5aSn5YaZIC8g6aaW5a2X5q+N5aSn5YaZIC8g5Y2V6K+N6aaW5a2X5q+N5aSn5YaZIHwKfCDpqbzls7Dlkb3lkI0gfCBjYW1lbENhc2UgLyBQYXNjYWxDYXNlIHwKfCDom4flvaLlkb3lkI0gfCBzbmFrZV9jYXNlIC8gVVBQRVJfU05BS0VfQ0FTRSB8Cnwg55+t5qiq57q/5ZG95ZCNIHwga2ViYWItY2FzZSB8Cnwg5LiA6ZSu5aSN5Yi2IHwg5omA5pyJ5qC85byP57uT5p6c5Z2H5Y+v5Y2V54us5aSN5Yi2IHwKCi0tLQoKIyMgMjUuIOaWh+acrOaOkuW6j+WOu+mHjSAoYHRleHQtc29ydC5odG1sYCkKCnwg5Yqf6IO9IHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18Cnwg5o6S5bqP5pa55byPIHwg5a2X5YW45bqPIC8g6Ieq54S25o6S5bqPIC8g5YCS5bqPIC8g6ZqP5py65omT5LmxIHwKfCDljrvph40gfCDljLrliIbmiJblv73nlaXlpKflsI/lhpkgfAp8IOa4heeQhiB8IOWOu+mZpOepuuihjCAvIOWOu+mZpOmmluWwvuepuuagvCB8Cnwg6KGM5Y+3IHwg5Y+v6YCJ5re75Yqg6KGM5Y+35YmN57yAIHwKfCDnu5/orqEgfCDlrp7ml7bmmL7npLrovpPlhaUv6L6T5Ye66KGM5pWw5Y+Y5YyWIHwKCi0tLQoKIyMgMjYuIOi/m+WItui9rOaNoiAoYGJpbmFyeS1oZXguaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOWbm+WQkeS6kui9rCB8IOS6jOi/m+WItiAvIOWFq+i/m+WItiAvIOWNgei/m+WItiAvIOWNgeWFrei/m+WItiB8Cnwg6L6T5YWl5Lu75oSP6L+b5Yi2IHwg6YCJ5oup6L6T5YWl6L+b5Yi277yM6Ieq5Yqo6L2s5o2i5YW25L2Z5LiJ56eNIHwKfCDotJ/mlbDmlK/mjIEgfCDmlK/mjIHotJ/mlbDovpPlhaUgfAp8IOS9jeWuveihpembtiB8IDgvMTYvMzIvNjQg5L2N5Y+v6YCJ77yM6Ieq5Yqo6KGl6Zu25a+56b2QIHwKCi0tLQoKIyMgMjcuIOaRqeaWr+WvhueggSAoYG1vcnNlLWNvZGUuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOe8lueggSB8IOWtl+avjS/mlbDlrZcv5qCH54K5IOKGkiDmkanmlq/ngrnliJLnrKblj7cgfAp8IOino+eggSB8IOaRqeaWr+eCueWIkuespuWPtyDihpIg5Y6f5paHIHwKfCDlm73pmYXmoIflh4YgfCDlrozmlbTlm73pmYXmkanmlq/noIHooaggfAp8IOWjsOmfs+aSreaUviB8IFdlYiBBdWRpbyBBUEkg5qih5ouf55S15oql5aOwIHwKfCDkuqTmjaIgfCDkuIDplK7kuqTmjaLovpPlhaXovpPlh7ogfAoKLS0tCgojIyAyOC4gRW1vamnmn6Xmib7lmaggKGBlbW9qaS1maW5kZXIuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOWIhuexu+a1j+iniCB8IOihqOaDhS/miYvlir8v5Yqo54mpL+mjn+eJqS/kuqTpgJov56ym5Y+3L+eJqeWTgSA35aSn57G7IHwKfCDlhbPplK7or43mkJzntKIgfCDkuK3mlocv6Iux5paH5YWz6ZSu6K+N5a6e5pe26L+H5rukIHwKfCDngrnlh7vlpI3liLYgfCDngrnlh7vku7vmhI8gRW1vamkg5aSN5Yi25Yiw5Ymq6LS05p2/IHwKfCDnoIHngrnmmL7npLogfCDmr4/kuKogRW1vamkg5LiL5pa55pi+56S6IFVuaWNvZGUg56CB54K5IHwKCi0tLQoKIyMgMjkuIOe9l+mprOaVsOWtl+i9rOaNoiAoYHJvbWFuLW51bWVyYWwuaHRtbGApCgp8IOWKn+iDvSB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfAp8IOmYv+aLieS8ryDihpIg572X6amsIHwg6L6T5YWl5pWw5a2X77yIMS0zOTk577yJ6Ieq5Yqo6L2s572X6ams5pWw5a2XIHwKfCDnvZfpqawg4oaSIOmYv+aLieS8ryB8IOi+k+WFpee9l+mprOaVsOWtl+iHquWKqOi9rOaVsOWtlyB8Cnwg5a6e5pe25Y+M5ZCRIHwg5Lik5Liq6L6T5YWl5qGG5LqS5LiN5b2x5ZON77yM5ZCE6Ieq5a6e5pe26L2s5o2iIHwKfCDop4TliJnor7TmmI4gfCDlhoXnva7nvZfpqazmlbDlrZfop4TliJnooajlkozlt6blh4/lj7PliqDor7TmmI4gfAoKLS0tCgojIyDmioDmnK/or7TmmI4KCi0g57qv5Y6f55SfIEhUTUwvQ1NTL0pT77yM6Zu25aSW6YOo5L6d6LWWCi0g5Y2V5paH5Lu26K6+6K6h77yM5Y+M5Ye75Y2z55SoCi0g55m96Imy5p6B566A5Li76aKY77yM55m95bqV6buR5a2X6buR6L655qGGCi0g5q+P5Liq5bel5YW36aG16Z2i6aG26YOo5pyJ5Y+v5oqY5Y+g5L2/55So6K+05piOCi0g5omA5pyJ55WM6Z2i5paH5a2X5Li65Lit5paHCg==
+# Mini Tools — 工具详细说明
+
+## v2.0 更新
+
+- 每个工具页已注入 SOLCAT 彩蛋协议 v2.0：Konami 秘籍 / 连点标题 5 次 / `solcat` + 回车 / Ctrl+Shift+T，并带工具专属彩蛋。
+- **密码生成器**：新增「保证每类字符至少 1 个」与「☠ 彩蛋模式：嵌入 solcat」。
+- **罗马数字转换器**：新增批量转换（每行一条、自动识别方向）与复制结果。
+- **命名风格转换**：新增 dot.case / Train-Case / 首字母缩写 / 字符反转 与「复制全部结果」。
+
+## 1. Markdown 编辑器 (`markdown-editor.html`)
+
+实时预览 Markdown 编辑器，左右分栏设计。
+
+| 功能 | 说明 |
+|------|------|
+| 实时预览 | 左侧编写，右侧即时渲染 |
+| 语法支持 | 标题、加粗/斜体、删除线、代码块、表格、引用、列表、链接、图片 |
+| 导出 | 导出 .md 和 .html 文件 |
+| 字数统计 | 实时显示字数、行数、字符数 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+S | 导出 .md 文件 |
+| Ctrl+Shift+E | 导出 .html 文件 |
+| Ctrl+O | 打开文件 |
+| Ctrl+B | 加粗 |
+| Ctrl+I | 斜体 |
+
+---
+
+## 2. JSON 格式化 (`json-formatter.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 格式化 | 美化输出，可选缩进级别 |
+| 压缩 | 去除空格和换行 |
+| 校验 | 检查格式是否合法，显示类型和键数量 |
+| 排序键 | 字母顺序递归排列 |
+| 转义/反转义 | 文本与 JSON 字符串字面量互转 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+Enter | 格式化 |
+| Ctrl+K | 压缩 |
+| Ctrl+L | 清空 |
+| Ctrl+Shift+S | 排序键 |
+
+---
+
+## 3. 颜色拾取器 (`color-picker.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 颜色选择 | 系统取色器 + 屏幕取色 |
+| 格式转换 | 自动显示 HEX / RGB / HSL |
+| 预设调色板 | 常用色、暖色系、冷色系、自然色 |
+| 复制 | 点击数值字段直接复制 |
+
+---
+
+## 4. 计时器 (`timer.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 倒计时 | 时/分/秒设置，1~60 分钟预设 |
+| 秒表 | 从 0 开始正向计时 |
+| 番茄钟 | 多阶段序列计时 |
+| 通知 | 浏览器桌面通知 + 提示音 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Space | 开始 / 暂停 |
+| R | 重置 |
+| F | 全屏 |
+
+---
+
+## 5. 文本差异对比 (`text-diff.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 逐行对比 | LCS 算法精准匹配 |
+| 高亮标记 | 新增行绿底、删除行红底 |
+| 忽略选项 | 忽略大小写、忽略空白字符 |
+| 交换 | 一键交换左右两侧文本 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+Enter | 执行对比 |
+| Ctrl+Shift+X | 交换两侧 |
+
+---
+
+## 6. 正则表达式测试器 (`regex-tester.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 实时匹配 | 输入正则即时高亮所有匹配 |
+| 标志支持 | g / i / m / s / u |
+| 捕获组 | 显示每个匹配的 $1/$2 等 |
+| 内置预设 | 邮箱/手机号/URL/日期/IP |
+
+---
+
+## 7. Base64 编解码 (`base64-tool.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 文本编码 | 普通文本 → Base64 |
+| 文本解码 | Base64 → 普通文本 |
+| 图片编码 | 上传图片 → Base64 字符串 |
+| 图片解码 | 粘贴 Base64 → 预览图片 |
+
+---
+
+## 8. 二维码生成器 (`qrcode-tool.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 实时生成 | 输入文本后即时绘制 QR 码 |
+| 尺寸调节 | 150~500px 滑块 |
+| 导出 | 一键下载 PNG |
+
+---
+
+## 9. 截图笔记 (`screenshot-tool.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 粘贴截图 | Ctrl+V 从剪贴板粘贴 |
+| 标注工具 | 箭头、矩形、椭圆、画笔、文字、马赛克 |
+| 颜色和粗细 | 7 色 + 5 级粗细 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+V | 粘贴截图 |
+| Ctrl+Z | 撤销标注 |
+| Ctrl+S | 导出 PNG |
+
+---
+
+## 10. CSS 渐变生成器 (`css-gradient.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 渐变类型 | 线性 / 径向一键切换 |
+| 参数调节 | 角度、位置、色标 |
+| 色标管理 | 最多 8 个节点 |
+| 预设模板 | 12 组精美渐变 |
+| CSS 复制 | 一键复制含浏览器前缀 |
+
+---
+
+## 11. 文本统计 (`text-counter.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 基础统计 | 字符/行/段/句数 |
+| 中英文混计 | 英文按单词，中文按单字 |
+| 字符分类 | 字母/数字/标点/空格 |
+| 关键词 | Top 20 词频带柱状图 |
+
+---
+
+## 12. 哈希计算 (`hash-tool.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 文本哈希 | 输入文本即时计算 |
+| 文件哈希 | 拖拽/上传任意文件 |
+| 算法 | MD5 / SHA-1 / SHA-256 / SHA-384 / SHA-512 |
+
+---
+
+## 13. CSS 阴影生成器 (`css-shadow.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 参数调节 | X/Y偏移、模糊、扩散、颜色 |
+| 内阴影 | 一键切换 |
+| 多层叠加 | 最多 8 层独立调节 |
+| 预设 | 9 组模板 |
+
+---
+
+## 14. UUID 生成器 (`uuid-generator.html`)
+
+| 功能 | 说明 |
+|------|------|
+| UUID v4 | 标准 UUID 生成 |
+| 批量生成 | 1~100 个 |
+| 格式选项 | 去连字符、大小写 |
+| 随机字符串 | 自定义长度和字符集 |
+
+---
+
+## 15. 强密码生成器 (`password-gen.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 自定义字符集 | 大写/小写/数字/符号可选 |
+| 排除混淆字符 | 去除 0/O/I/l/1 易混字符 |
+| 强度分析 | 实时显示弱/中/强/极强 + 熵值 |
+| 批量生成 | 一键生成多条密码 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+R | 重新生成 |
+| Ctrl+C | 复制密码 |
+
+---
+
+## 16. URL编码解码 (`url-encoder.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 编码/解码 | 文本与URL编码双向转换 |
+| 两种标准 | encodeURI / encodeURIComponent |
+| 参数解析 | URL查询字符串拆为键值表格 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+Enter | 执行转换 |
+| Ctrl+Shift+X | 交换输入输出 |
+
+---
+
+## 17. 图片压缩 (`image-compress.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 拖拽上传 | 拖入或选择图片 |
+| 质量/尺寸 | 质量滑块 + 比例/自定义缩放 |
+| 格式选择 | 导出 JPEG / PNG / WebP |
+| 实时对比 | 左侧原始图 vs 右侧压缩预览 |
+
+---
+
+## 18. 占位文本 (`lorem-gen.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 中文模式 | 基于千字文+现代词库乱数假文 |
+| 英文模式 | 标准 Lorem Ipsum 拉丁文 |
+| 精准控制 | 按段落/句子/字数生成 |
+| HTML标签 | 可选包裹 p/span/div 标签 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+G | 生成文本 |
+| Ctrl+C | 复制结果 |
+
+---
+
+## 19. 表格生成器 (`table-gen.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 可视化编辑 | 行列设置，单元格直接编辑 |
+| 对齐设置 | 表头左/中/右对齐 |
+| 导出格式 | Markdown 表格 / HTML 表格 |
+
+| 快捷键 | 功能 |
+|--------|------|
+| Ctrl+M | 复制 Markdown |
+| Ctrl+H | 复制 HTML |
+
+---
+
+## 20. 秒表 (`stopwatch.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 毫秒计时 | 显示到毫秒精度（00:00.000） |
+| 分段计时 | 运行中点击分段记录每次时间点 |
+| 分段列表 | 倒序显示每次分段用时和累计时间 |
+| 快捷键 | Space 键快速启停 |
+
+---
+
+## 21. 颜色格式转换 (`color-converter.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 四向互转 | HEX ↔ RGB ↔ HSL ↔ HSV |
+| 任意输入 | 输入任一格式自动转换其余三种 |
+| 颜色预览 | 实时色块预览 |
+| 格式支持 | 支持带/不带#的HEX、rgb()/hsl()函数格式 |
+
+---
+
+## 22. HTML实体编解码 (`html-entity.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 编码 | 文本 → HTML实体（&lt; &gt; &amp; 等） |
+| 解码 | HTML实体 → 原始文本 |
+| 三种格式 | 命名实体 / 十进制 &#xxx; / 十六进制 &#xXX; |
+| 一键复制 | 编码和解码结果均可复制 |
+
+---
+
+## 23. Unicode字符查询 (`unicode-tool.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 字符查码点 | 输入字符 → 显示 Unicode 码点（U+XXXX） |
+| 码点查字符 | 输入码点 → 显示对应字符 |
+| 编码详情 | UTF-8 / UTF-16 字节序列 |
+| 字符名称 | 显示 Unicode 标准字符名称（英文） |
+
+---
+
+## 24. 命名风格转换 (`case-converter.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 基础转换 | 小写 / 大写 / 首字母大写 / 单词首字母大写 |
+| 驼峰命名 | camelCase / PascalCase |
+| 蛇形命名 | snake_case / UPPER_SNAKE_CASE |
+| 短横线命名 | kebab-case |
+| 一键复制 | 所有格式结果均可单独复制 |
+
+---
+
+## 25. 文本排序去重 (`text-sort.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 排序方式 | 字典序 / 自然排序 / 倒序 / 随机打乱 |
+| 去重 | 区分或忽略大小写 |
+| 清理 | 去除空行 / 去除首尾空格 |
+| 行号 | 可选添加行号前缀 |
+| 统计 | 实时显示输入/输出行数变化 |
+
+---
+
+## 26. 进制转换 (`binary-hex.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 四向互转 | 二进制 / 八进制 / 十进制 / 十六进制 |
+| 输入任意进制 | 选择输入进制，自动转换其余三种 |
+| 负数支持 | 支持负数输入 |
+| 位宽补零 | 8/16/32/64 位可选，自动补零对齐 |
+
+---
+
+## 27. 摩斯密码 (`morse-code.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 编码 | 字母/数字/标点 → 摩斯点划符号 |
+| 解码 | 摩斯点划符号 → 原文 |
+| 国际标准 | 完整国际摩斯码表 |
+| 声音播放 | Web Audio API 模拟电报声 |
+| 交换 | 一键交换输入输出 |
+
+---
+
+## 28. Emoji查找器 (`emoji-finder.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 分类浏览 | 表情/手势/动物/食物/交通/符号/物品 7大类 |
+| 关键词搜索 | 中文/英文关键词实时过滤 |
+| 点击复制 | 点击任意 Emoji 复制到剪贴板 |
+| 码点显示 | 每个 Emoji 下方显示 Unicode 码点 |
+
+---
+
+## 29. 罗马数字转换 (`roman-numeral.html`)
+
+| 功能 | 说明 |
+|------|------|
+| 阿拉伯 → 罗马 | 输入数字（1-3999）自动转罗马数字 |
+| 罗马 → 阿拉伯 | 输入罗马数字自动转数字 |
+| 实时双向 | 两个输入框互不影响，各自实时转换 |
+| 规则说明 | 内置罗马数字规则表和左减右加说明 |
+
+---
+
+## 技术说明
+
+- 纯原生 HTML/CSS/JS，零外部依赖
+- 单文件设计，双击即用
+- 白色极简主题，白底黑字黑边框
+- 每个工具页面顶部有可折叠使用说明
+- 所有界面文字为中文

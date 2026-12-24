@@ -1,1 +1,20 @@
-ewogICJuYW1lIjogIjIwNDggwrcgdjIuMCIsCiAgInNob3J0X25hbWUiOiAiMjA0OCIsCiAgImRlc2NyaXB0aW9uIjogIjIwNDggdjIuMO+8muaSpOmUgOS4gOatpeOAgeWbm+Wll+S4u+mimOOAgeWQiOW5tuWKqOeUu+OAgeacgOmrmOWIhuOAgeiHquWKqOWtmOaho+S4jumUruebmC/op6bmjqflj4zmk43kvZwiLAogICJzdGFydF91cmwiOiAiLi9pbmRleC5odG1sIiwKICAic2NvcGUiOiAiLi8iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiI2Y2ZjdmOSIsCiAgInRoZW1lX2NvbG9yIjogIiNlZGMyMmUiLAogICJpY29ucyI6IFsKICAgIHsKICAgICAgInNyYyI6ICIuL2ljb24uc3ZnIiwKICAgICAgInNpemVzIjogImFueSIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiLAogICAgICAicHVycG9zZSI6ICJhbnkgbWFza2FibGUiCiAgICB9CiAgXSwKICAidmVyc2lvbiI6ICIyLjAuMCIKfQo=
+{
+  "name": "2048 · v2.0",
+  "short_name": "2048",
+  "description": "2048 v2.0：撤销一步、四套主题、合并动画、最高分、自动存档与键盘/触控双操作",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f9",
+  "theme_color": "#edc22e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "version": "2.0.0"
+}

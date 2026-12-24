@@ -1,1 +1,42 @@
-IyDnrJTorrDliqnmiYsgKE5vdGUgSGVscGVyKSB2Mi4wCgrmnKzlnLDmlofmnKzmlbTnkIblt6XlhbfvvIx2Mi4wIOWNh+e6p+S4uuOAjOeslOiusCAvIOW+heWKnuOAjeWPjOaooeW8j+OAggoKIyMg8J+GlSB2Mi4wIOabtOaWsAoKLSDmlrDlop4gKirlvoXlip4gLyDnrJTorrDlj4zmqKHlvI8qKu+8muS4gOmUruWIh+aNouaWh+acrOaVtOeQhuS4juW+heWKnua4heWNlQotIOaWsOWiniAqKuaQnOe0oioq77ya56yU6K6w5qih5byP6auY5Lqu5Yy56YWN6KGM77yM5b6F5Yqe5qih5byP5a6e5pe26L+H5ruk5p2h55uuCi0g5paw5aKeICoq5b+r5o2355+t6K+tKirvvJrml6XmnJ/jgIHml7bpl7TjgIHpgq7ku7bjgIHnrb7lkI3kuIDplK7mj5LlhaXvvIzmlK/mjIHoh6rlrprkuYnnn63or60KLSDkv53nlZnlhajpg6jmlofmnKzmlbTnkIblt6XlhbfvvIzlubbmianlhYXjgIzmuIXnqbrjgI3mjInpkq4KLSDms6jlhaUgU09MQ0FUIOW9qeibi+W8leaTju+8jFVJIOWFqOmdoue+juWMlgoKIyMg5Yqf6IO9CgotICoq56yU6K6w5qih5byPKirvvJrljrvpppblsL7nqbrmoLzjgIHljovnvKnnqbrooYzjgIHljrvph43ooYzjgIHmjpLluo/ooYzjgIHovazlpKflhpnjgIHovazlsI/lhpnjgIHmuIXnqboKLSAqKuW+heWKnuaooeW8jyoq77ya5re75YqgIC8g5Yu+6YCJIC8g5Yig6Zmk5b6F5Yqe77yM5pys5Zyw5oyB5LmF5YyWCi0gKirnu5/orqEqKu+8mueslOiusOaooeW8j+aYvuekuuWtl+espiAvIOivjeaVsCAvIOihjOaVsO+8m+W+heWKnuaooeW8j+aYvuekuuS7u+WKoSAvIOW3suWujOaIkCAvIOWJqeS9mQotICoq5pCc57Si6auY5LquKirvvJrljLnphY3lhoXlrrnnlKggYDxtYXJrPmAg6auY5Lqu5pi+56S6Ci0gKirlv6vmjbfnn63or60qKu+8mueCueWHu+aPkuWFpeWIsOWFieagh+WkhO+8m+WPs+mUruefreivreWPr+WIoOmZpO+8jOeCueOAjCsg6Ieq5a6a5LmJ44CN5re75YqgCi0gKirlr7zlh7ogVFhUKirvvJrmjInlvZPliY3mqKHlvI/lr7zlh7rmlofmnKzlhoXlrrkKCiMjIOS9v+eUqOaWueazlQoKMS4g5omT5byAIGBpbmRleC5odG1sYAoyLiDnlKjpobbpg6jliIfmjaLmjInpkq7pgInmi6njgIznrJTorrDmqKHlvI/jgI3miJbjgIzlvoXlip7mqKHlvI/jgI0KMy4g5Zyo5pCc57Si5qGG6L6T5YWl5YWz6ZSu6K+N77yM56yU6K6w5qih5byP5p+l55yL5Yy56YWN6KGM77yM5b6F5Yqe5qih5byP6L+H5ruk5YiX6KGoCjQuIOeCueWHu+W/q+aNt+efreivreaPkuWFpeW4uOeUqOaWh+acrAoKIyMg8J+lmiDlvanom4vnp5jnsY0KCnwg5pON5L2cIHwg5pWI5p6cIHwKfC0tLS0tLXwtLS0tLS18Cnwg4oaRIOKGkSDihpMg4oaTIOKGkCDihpIg4oaQIOKGkiBCIEEgfCDlhajlsY/lvanluKbng5/oirEgfAp8IOi/nueCueagh+mimCA1IOasoSB8IOW8gOWPkeiAheaooeW8j+mdouadvyB8Cnwg6L6T5YWlIGBzb2xjYXRgIOWQjuWbnui9piB8IOi1m+WNmuaci+WFi+makOiXj+S4u+mimCB8CnwgQ3RybCArIFNoaWZ0ICsgVCB8IOWIh+aNoui1m+WNmuaci+WFi+S4u+mimCB8CgoqKuacrOS9nOS4k+Wxnioq77ya6Kej6ZSB5Lu75oSP5b2p6JuL5ZCO77yM5Lya5o+S5YWl6ZqQ6JeP5YaF5a6577yI56yU6K6w5qih5byP5o+S5YWlIE1hcmtkb3duIOagh+mimO+8jOW+heWKnuaooeW8j+aWsOWinuW9qeibi+S7u+WKoe+8ieOAggoKIyMg5oqA5pyv5qCICgrnuq8gSFRNTCAvIENTUyAvIEphdmFTY3JpcHTvvIxsb2NhbFN0b3JhZ2UgKyBTZXJ2aWNlIFdvcmtlcuOAguaVtOeQhuaTjeS9nOS/neaMgee6r+WHveaVsOiuvuiuoeOAggo=
+# 笔记助手 (Note Helper) v2.0
+
+本地文本整理工具，v2.0 升级为「笔记 / 待办」双模式。
+
+## 🆕 v2.0 更新
+
+- 新增 **待办 / 笔记双模式**：一键切换文本整理与待办清单
+- 新增 **搜索**：笔记模式高亮匹配行，待办模式实时过滤条目
+- 新增 **快捷短语**：日期、时间、邮件、签名一键插入，支持自定义短语
+- 保留全部文本整理工具，并扩充「清空」按钮
+- 注入 SOLCAT 彩蛋引擎，UI 全面美化
+
+## 功能
+
+- **笔记模式**：去首尾空格、压缩空行、去重行、排序行、转大写、转小写、清空
+- **待办模式**：添加 / 勾选 / 删除待办，本地持久化
+- **统计**：笔记模式显示字符 / 词数 / 行数；待办模式显示任务 / 已完成 / 剩余
+- **搜索高亮**：匹配内容用 `<mark>` 高亮显示
+- **快捷短语**：点击插入到光标处；右键短语可删除，点「+ 自定义」添加
+- **导出 TXT**：按当前模式导出文本内容
+
+## 使用方法
+
+1. 打开 `index.html`
+2. 用顶部切换按钮选择「笔记模式」或「待办模式」
+3. 在搜索框输入关键词，笔记模式查看匹配行，待办模式过滤列表
+4. 点击快捷短语插入常用文本
+
+## 🥚 彩蛋秘籍
+
+| 操作 | 效果 |
+|------|------|
+| ↑ ↑ ↓ ↓ ← → ← → B A | 全屏彩带烟花 |
+| 连点标题 5 次 | 开发者模式面板 |
+| 输入 `solcat` 后回车 | 赛博朋克隐藏主题 |
+| Ctrl + Shift + T | 切换赛博朋克主题 |
+
+**本作专属**：解锁任意彩蛋后，会插入隐藏内容（笔记模式插入 Markdown 标题，待办模式新增彩蛋任务）。
+
+## 技术栈
+
+纯 HTML / CSS / JavaScript，localStorage + Service Worker。整理操作保持纯函数设计。

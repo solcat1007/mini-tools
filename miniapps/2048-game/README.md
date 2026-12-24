@@ -1,1 +1,88 @@
-IyDmlbDlrZcyMDQ4IHwgMjA0OCBQdXp6bGUKCiMjIHYyLjAg5pu05paw77yIMjAyNu+8iQoKLSAqKuaSpOmUgOS4gOatpSoq77yaYFpgIOmUruaIluaMiemSru+8jOacgOWkmuWbnua6ryAxMiDmraXvvIzlj6/ov57nu63mkqTplIAKLSAqKuiHquWKqOWtmOahoyoq77ya5q+P5q2l5YaZ5YWlIGxvY2FsU3RvcmFnZe+8jOWIt+aWsOmhtemdoui/m+W6puOAgeS4u+mimOOAgeaSpOmUgOagiOS4jeS4ouWksQotICoq5Zub5aWX5Li76aKYKirvvJrnu4/lhbggLyDmtbfmtIsgLyDmmpflpJwgLyDpnJPombnvvIzpopzoibLooajpqbHliqjljbPml7bliIfmjaIKLSAqKuWKqOeUu+S8mOWMlioq77ya5ZCI5bm25pa55Z2XIGBwb3BgIOW8uei3s+OAgeaWsOeUn+aIkOaWueWdlyBgc3Bhd25gIOa3oeWFpQotICoq5pyA6auY5YiG5LiO5q2l5pWwKirvvJrmnKzlnLDmjIHkuYXljJbmnIDpq5jliIbvvIzmlrDlop7mraXmlbDnu5/orqEKLSAqKuWPjOaTjeS9nCoq77ya5pa55ZCR6ZSuIC8gV0FTRCAvIOa7keWKqCAvIOWxj+W5leaWueWQkeebmAoKKirkuJPlsZ7lvanom4sqKu+8muWQiOaIkCAyMDQ444CBNDA5NiDml7bop6blj5Hop6PplIHvvIzmnIDlpKfmlrnlnZfojrflvpfph5HoibLlhYnmmZXjgIIKCgrkuIDkuKrnroDmtIHkvJjpm4XnmoQgMjA0OCDmlbDlrZfnm4rmmbrmuLjmiI/vvIznuq8gSFRNTC9DU1MvSlMg5a6e546w77yM5peg6ZyA5Lu75L2V5L6d6LWW77yM5omT5byA5Y2z546p44CCCgojIyDlip/og73nibnngrkKCi0gKirnuq/liY3nq6/lrp7njrAqKiDigJQg5Y2V5LiqIEhUTUwg5paH5Lu277yM5peg6ZyA57yW6K+R44CB5peg6ZyA5a6J6KOFCi0gKirlj4zor63oqIDmlK/mjIEqKiDigJQg566A5L2T5Lit5paHIC8gRW5nbGlzaCDkuIDplK7liIfmjaIKLSAqKuWIhuaVsOiusOW9lSoqIOKAlCDmnKzlnLDlrZjlgqjmnIDpq5jliIbvvIhsb2NhbFN0b3JhZ2XvvInvvIzliLfmlrDkuI3kuKLlpLEKLSAqKuWFqOWxj+aooeW8jyoqIOKAlCDmsonmtbjlvI/muLjmiI/kvZPpqowKLSAqKumUruebmCAmIOinpuWxjyoqIOKAlCDmlK/mjIHplK7nm5jmlrnlkJHplK7lkoznp7vliqjnq6/op6blsY/mu5Hliqjmk43kvZwKLSAqKuiHqumAguW6lOWtl+WPtyoqIOKAlCDlpKfmlbDlrZfvvIjiiaUxMDI077yJ6Ieq5Yqo57yp5bCP5a2X5L2T77yM5L+d6K+B5Y+v6K+75oCnCi0gKirmuIXmlrDphY3oibIqKiDigJQg6Z2S6Imy77yIQ3lhbu+8iea4kOWPmOiJsuW9qeaWueahiO+8jOinhuinieiIkumAggoKIyMg5ri45oiP6KeE5YiZCgotIOS9v+eUqOaWueWQkemUru+8iOKGkSDihpMg4oaQIOKGku+8ieaIlua7keWKqOWxj+W5le+8jOS9v+aJgOacieaWueWdl+acneWQjOS4gOaWueWQkeenu+WKqAotIOS4pOS4quebuOWQjOaVsOWtl+eahOaWueWdl+eisOaSnuWQjuS8muWQiOW5tu+8jOaVsOWAvOe/u+WAjQotIOavj+asoeenu+WKqOWQju+8jOepuueZveWkhOS8mumaj+acuuWHuueOsOS4gOS4qiAyIOaIliA077yIOTAlIOamgueOh+S4uiAy77yJCi0g5ou85Ye6ICoqMjA0OCoqIOWNs+iOt+iDnO+8jOS5i+WQjuWPr+mAieaLqee7p+e7reaMkeaImOabtOmrmOWIhuaVsAotIOaji+ebmOa7oeS4lOaXoOazleenu+WKqOaXtua4uOaIj+e7k+adnwoKIyMg5L2/55So5pa55rOVCgrnm7TmjqXlj4zlh7sgYGluZGV4Lmh0bWxgIOWcqOa1j+iniOWZqOS4reaJk+W8gOWNs+WPr+W8gOWni+a4uOaIj+OAggoKfCDmk43kvZwgfCDmlrnlvI8gfAp8LS0tLS0tfC0tLS0tLXwKfCDnp7vliqjmlrnlnZcgfCDplK7nm5jmlrnlkJHplK4gLyDop6blsY/mu5HliqggfAp8IOaWsOa4uOaIjyB8IOeCueWHu+OAjOaWsOa4uOaIj+OAjeaMiemSriB8Cnwg5YiH5o2i6K+t6KiAIHwg54K55Ye75bem5LiK6KeS44CM5LitL0VO44CN5oyJ6ZKuIHwKfCDlhajlsY/mqKHlvI8gfCDngrnlh7vlj7PkuIrop5LjgIzlhajlsY/jgI3mjInpkq4gfAoKIyMg5oqA5pyv5a6e546wCgotICoqQ2FudmFzIOa4suafkyoqIOKAlCDkvb/nlKggSFRNTDUgQ2FudmFzIOe7mOWItua4uOaIj+aji+ebmOWSjOaWueWdlwotICoq5ZyG6KeS55+p5b2iKiog4oCUIOmAmui/hyBgcXVhZHJhdGljQ3VydmVUb2Ag5omL5Yqo57uY5Yi25ZyG6KeS6Lev5b6ECi0gKirlk43lupTlvI/lrZflj7cqKiDigJQg5qC55o2u5pa55Z2X5pWw5YC85Yqo5oCB6LCD5pW05a2X5L2T5aSn5bCPCi0gKipsb2NhbFN0b3JhZ2UqKiDigJQg5oyB5LmF5YyW5pyA6auY5YiG6K6w5b2VCi0gKipGdWxsc2NyZWVuIEFQSSoqIOKAlCDmtY/op4jlmajljp/nlJ/lhajlsY/mlK/mjIEKLSAqKuinpuaRuOS6i+S7tioqIOKAlCBgdG91Y2hzdGFydGAgLyBgdG91Y2hlbmRgIOiuoeeul+a7keWKqOaWueWQke+8jOmYiOWAvCAyMHB4CgojIyDlt7Lnn6Xpl67popgKCnwgIyB8IOmXrumimCB8IOW9seWTjSB8CnwtLS18LS0tLS0tfC0tLS0tLXwKfCAxIHwg6IOc5Yip5by55Ye66KaG55uW5bGC5ZCO77yM6ZSu55uYL+inpuWxj+S7jeWPr+aTjeS9nOW6leWxgua4uOaIjyB8IOimhuebluWxgumBruaMoeaXtua4uOaIj+S7jeWcqOi/kOihjCB8CnwgMiB8IOiDnOWIqeWQjue7p+e7reeOqeWIsOatu+WxgO+8jOimhuebluWxguaWh+acrOS7jiLmga3llpwi5Y+Y5Li6Iua4uOaIj+e7k+adnyIgfCDlj6/og73orqnnlKjmiLflm7Dmg5EgfAp8IDMgfCDlhajlsY/mjInpkq7mlofmnKwi5YWo5bGPIuS4jemaj+ivreiogOWIh+aNoiB8IOiLseaWh+eVjOmdouS4i+S7jeaYvuekuuS4reaWhyB8CnwgNCB8IGxvY2FsU3RvcmFnZSDlvILluLjml7YgYHBhcnNlSW50YCDlj6/og73kuqfnlJ8gTmFOIHwg5p6B5L2O5qaC546H77yM5LiN5b2x5ZON5ri45oiPIHwKCiMjIOaWh+S7tue7k+aehAoKYGBgCuaVsOWtlzIwNDgvCuKUnOKUgOKUgCBpbmRleC5odG1sICAgICAjIOa4uOaIj+S4u+aWh+S7tgrilJTilIDilIAgUkVBRE1FLm1kICAgICAgIyDpobnnm67or7TmmI4KYGBgCgojIyDorrjlj68KCk1JVCBMaWNlbnNlCgojIyDlvanom4vnp5jnsY0KCuaJgOacieWwj+W3peWFt+WFseeUqOWQjOS4gOWll+W9qeibi+WNj+iuru+8iEVHRyBQUk9UT0NPTCB2Mi4w77yJ77yaCgp8IOenmOexjSB8IOaViOaenCB8CnwtLS0tLS18LS0tLS0tfAp8IGDihpEg4oaRIOKGkyDihpMg4oaQIOKGkiDihpAg4oaSIEIgQWAgfCDlhajlsY/lvanluKbng5/oirEgKyDop6blj5HmnKzlupTnlKjkuJPlsZ7lvanom4sgfAp8IOi/nueCuemhtemdouagh+mimCA1IOasoSB8IOaJk+W8gOW8gOWPkeiAheaooeW8j+mdouadvyB8Cnwg6L6T5YWlIGBzb2xjYXRgIOWQjuaMieWbnui9piB8IOWQr+eUqOi1m+WNmuaci+WFi+makOiXj+S4u+mimCB8CnwgYEN0cmwgKyBTaGlmdCArIFRgIHwg5YiH5o2i6LWb5Y2a5pyL5YWL6ZqQ6JeP5Li76aKYIHwKfCDmiZPlvIDmtY/op4jlmajmjqfliLblj7AgfCDmn6XnnIsgU09MQ0FUIEFTQ0lJIOe9suWQjeS4juino+mUgeaPkOekuiB8Cgo+IOaPkOekuu+8muavj+S4quW6lOeUqOi/mOiXj+acieS4gOS4quS4k+WxnuW9qeibi++8jOingeS4iuaWuSB2Mi4wIOabtOaWsOivtOaYjuOAggo=
+# 数字2048 | 2048 Puzzle
+
+## v2.0 更新（2026）
+
+- **撤销一步**：`Z` 键或按钮，最多回溯 12 步，可连续撤销
+- **自动存档**：每步写入 localStorage，刷新页面进度、主题、撤销栈不丢失
+- **四套主题**：经典 / 海洋 / 暗夜 / 霓虹，颜色表驱动即时切换
+- **动画优化**：合并方块 `pop` 弹跳、新生成方块 `spawn` 淡入
+- **最高分与步数**：本地持久化最高分，新增步数统计
+- **双操作**：方向键 / WASD / 滑动 / 屏幕方向盘
+
+**专属彩蛋**：合成 2048、4096 时触发解锁，最大方块获得金色光晕。
+
+
+一个简洁优雅的 2048 数字益智游戏，纯 HTML/CSS/JS 实现，无需任何依赖，打开即玩。
+
+## 功能特点
+
+- **纯前端实现** — 单个 HTML 文件，无需编译、无需安装
+- **双语言支持** — 简体中文 / English 一键切换
+- **分数记录** — 本地存储最高分（localStorage），刷新不丢失
+- **全屏模式** — 沉浸式游戏体验
+- **键盘 & 触屏** — 支持键盘方向键和移动端触屏滑动操作
+- **自适应字号** — 大数字（≥1024）自动缩小字体，保证可读性
+- **清新配色** — 青色（Cyan）渐变色彩方案，视觉舒适
+
+## 游戏规则
+
+- 使用方向键（↑ ↓ ← →）或滑动屏幕，使所有方块朝同一方向移动
+- 两个相同数字的方块碰撞后会合并，数值翻倍
+- 每次移动后，空白处会随机出现一个 2 或 4（90% 概率为 2）
+- 拼出 **2048** 即获胜，之后可选择继续挑战更高分数
+- 棋盘满且无法移动时游戏结束
+
+## 使用方法
+
+直接双击 `index.html` 在浏览器中打开即可开始游戏。
+
+| 操作 | 方式 |
+|------|------|
+| 移动方块 | 键盘方向键 / 触屏滑动 |
+| 新游戏 | 点击「新游戏」按钮 |
+| 切换语言 | 点击左上角「中/EN」按钮 |
+| 全屏模式 | 点击右上角「全屏」按钮 |
+
+## 技术实现
+
+- **Canvas 渲染** — 使用 HTML5 Canvas 绘制游戏棋盘和方块
+- **圆角矩形** — 通过 `quadraticCurveTo` 手动绘制圆角路径
+- **响应式字号** — 根据方块数值动态调整字体大小
+- **localStorage** — 持久化最高分记录
+- **Fullscreen API** — 浏览器原生全屏支持
+- **触摸事件** — `touchstart` / `touchend` 计算滑动方向，阈值 20px
+
+## 已知问题
+
+| # | 问题 | 影响 |
+|---|------|------|
+| 1 | 胜利弹出覆盖层后，键盘/触屏仍可操作底层游戏 | 覆盖层遮挡时游戏仍在运行 |
+| 2 | 胜利后继续玩到死局，覆盖层文本从"恭喜"变为"游戏结束" | 可能让用户困惑 |
+| 3 | 全屏按钮文本"全屏"不随语言切换 | 英文界面下仍显示中文 |
+| 4 | localStorage 异常时 `parseInt` 可能产生 NaN | 极低概率，不影响游戏 |
+
+## 文件结构
+
+```
+数字2048/
+├── index.html     # 游戏主文件
+└── README.md      # 项目说明
+```
+
+## 许可
+
+MIT License
+
+## 彩蛋秘籍
+
+所有小工具共用同一套彩蛋协议（EGG PROTOCOL v2.0）：
+
+| 秘籍 | 效果 |
+|------|------|
+| `↑ ↑ ↓ ↓ ← → ← → B A` | 全屏彩带烟花 + 触发本应用专属彩蛋 |
+| 连点页面标题 5 次 | 打开开发者模式面板 |
+| 输入 `solcat` 后按回车 | 启用赛博朋克隐藏主题 |
+| `Ctrl + Shift + T` | 切换赛博朋克隐藏主题 |
+| 打开浏览器控制台 | 查看 SOLCAT ASCII 署名与解锁提示 |
+
+> 提示：每个应用还藏有一个专属彩蛋，见上方 v2.0 更新说明。

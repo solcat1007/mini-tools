@@ -1,1 +1,16 @@
-ewogICJuYW1lIjogIk1pbmkgVG9vbHMgwrcgMjkg5ZCIIDEg57qv5YmN56uv5a6e55So5bel5YW3566xIiwKICAic2hvcnRfbmFtZSI6ICJNaW5pVG9vbHMiLAogICJkZXNjcmlwdGlvbiI6ICIyOSDkuKrnuq/ljp/nlJ8gSFRNTC9DU1MvSlMg6Zu25L6d6LWW5a6e55So5bel5YW3566x77yM56a757q/5Y2z55SoIiwKICAic3RhcnRfdXJsIjogIi4vIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZmZmZmZmIiwKICAidGhlbWVfY29sb3IiOiAiIzExMTExMSIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImljb24uc3ZnIiwKICAgICAgInNpemVzIjogImFueSIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiCiAgICB9CiAgXQp9Cg==
+{
+  "name": "Mini Tools · 29 合 1 纯前端实用工具箱",
+  "short_name": "MiniTools",
+  "description": "29 个纯原生 HTML/CSS/JS 零依赖实用工具箱，离线即用",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
