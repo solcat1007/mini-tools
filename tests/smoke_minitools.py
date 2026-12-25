@@ -27,9 +27,13 @@ def check_html_scripts(html_path: Path) -> None:
 def main():
     apps = sorted((ROOT / "apps").glob("*.html"))
     assert len(apps) == 29, f"Expected 29 tool HTML files, found {len(apps)}"
+    miniapps = sorted((ROOT / "miniapps").glob("*/index.html"))
+    assert len(miniapps) == 14, f"Expected 14 miniapps index.html files, found {len(miniapps)}"
     check_html_scripts(ROOT / "index.html")
     for app in apps:
         check_html_scripts(app)
+    for mapp in miniapps:
+        check_html_scripts(mapp)
 
     sw_text = (ROOT / "sw.js").read_text(encoding="utf-8")
     for rel in re.findall(r"'(\./[^']+)'", sw_text):
@@ -38,7 +42,7 @@ def main():
         target = ROOT / rel[2:]
         assert target.is_file(), f"sw.js references missing asset: {rel}"
 
-    print(f"PASS: mini-tools index.html + all {len(apps)} standalone tools passed JS syntax & PWA cache audit.")
+    print(f"PASS: mini-tools index.html + {len(apps)} apps + {len(miniapps)} miniapps passed JS syntax & PWA cache audit.")
 
 
 if __name__ == "__main__":

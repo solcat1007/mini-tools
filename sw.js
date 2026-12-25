@@ -1,5 +1,5 @@
-/* Mini Tools · Service Worker（离线预缓存首页与全部 29 个子工具） */
-const CACHE = 'solcat-mini-tools-v2';
+/* Mini Tools · Service Worker（离线预缓存首页与全部 29+14 个子工具） */
+const CACHE = 'solcat-mini-tools-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -33,7 +33,21 @@ const ASSETS = [
   './apps/timer.html',
   './apps/unicode-tool.html',
   './apps/url-encoder.html',
-  './apps/uuid-generator.html'
+  './apps/uuid-generator.html',
+  './miniapps/2048-game/index.html',
+  './miniapps/breathing-exercise/index.html',
+  './miniapps/day-counter/index.html',
+  './miniapps/memory-game/index.html',
+  './miniapps/note-helper/index.html',
+  './miniapps/note-pad/index.html',
+  './miniapps/password-generator/index.html',
+  './miniapps/pixel-draw/index.html',
+  './miniapps/pomodoro/index.html',
+  './miniapps/quick-calculator/index.html',
+  './miniapps/snake-game/index.html',
+  './miniapps/todo-list/index.html',
+  './miniapps/typing-speed/index.html',
+  './miniapps/unit-converter/index.html'
 ];
 
 self.addEventListener('install', (e) => {
